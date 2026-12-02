@@ -18,8 +18,9 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
    - [4. Anchor Names (FontLab 9)](#4-anchor-names-fontlab-9)
    - [5. Build Combining Diacritical Marks (FontLab 9)](#5-build-combining-diacritical-marks-fontlab-9)
    - [6. Compare Two Open Fonts (FontLab 9)](#6-compare-two-open-fonts-fontlab-9)
-   - [7. Select Glyphs by Anchor (FontLab 9)](#7-select-glyphs-by-anchor-fontlab-9)
-   - [8. Stem Finder Pro (FontLab 9)](#8-stem-finder-pro-fontlab-9)
+   - [7. Convert SVG and Expand Strokes (FontLab 9)](#7-convert-svg-and-expand-strokes-fontlab-9)
+   - [8. Select Glyphs by Anchor (FontLab 9)](#8-select-glyphs-by-anchor-fontlab-9)
+   - [9. Stem Finder Pro (FontLab 9)](#9-stem-finder-pro-fontlab-9)
 5. [License & Disclaimer](#license--disclaimer)
 
 ---
@@ -34,8 +35,9 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
 | [**Anchor Names (FontLab 9)**](#4-anchor-names-fontlab-9) | `Anchor_Names_FL9.py` | Audits base glyphs across masters (skipping composites) and copies missing anchors into remaining masters. | All Masters |
 | [**Build Combining Diacritical Marks (FontLab 9)**](#5-build-combining-diacritical-marks-fontlab-9) | `Build_Combining_Diacritical_Marks_FL9.py` | Generates or updates zero-width combining marks (`U+0300`–`U+036F`) from spacing marks as italic-centered Element References. | All Masters |
 | [**Compare Two Open Fonts (FontLab 9)**](#6-compare-two-open-fonts-fontlab-9) | `Compare_Two_Open_Fonts_FL9.py` | A Python script for **FontLab 9** that compares the glyph sets of two currently open fonts and generates a clean, structured text report of the missing glyphs in each font. |  |
-| [**Select Glyphs by Anchor (FontLab 9)**](#7-select-glyphs-by-anchor-fontlab-9) | `Select_Glyphs_by_Anchor_FL9.py` | Filters and previews glyphs by anchor presence/absence and selects or opens them in a Glyph Window. | Active or All Masters |
-| [**Stem Finder Pro (FontLab 9)**](#8-stem-finder-pro-fontlab-9) | `Stem_Finder_Pro_FL9.py` | Locates straight and curved stems matching a target width `± tolerance`, highlights nodes, and opens matched glyphs. | Active or All Masters |
+| [**Convert SVG and Expand Strokes (FontLab 9)**](#7-compare-two-open-fonts-fontlab-9) | `Convert_SVG_and_Expand_Strokes_All_Masters_FL9.py` | A Python automation script for **FontLab 9** that converts placed SVG artwork into editable contours, ungroups elements, expands live strokes across all masters for selected glyphs, and closes the active glyph tab when finished. |  |
+| [**Select Glyphs by Anchor (FontLab 9)**](#8-select-glyphs-by-anchor-fontlab-9) | `Select_Glyphs_by_Anchor_FL9.py` | Filters and previews glyphs by anchor presence/absence and selects or opens them in a Glyph Window. | Active or All Masters |
+| [**Stem Finder Pro (FontLab 9)**](#9-stem-finder-pro-fontlab-9) | `Stem_Finder_Pro_FL9.py` | Locates straight and curved stems matching a target width `± tolerance`, highlights nodes, and opens matched glyphs. | Active or All Masters |
 
 ---
 
@@ -262,10 +264,46 @@ Aogonek
 Eogonek
 ...
 ```
-
 ---
 
-### 7. Select Glyphs by Anchor (FontLab 9)
+### 7. Convert SVG and Expand Strokes (FontLab 9)
+
+A Python automation script for FontLab 9 that converts placed SVG artwork into editable contours, ungroups elements, expands live strokes across all masters for selected glyphs, and closes the active glyph tab when finished.
+
+**File:** `Convert_SVG_and_Expand_Strokes_All_Masters_FL9.py`
+
+#### Features
+
+• Placed SVG to Editable Contours: Selects placed SVG artwork on the active layer and runs the corresponding FontLab action to make SVG editable.
+• Automatic Ungrouping: Ungroups converted SVG container elements so individual paths become accessible.
+• Live Stroke Expansion: Re-selects elements and triggers stroke expansion to flatten strokes into closed outlines.
+• Multi-Master Processing: Iterates through every master in the font, applies operations cleanly, and restores the original active master upon completion.
+• Smart Selection Support: Works on selected glyphs in the Font Window or falls back to the currently open glyph.
+• Auto-Close Glyph Tab: Automatically closes the active glyph window tab once processing completes.
+• Configurable Toggles: Adjust script behavior via boolean flags at the bottom of the file (make_svg_editable, expand_strokes, all_masters, close_tab).
+
+#### Requirements & Installation
+
+• FontLab 9 with Python 3.11 and PythonQt enabled.
+• macOS or Windows.
+1. Copy Convert_SVG_and_Expand_Strokes_All_Masters_FL9.py into your FontLab 9 Scripts folder:
+	• macOS: ~/Library/Application Support/FontLab/FontLab 9/Scripts/
+	• Windows: %APPDATA%\FontLab\FontLab 9\Scripts/
+2. Rescan scripts in FontLab 9 or execute it directly via Window > Panels > Scripting.
+Note: It is recommended to save a backup of your font project before running batch modification scripts.
+
+#### Usage
+
+1. Open your font in FontLab 9 and select target glyphs.
+2. Run the script via the Scripts menu or Scripting panel.
+3. The script loops through masters, processes the selected glyphs, and logs the results in the Output panel.
+
+#### License
+
+Distributed under the MIT License. Copyright (c) 2026 Stefan Peev. See the source file header for full license text.
+
+
+### 8. Select Glyphs by Anchor (FontLab 9)
 
 **File:** `Select_Glyphs_by_Anchor_FL9.py`
 
@@ -295,7 +333,7 @@ Scans master layers for anchor names, provides a live preview of matching glyphs
 
 ---
 
-### 8. Stem Finder Pro (FontLab 9)
+### 9. Stem Finder Pro (FontLab 9)
 
 **File:** `Stem_Finder_Pro_FL9.py`
 
