@@ -20,7 +20,8 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
    - [6. Compare Two Open Fonts (FontLab 9)](#6-compare-two-open-fonts-fontlab-9)
    - [7. Convert SVG and Expand Strokes (FontLab 9)](#7-convert-svg-and-expand-strokes-fontlab-9)
    - [8. Select Glyphs by Anchor (FontLab 9)](#8-select-glyphs-by-anchor-fontlab-9)
-   - [9. Stem Finder Pro (FontLab 9)](#9-stem-finder-pro-fontlab-9)
+   - [9. Select Glyphs from File](#9-select-glyphs-from-file)
+   - [10. Stem Finder Pro (FontLab 9)](#10-stem-finder-pro-fontlab-9)
 5. [License & Disclaimer](#license--disclaimer)
 
 ---
@@ -37,7 +38,8 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
 | [**Compare Two Open Fonts (FontLab 9)**](#6-compare-two-open-fonts-fontlab-9) | `Compare_Two_Open_Fonts_FL9.py` | A Python script for **FontLab 9** that compares the glyph sets of two currently open fonts and generates a clean, structured text report of the missing glyphs in each font. |  |
 | [**Convert SVG and Expand Strokes (FontLab 9)**](#7-convert-svg-and-expand-strokes-fontlab-9) | `Convert_SVG_and_Expand_Strokes_All_Masters_FL9.py` | A Python automation script for **FontLab 9** that converts placed SVG artwork into editable contours, ungroups elements, expands live strokes across all masters for selected glyphs, and closes the active glyph tab when finished. |  |
 | [**Select Glyphs by Anchor (FontLab 9)**](#8-select-glyphs-by-anchor-fontlab-9) | `Select_Glyphs_by_Anchor_FL9.py` | Filters and previews glyphs by anchor presence/absence and selects or opens them in a Glyph Window. | Active or All Masters |
-| [**Stem Finder Pro (FontLab 9)**](#9-stem-finder-pro-fontlab-9) | `Stem_Finder_Pro_FL9.py` | Locates straight and curved stems matching a target width `± tolerance`, highlights nodes, and opens matched glyphs. | Active or All Masters |
+| [**Select Glyphs from File**](#9-select-glyphs-from-file) | `Select_Glyphs_from_File_FL9.py` | A Python script for **FontLab 9** (also compatible with FontLab 7 & 8) that opens a native system file picker dialog to load a `.txt` or `.csv` list of glyph names and selects all matching glyphs in the active Font window. | Active or All Masters |
+| [**Stem Finder Pro (FontLab 9)**](#10-stem-finder-pro-fontlab-9) | `Stem_Finder_Pro_FL9.py` | Locates straight and curved stems matching a target width `± tolerance`, highlights nodes, and opens matched glyphs. | Active or All Masters |
 
 ---
 
@@ -333,7 +335,86 @@ Scans master layers for anchor names, provides a live preview of matching glyphs
 
 ---
 
-### 9. Stem Finder Pro (FontLab 9)
+### 9. Select Glyphs from File
+
+**File:** `Select_Glyphs_from_File_FL9.py`
+
+A Python script for **FontLab 9** (also compatible with FontLab 7 & 8) that opens a native system file picker dialog to load a `.txt` or `.csv` list of glyph names and selects all matching glyphs in the active Font window.
+
+#### Features
+
+- **Native File Picker**: Browse and select any `.txt` or `.csv` file from your computer without needing a hardcoded file path.
+- **Flexible List Formatting**: Automatically parses glyph names separated by newlines, commas, semicolons, tabs, spaces, or leading slashes (`/uni0432.ss01`).
+- **Spreadsheet & Feature Code Friendly**: Paste or export lists directly from Excel, Google Sheets, OpenType feature files, or FontLab's Text/Preview panels.
+- **Fast Index-Based Selection**: Uses fast dictionary lookups and index selection to highlight glyphs cleanly and refresh the Font window immediately.
+- **Output Summary**: Reports the loaded filename, the total number of selected glyphs, and any glyph names from the list that were not found in the active font.
+
+#### Installation
+
+1. Download `Select Glyphs from File.py` from this repository.
+2. Open **FontLab 9**.
+3. In the top menu bar, go to **Scripts > Open Scripts Folder**.
+4. Move `Select Glyphs from File.py` into the Scripts folder (or a subfolder of your choice).
+5. In FontLab 9, click **Scripts > Refresh Scripts**.
+
+The script will now appear in your **Scripts** menu as **Select Glyphs from File**.
+
+#### Usage
+
+1. Open a font in **FontLab 9** and make sure the **Font window** is active.
+2. Prepare a `.txt` or `.csv` file containing your glyph names in any of the supported formats:
+
+   **Newline-separated:**
+   ```text
+   uni0432.ss01
+   uni0433.ss01
+   uni0434.ss01
+   ```
+
+   **Comma- or space-separated:**
+   ```text
+   uni0432.ss01, uni0433.ss01, uni0434.ss01
+   ```
+
+   **Slash-prefixed (copied from FontLab Text/Features):**
+   ```text
+   /uni0432.ss01 /uni0433.ss01 /uni0434.ss01
+   ```
+
+3. Run **Scripts > Select Glyphs from File**.
+4. Choose your text or CSV file in the file picker dialog.
+5. Check the **Output** panel (`Window > Panels > Output`) to see the selection count and any missing glyph names.
+
+> **Tip:** If some selected alternates (such as `.ss01` glyphs) are not visible in the Font window, ensure the Font window view mode in the top-left toolbar is set to **Names** or **Index** (showing all glyphs) rather than a restricted Unicode range or encoding filter.
+
+#### Credits
+
+- Based on an idea by **John Hudson** ([Tiro Typeworks](https://tiro.com)).
+- Inspired by discussions on the [FontLab Forum](https://fontlab.com).
+
+#### License
+
+This project is licensed under the **MIT License**.
+
+```text
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+```
+
+#### Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+### 10. Stem Finder Pro (FontLab 9)
 
 **File:** `Stem_Finder_Pro_FL9.py`
 
