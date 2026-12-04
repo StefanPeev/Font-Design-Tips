@@ -19,9 +19,10 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
    - [5. Build Combining Diacritical Marks (FontLab 9)](#5-build-combining-diacritical-marks-fontlab-9)
    - [6. Compare Two Open Fonts (FontLab 9)](#6-compare-two-open-fonts-fontlab-9)
    - [7. Convert SVG and Expand Strokes (FontLab 9)](#7-convert-svg-and-expand-strokes-fontlab-9)
-   - [8. Select Glyphs by Anchor (FontLab 9)](#8-select-glyphs-by-anchor-fontlab-9)
-   - [9. Select Glyphs from File](#9-select-glyphs-from-file)
-   - [10. Stem Finder Pro (FontLab 9)](#10-stem-finder-pro-fontlab-9)
+   - [8. Italicize Selected (FontLab 9)](#8-italicize-selected-fontlab-9)
+   - [9. Select Glyphs by Anchor (FontLab 9)](#9-select-glyphs-by-anchor-fontlab-9)
+   - [10. Select Glyphs from File](#10-select-glyphs-from-file)
+   - [11. Stem Finder Pro (FontLab 9)](#11-stem-finder-pro-fontlab-9)
 5. [License & Disclaimer](#license--disclaimer)
 
 ---
@@ -304,8 +305,59 @@ Note: It is recommended to save a backup of your font project before running bat
 
 Distributed under the MIT License. Copyright (c) 2026 Stefan Peev. See the source file header for full license text.
 
+---
 
-### 8. Select Glyphs by Anchor (FontLab 9)
+### 8. Italicize Selected (FontLab 9)
+
+A Python script for **FontLab 9** that automates slanting selected glyphs with optical curve handle compensation, exact Bézier extreme node insertion, anchor shifting, and multi-master support via a native Qt dialog.
+
+**File:** `Italicize_Selected_FL9.py`
+
+#### Features
+
+- **Native Qt Dialog:** Set the slant angle and toggle options without editing the script.
+- **Half x-Height Pivot:** Shears outlines horizontally around half of the font's `x_height` so glyphs remain visually centered in their advance width.
+- **Optical Curve Compensation:** Re-balances opposing off-curve Bézier handle lengths along slanted stems and bowls (`0.0` to `1.0` strength) to prevent diagonal oval bulging.
+- **Exact Bézier Extreme Insertion:** Solves $B'(t) = 0$ on both $X$ and $Y$ axes for cubic and quadratic segments and inserts extreme nodes via exact de Casteljau subdivision.
+- **Anchor Shifting:** Automatically shifts anchor $X$ coordinates along the slant angle so mark attachments stay aligned.
+- **Multi-Master Support:** Applies transformations across all masters in a single pass or restricts changes to the active layer.
+- **Composite Protection:** Detects and skips pure composite glyphs so accented characters inherit the slant from their base glyphs without being double-slanted.
+- **Font Info Sync:** Optionally updates the font's `italic_angle` metadata (`-angle`).
+
+#### Requirements
+
+- **FontLab 9** (uses FontLab 9's native `fontpr` engine and bundled `PythonQt`).
+
+#### Installation
+
+1. Download `Italicize_Selected_FL9.py` from this repository.
+2. Place the file into your FontLab 9 **Scripts** folder:
+   - **macOS:** `~/Library/Application Support/FontLab/FontLab 9/Scripts/`
+   - **Windows:** `C:\Users\<YourUsername>\Documents\FontLab\FontLab 9\Scripts\`
+3. In FontLab 9, refresh your scripts via **Scripts > Update / Refresh Scripts** (or restart FontLab 9).
+
+#### Usage
+
+1. Open a font in **FontLab 9**.
+2. Highlight one or more glyphs in the **Font Window** (or open a glyph in the **Glyph Window**).
+3. Run **Scripts > Italicize Selected FL9** (or paste the script into **Window > Panels > Scripting** and click **Run**).
+4. Configure your settings in the popup dialog and click **OK**:
+   - **Angle:** Target slant angle in degrees (positive leans right, negative leans left).
+   - **Curve comp:** Handle re-balancing strength (`0.65` recommended; `0.0` disables curve compensation).
+   - **Insert extreme nodes:** Adds vertical and horizontal extreme points on slanted curves.
+   - **Shift anchors:** Moves anchors horizontally to match the slant angle.
+   - **All masters:** Processes every master in the font simultaneously.
+   - **Skip pure composites:** Skips component-only layers to avoid double-slanting.
+   - **Update Font Info angle:** Writes `-Angle` into **File > Font Info > Italic Angle**.
+5. Press **Cmd+Z** (macOS) or **Ctrl+Z** (Windows) at any time to undo.
+
+#### License
+
+MIT License — Copyright (c) 2026 Stefan Peev. See the header of `Italicize_Selected_FL9.py` for full license and disclaimer details.
+
+---
+
+### 9. Select Glyphs by Anchor (FontLab 9)
 
 **File:** `Select_Glyphs_by_Anchor_FL9.py`
 
@@ -335,7 +387,7 @@ Scans master layers for anchor names, provides a live preview of matching glyphs
 
 ---
 
-### 9. Select Glyphs from File
+### 10. Select Glyphs from File
 
 **File:** `Select_Glyphs_from_File_FL9.py`
 
@@ -414,7 +466,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-### 10. Stem Finder Pro (FontLab 9)
+### 11. Stem Finder Pro (FontLab 9)
 
 **File:** `Stem_Finder_Pro_FL9.py`
 
