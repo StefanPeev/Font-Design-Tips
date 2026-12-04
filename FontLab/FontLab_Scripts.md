@@ -20,7 +20,7 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
    - [6. Compare Two Open Fonts (FontLab 9)](#6-compare-two-open-fonts-fontlab-9)
    - [7. Convert SVG and Expand Strokes (FontLab 9)](#7-convert-svg-and-expand-strokes-fontlab-9)
    - [8. Italicize Selected (FontLab 9)](#8-italicize-selected-fontlab-9)
-   - [9. Missing Script Glyphs & Language Coverage (FontLab 9)](#9-missing-script-glyphs-&-language-coverage-fontlab-9)
+   - [9. Missing Script Glyphs & Language Coverage (FontLab 9)](#9-missing-script-glyphs-and-language-coverage-fontlab-9)
    - [10. Select Glyphs by Anchor (FontLab 9)](#10-select-glyphs-by-anchor-fontlab-9)
    - [11. Select Glyphs from File](#11-select-glyphs-from-file)
    - [12. Stem Finder Pro (FontLab 9)](#12-stem-finder-pro-fontlab-9)
@@ -40,7 +40,7 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
 | [**Compare Two Open Fonts (FontLab 9)**](#6-compare-two-open-fonts-fontlab-9) | `Compare_Two_Open_Fonts_FL9.py` | A Python script for **FontLab 9** that compares the glyph sets of two currently open fonts and generates a clean, structured text report of the missing glyphs in each font. |  |
 | [**Convert SVG and Expand Strokes (FontLab 9)**](#7-convert-svg-and-expand-strokes-fontlab-9) | `Convert_SVG_and_Expand_Strokes_All_Masters_FL9.py` | A Python automation script for **FontLab 9** that converts placed SVG artwork into editable contours, ungroups elements, expands live strokes across all masters for selected glyphs, and closes the active glyph tab when finished. |  |
 | [**Italicize Selected (FontLab 9)**](#8-italicize-selected-fontlab-9) | `Italicize_Selected_FL9.py` | A Python script for **FontLab 9** that automates slanting selected glyphs with optical curve handle compensation, exact Bézier extreme node insertion, anchor shifting, and multi-master support via a native Qt dialog. | All Masters |
-| [**Missing Script Glyphs & Language Coverage (FontLab 9)**](#9-missing-script-glyphs-&-language-coverage-fontlab-9) | `Missing_Script_Glyphs_FL9.py` | A Python script for **FontLab 9** that checks Unicode script coverage and European Latin, Cyrillic, and Greek orthography language support in your open font, listing every missing character by Unicode codepoint and glyph name with an option to automatically generate red-marked empty glyph slots. |  |
+| [**Missing Script Glyphs and Language Coverage (FontLab 9)**](#9-missing-script-glyphs-and-language-coverage-fontlab-9) | `Missing_Script_Glyphs_FL9.py` | A Python script for **FontLab 9** that checks Unicode script coverage and European Latin, Cyrillic, and Greek orthography language support in your open font, listing every missing character by Unicode codepoint and glyph name with an option to automatically generate red-marked empty glyph slots. |  |
 | [**Select Glyphs by Anchor (FontLab 9)**](#10-select-glyphs-by-anchor-fontlab-9) | `Select_Glyphs_by_Anchor_FL9.py` | Filters and previews glyphs by anchor presence/absence and selects or opens them in a Glyph Window. | Active or All Masters |
 | [**Select Glyphs from File**](#11-select-glyphs-from-file) | `Select_Glyphs_from_File_FL9.py` | A Python script for **FontLab 9** (also compatible with FontLab 7 & 8) that opens a native system file picker dialog to load a `.txt` or `.csv` list of glyph names and selects all matching glyphs in the active Font window. | Active or All Masters |
 | [**Stem Finder Pro (FontLab 9)**](#12-stem-finder-pro-fontlab-9) | `Stem_Finder_Pro_FL9.py` | Locates straight and curved stems matching a target width `± tolerance`, highlights nodes, and opens matched glyphs. | Active or All Masters |
@@ -360,7 +360,7 @@ MIT License — Copyright (c) 2026 Stefan Peev. See the header of `Italicize_Sel
 
 ---
 
-### 9. Missing Script Glyphs & Language Coverage (FontLab 9)
+### 9. Missing Script Glyphs and Language Coverage (FontLab 9)
 
 **File:** `Missing_Script_Glyphs_FL9.py`
 
