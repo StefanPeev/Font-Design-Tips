@@ -20,7 +20,7 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
    - [6. Compare Two Open Fonts (FontLab 9)](#6-compare-two-open-fonts-fontlab-9)
    - [7. Convert SVG and Expand Strokes (FontLab 9)](#7-convert-svg-and-expand-strokes-fontlab-9)
    - [8. Italicize Selected (FontLab 9)](#8-italicize-selected-fontlab-9)
-   - [9. Missing Script Glyphs & Language Coverage (FontLab 9)](#9-missing-script-glyphs-and-language-coverage-fontlab-9)
+   - [9. Missing Script Glyphs and Language Coverage (FontLab 9)](#9-missing-script-glyphs-and-language-coverage-fontlab-9)
    - [10. Select Glyphs by Anchor (FontLab 9)](#10-select-glyphs-by-anchor-fontlab-9)
    - [11. Select Glyphs from File](#11-select-glyphs-from-file)
    - [12. Stem Finder Pro (FontLab 9)](#12-stem-finder-pro-fontlab-9)
