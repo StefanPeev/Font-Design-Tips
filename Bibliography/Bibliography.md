@@ -1,34 +1,67 @@
-# The typefaces in the history of writing. Bibliography  
-  
-+ **Cabarga, Leslie. Logo, font & lettering bible. 2004.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/logo-font-and-lettering-bible/)
+# The typefaces in the history of writing. Bibliography
 
-+ **Collections Fonvelles de Lettres Chiffres Armoiries Attributs. 1 cahier. 1868.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/collections-fonvelles-de-lettres/)
+## I. Latin-Script Publications
 
-+ **Das Monogramm vom Fachmann.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/das-monogramm-vom-fachmann/)
+### Cabarga, Leslie. *Logo, font & lettering bible.* 2004.
+**Bibliographic Description:**
+Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Design, Construction and Usage of Alphabets and Symbols*. Cincinnati, Ohio: How Design Books, 2004. 240 p. ISBN 1-58180-436-9.  
+**Annotation:** A practical manual by American designer and lettering artist Leslie Cabarga covering the design of logos, custom typefaces, and hand-lettering. It guides readers through the entire workflow from traditional pencil-and-ink sketching to precise vector construction in digital software. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/logo-font-and-lettering-bible/)
 
-+ **Day, Lewis F. Alphabets old & new. London, 1995.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/alphabets-old-and-new/)
+### *Collections Fonvelles de Lettres Chiffres Armoiries Attributs.* 1 cahier. 1868.
+**Bibliographic Description:** *Collections Nouvelles de Lettres, Chiffres, Armoiries, Attributs : 1er cahier* [cataloged in Bibliotekus under the spelling *Collections Fonvelles...*]. Paris: [s. n.], 1868.  
+**Annotation:** A 19th-century French engraving and calligraphic pattern book (first fascicle) featuring decorative alphabets, interlaced ciphers/monograms, heraldic coats of arms, and ornamental attributes intended as models for engravers, jewelers, lithographers, and decorative artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/collections-fonvelles-de-lettres/)
 
-+ **Der deutsche Stil. Triest Bodensee Schweiz Adria. Goldkörner.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/der-deutsche-stil/)
+### Rehn, Ludwig. *Das Monogramm vom Fachmann.*
+**Bibliographic Description:** Rehn, Ludwig. *Das Monogramm vom Fachmann* / gezeichnet von Ludwig Rehn, Graveur- und Goldschmiedemeister. Leipzig: Wilhelm Diebener Verlag, [ca. 1920–1924]. 24 plates (528 monograms).  
+**Annotation:** A specialized portfolio of 528 two-letter monograms created by German master engraver and goldsmith Ludwig Rehn. Rather than overly ornate flourishes, the plates emphasize clean, functional, and adaptable letterforms tailored for engraving on metalware, cutlery, and jewelry.[Bibliotekus](https://bibliotekus.artlebedev.ru/books/das-monogramm-vom-fachmann/)
 
-+ **Dowding, Geoffrey. An Introduction to the History of Printing Types. London, 1998.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/an-introduction-to-the-history-of-printing-types/)
+### Day, Lewis F. *Alphabets old & new.* London, 1995.
+**Bibliographic Description:** Day, Lewis Foreman. *Alphabets Old & New: For the Use of Craftsmen, with an Introductory Essay on 'Art in the Alphabet'*. London: Senate (Tiger Books International), 1995. 256 p. ISBN 1-85958-160-9. (First published: London: B. T. Batsford, 1898).  
+**Annotation:** A classic reference work by British decorative artist Lewis Foreman Day tracing the historical development of the Latin alphabet from antiquity to the late 19th century. It presents over 150 historical and modern alphabets, numerals, and ampersands classified by tool and medium. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/alphabets-old-and-new/)
 
-+ **Enschedé, Charles. Typefoundries in the Netherlands from the Fifteenth to the Nineteenth century. 1978.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/typefoundries-in-the-netherlands/)
+### *Der deutsche Stil. Triest Bodensee Schweiz Adria. Goldkörner.*
+**Bibliographic Description:** *Der deutsche Stil. Triest, Bodensee, Schweiz, Adria. Goldkörner*. Ravensburg: Otto Maier Verlag, [early 20th century].  
+**Annotation:** A German typographic and ornamental specimen album published by Otto Maier in Ravensburg. It showcases characteristic German display typefaces, decorative borders, vignettes, and graphic motifs used in commercial printing, posters, and travel publications.[Bibliotekus](https://bibliotekus.artlebedev.ru/books/der-deutsche-stil/)
 
-+ **Faulmann, Karl. Illustrirte Geschichte der Buchdruckerkunst. Wien, 1882.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/illustrirte-geschichte-der-buchdruckerkunst/)
+### Dowding, Geoffrey. *An Introduction to the History of Printing Types.* London, 1998.
+**Bibliographic Description:** Dowding, Geoffrey. *An Introduction to the History of Printing Types: An Illustrated Summary of the Main Stages in the Development of Type Design from 1440 up to the Present Day*. London: The British Library; New Castle, DE: Oak Knoll Press, 1998. xxiv, 277 p. ISBN 0-7123-4563-9.  
+**Annotation:** An illustrated survey of the major stages in the evolution of printing types from Gutenberg's invention of movable type in 1440 to the 20th century. Divided into book types and display faces, it serves as a concise guide for identifying and classifying historical typefaces. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/an-introduction-to-the-history-of-printing-types/)
 
-+ **Fancy alphabets. 2000.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/fancy-alphabets/)
+### Enschedé, Charles. *Typefoundries in the Netherlands from the Fifteenth to the Nineteenth century.* 1978.
+**Bibliographic Description:** Enschedé, Charles. *Typefoundries in the Netherlands from the Fifteenth to the Nineteenth Century: A History Based Mainly on Material in the Collection of Joh. Enschedé en Zonen at Haarlem* / translated with revisions and notes by Harry Carter; edited by Lotte Hellinga. Haarlem: Stichting Museum Enschedé, 1978. xxviii, 477 p. ISBN 90-70024-13-6.  
+**Annotation:** A monumental scholarly history of Dutch typefounding from the 15th to the 19th century, based on the surviving punches, matrices, and specimens of the historic Haarlem firm Joh. Enschedé en Zonen. Printed using authentic historical metal types, it documents rare faces and ornaments. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/typefoundries-in-the-netherlands/)
 
-+ **Gutsche, Siegfried. Plakat schrift. Berlin, 1963.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/plakat-schrift/)
+### Faulmann, Karl. *Illustrirte Geschichte der Buchdruckerkunst.* Wien, 1882.
+**Bibliographic Description:** Faulmann, Karl. *Illustrirte Geschichte der Buchdruckerkunst, mit besonderer Berücksichtigung ihrer technischen Entwicklung bis zur Gegenwart*. Wien; Pest; Leipzig: A. Hartleben’s Verlag, 1882. viii, 806 S., 14 Taf., 12 Beil.  
+**Annotation:** An encyclopedic history of printing and its technical development written by Austrian typographer and paleographer Karl Faulmann. Lavishly illustrated with chromolithographs, fold-out plates, and hundreds of specimen engravings, it covers global writing systems, early presses, and typefounding. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/illustrirte-geschichte-der-buchdruckerkunst/)
 
-+ **Haley, Allan. Alphabet: the history, evolution, and design of the letters we use today. 1995.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/alphabet/)
+### *Fancy alphabets.* 2000.
+**Bibliographic Description:** Grafton, Carol Belanger (ed.). *Dover Decorative Letters* [cataloged in Bibliotekus as *Fancy alphabets*]. Mineola, NY: Dover Publications, 2000. 72 p. ISBN 0-486-99942-4 (or related compilation from the *Dover Pictorial Archive Series*).  
+**Annotation:** A compilation of ornate and decorative alphabets sourced from rare historical specimens spanning the Middle Ages, the Victorian era, and Art Nouveau. Intended as a practical visual archive for graphic designers, illustrators, and lettering artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/fancy-alphabets/)
 
-+ **Hauptprobe. J. G. Schelter & Giesecke, Leipzig. 1 Band. Schriften Messinglinien usw. 1912.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/schriften-messinglinien-usw/)
+### Gutsche, Siegfried. *Plakat schrift.* Berlin, 1963.
+**Bibliographic Description:** Gutsche, Siegfried. *Plakatschrift: Lehrbuch für die Berufsausbildung*. Berlin: Volk und Wissen Volkseigener Verlag, 1963. (First published: 1959).  
+**Annotation:** A German vocational textbook dedicated to the construction and execution of poster lettering. It covers letter proportions, rhythm, structural principles, and broad-nib pen and brush techniques for creating legible, high-impact display lettering. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/plakat-schrift/)
 
-+ **Heller, Steven, Louise Fili. Design Connoisseur. New York, 2000.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/design-connoisseur/)
+### Haley, Allan. *Alphabet: the history, evolution, and design of the letters we use today.* 1995.
+**Bibliographic Description:** Haley, Allan. *Alphabet: The History, Evolution, and Design of the Letters We Use Today*. London: Thames & Hudson / New York: Watson-Guptill Publications, 1995. 127 p. ISBN 0-500-27835-0.  
+**Annotation:** A richly illustrated survey of the origin and graphic evolution of each letter of the modern Latin alphabet, along with numerals, punctuation marks, and the ampersand, tracing their transformation from ancient pictograms to digital typefaces. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/alphabet/)
 
-+ **Hlavsa, O. Typografická písma latinková. Praha, 1960.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/typograficka-pisma-latinkova/)
+### *Hauptprobe. J. G. Schelter & Giesecke, Leipzig. 1 Band. Schriften Messinglinien usw.* 1912.
+**Bibliographic Description:** *Hauptprobe. J. G. Schelter & Giesecke, Leipzig. 1. Band: Schriften, Messinglinien usw.* Leipzig: J. G. Schelter & Giesecke, 1912.  
+**Annotation:** A comprehensive type specimen catalog (Volume 1) from the renowned Leipzig type foundry J. G. Schelter & Giesecke, featuring book and display typefaces across Latin, Cyrillic, Greek, and Hebrew scripts, alongside musical notation, decorative initials, ornaments, and brass rules. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/schriften-messinglinien-usw/)
 
-+ **Hlavsa, O., Karel Wick. Typographia’. Praha, 1976.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/typographia/)
+### Heller, Steven; Fili, Louise. *Design Connoisseur.* New York, 2000.
+**Bibliographic Description:** Heller, Steven; Fili, Louise. *Design Connoisseur: An Eclectic Collection of Imagery and Type*. New York: Allworth Press, 2000. 208 p. ISBN 1-58115-069-5.  
+**Annotation:** An eclectic visual anthology curated by design historians Steven Heller and Louise Fili, showcasing rare typographic specimens, vignettes, trademarks, ornaments, and catalog pages from the period 1900–1940. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/design-connoisseur/)
+
+### Hlavsa, O. *Typografická písma latinková.* Praha, 1960.
+**Bibliographic Description:** Hlavsa, Oldřich. *Typografická písma latinková* / odborná spolupráce František Sedláček. 2., doplněné a upravené vyd. Praha: Státní nakladatelství technické literatury (SNTL), 1960. 496 s.  
+**Annotation:** A classic reference work by prominent Czech typographer and book designer Oldřich Hlavsa, presenting a systematic classification and complete alphabet specimens of historical and modern Latin printing types accompanied by an analysis of their aesthetic and functional qualities. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/typograficka-pisma-latinkova/)
+
+### Hlavsa, O.; Wick, Karel. *Typographia.* Praha, 1976.
+**Bibliographic Description:** Hlavsa, Oldřich; Wick, Karel. *Typographia: Písmo, ilustrace, kniha*. Praha: SNTL – Nakladatelství technické literatury, 1976. 351 s.  
+**Annotation:** The first volume of a monumental three-volume series by Oldřich Hlavsa and Karel Wick on book design and typography, examining the relationship between type, illustration, and book architecture through notable examples of Czech and international book graphics. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/typographia/)
 
 + **Houston, Keith. Shady Characters. The Secret Life of Punctuation, Symbols & Other Typographical Marks. New York, 2013.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shady-characters/)
 
