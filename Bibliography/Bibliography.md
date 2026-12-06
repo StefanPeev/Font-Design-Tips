@@ -63,59 +63,115 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** Hlavsa, Oldřich; Wick, Karel. *Typographia: Písmo, ilustrace, kniha*. Praha: SNTL – Nakladatelství technické literatury, 1976. 351 s.  
 **Annotation:** The first volume of a monumental three-volume series by Oldřich Hlavsa and Karel Wick on book design and typography, examining the relationship between type, illustration, and book architecture through notable examples of Czech and international book graphics. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/typographia/)
 
-+ **Houston, Keith. Shady Characters. The Secret Life of Punctuation, Symbols & Other Typographical Marks. New York, 2013.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shady-characters/)
+### Houston, Keith. *Shady Characters. The Secret Life of Punctuation, Symbols & Other Typographical Marks.* New York, 2013.
+**Bibliographic Description:** Houston, Keith. *Shady Characters: The Secret Life of Punctuation, Symbols & Other Typographical Marks*. New York; London: W. W. Norton & Company, 2013. 352 p. ISBN 978-0-393-06442-1.  
+**Annotation:** An engaging exploration of the hidden history of punctuation marks and typographical symbols from antiquity to the digital age, tracing the origins and cultural evolution of the ampersand (`&`), octothorpe (`#`), at sign (`@`), pilcrow (`¶`), interrobang (`‽`), dash, and manicule (`☞`). [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shady-characters/)
 
-+ **Johnston, E. Writing & Illuminating & Lettering. Toronto, 1995.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/writing-illuminating-lettering/)
+### Johnston, E. *Writing & Illuminating & Lettering.* Toronto, 1995.
+**Bibliographic Description:** Johnston, Edward. *Writing & Illuminating & Lettering*. New York; Toronto: Dover Publications (Courier Corporation), 1995. 434 p. ISBN 0-486-28534-0. (First published: London: John Hogg, 1906).  
+**Annotation:** The foundational treatise by Edward Johnston, the father of modern calligraphy, offering a comprehensive practical and theoretical manual on broad-edged pen writing, manuscript illumination and gilding, and formal lettering on paper, stone, metal, and wood. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/writing-illuminating-lettering/)
 
-+ **Kapr, Albert. Schriftkunst. Geschichte, Anatomie und Schönheit der lateinischen Buchstaben. Dresden, 1971.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/schriftkunst/)
+### Kapr, Albert. *Schriftkunst. Geschichte, Anatomie und Schönheit der lateinischen Buchstaben.* Dresden, 1971.
+**Bibliographic Description:** Kapr, Albert. *Schriftkunst: Geschichte, Anatomie und Schönheit der lateinischen Buchstaben*. Dresden: VEB Verlag der Kunst, 1971. 467 S.  
+**Annotation:** A seminal monograph by renowned German typographer and educator Albert Kapr examining in depth the history, anatomy, proportions, and aesthetics of Latin letterforms from Roman square capitals to contemporary typography, illustrated with extensive structural diagrams and specimens. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/schriftkunst/)
 
-+ **Kennedy, Paul E. Modern Display Alphabets: 100 Complete Fonts. 1974.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/modern-display-alphabets/)
+### Kennedy, Paul E. *Modern Display Alphabets: 100 Complete Fonts.* 1974.
+**Bibliographic Description:** Kennedy, Paul E. (sel.). *Modern Display Alphabets: 100 Complete Fonts*. New York: Dover Publications, 1974. 102 p. (Dover Pictorial Archive Series). ISBN 0-486-23097-X.  
+**Annotation:** A catalog of 100 complete display fonts (uppercase, lowercase, numerals, and punctuation) from the phototypesetting era of the 1960s and 1970s, showcasing distinctive titling, inline, shadowed, and experimental typefaces used in advertising, posters, and packaging. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/modern-display-alphabets/)
 
-+ **Korger, Hildegard. Handbook of Type and Lettering. London, 1992.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/handbook-of-type-and-lettering/)
+### Korger, Hildegard. *Handbook of Type and Lettering.* London, 1992.
+**Bibliographic Description:** Korger, Hildegard. *Handbook of Type and Lettering*. New York: Design Press / London: Lund Humphries, 1992. 256 p. ISBN 0-8306-1834-1 (US) / 0-85331-625-2 (UK).  
+**Annotation:** A systematic instructional and practical handbook on calligraphy, hand-lettering, and typography featuring exercises with various writing tools, specimens of historical and modern letterforms, and examples of their application in posters, books, and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/handbook-of-type-and-lettering/)
 
-+ **LinoType Library. 2001.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/linotype-library/)
+### *LinoType Library.* 2001.
+**Bibliographic Description:** *Linotype Library: Font Explorer / Type Index*. Bad Homburg: Linotype Library GmbH, 2001.  
+**Annotation:** Official type catalog of the German type foundry Linotype Library from the early 21st century, presenting classified specimens and technical specifications for thousands of digital typefaces, including classics like Helvetica, Univers, Frutiger, Sabon, and Optima. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/linotype-library/)
 
-+ **McLean, Ruari. Jan Tschichold: A Life in Tipography. 1997.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/a-life-in-tipography/)
+### McLean, Ruari. *Jan Tschichold: A Life in Tipography.* 1997.
+**Bibliographic Description:** McLean, Ruari. *Jan Tschichold: A Life in Typography*. New York: Princeton Architectural Press, 1997. 128 p. ISBN 1-56898-084-1.  
+**Annotation:** A biographical and visual study by Ruari McLean dedicated to the life and career of Jan Tschichold (1902–1974), tracing his evolution from his revolutionary modernist manifesto *Die neue Typographie* (1928) to his return to classical symmetry and his redesign of Penguin Books. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/a-life-in-tipography/)
 
-+ **Medieval Texts and Images: Studies оf Manuscripts from the Middle Agеs. 1992.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/medieval-texts-and-images/)
+### *Medieval Texts and Images: Studies оf Manuscripts from the Middle Agеs.* 1992.
+**Bibliographic Description:** Manion, Margaret M.; Muir, Bernard J. (eds.). *Medieval Texts and Images: Studies of Manuscripts from the Middle Ages*. Chur; Philadelphia: Harwood Academic Publishers, 1992. xx, 224 p. ISBN 3-7186-5133-5.  
+**Annotation:** A collection of scholarly essays examining the interplay between text, calligraphy, and miniature painting in medieval illuminated manuscripts, analyzing Books of Hours, breviaries, and liturgical books from the 13th to the 15th century. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/medieval-texts-and-images/)
 
-+ **Muzika, František. Die schöne Schrift in der Entwicklung des lateinischen Alphabets. I. 1965.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/die-sch%C3%B6ne-schrift-1/)
+### Muzika, František. *Die schöne Schrift in der Entwicklung des lateinischen Alphabets. I.* 1965.
+**Bibliographic Description:** Muzika, František. *Die schöne Schrift in der Entwicklung des lateinischen Alphabets*. Band I. Hanau am Main: Verlag Werner Dausien / Prag: Artia, 1965. 702 S.  
+**Annotation:** The first volume of a monumental two-volume treatise by Czech artist, typographer, and script historian František Muzika (German edition of *Krásné písmo ve vývoji latinky*), tracing the development of handwritten and monumental Latin letterforms from Roman inscriptions, uncial, and Carolingian minuscule to Gothic and humanist scripts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/die-sch%C3%B6ne-schrift-1/)
 
-+ **Muzika, František. Die schöne Schrift in der Entwicklung des lateinischen Alphabets. II. 1965.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/die-sch%C3%B6ne-schrift-2/)
+### Muzika, František. *Die schöne Schrift in der Entwicklung des lateinischen Alphabets. II.* 1965.
+**Bibliographic Description:** Muzika, František. *Die schöne Schrift in der Entwicklung des lateinischen Alphabets*. Band II. Hanau am Main: Verlag Werner Dausien / Prag: Artia, 1965. 669 S.  
+**Annotation:** The second volume of František Muzika's comprehensive history of the Latin alphabet, dedicated to the evolution of printing types from Gutenberg's movable type through the Renaissance, Baroque, and Neoclassical periods up to 20th-century typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/die-sch%C3%B6ne-schrift-2/)
 
-+ **ParaType. Originals. 1. Moscow, 1997.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/paratype-originals-1/)
+### *ParaType. Originals. 1.* Moscow, 1997.
+**Bibliographic Description:** *ParaType. Originals. 1: Каталог шрифтов*. Moscow: Parallel Graphics (ParaType), 1997.  
+**Annotation:** The first original type specimen catalog of the leading Russian type foundry ParaType (formerly Parallel Graphics), showcasing digital Cyrillic and Latin typefaces designed or adapted by Vladimir Yefimov and his colleagues during the 1990s. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/paratype-originals-1/)
 
-+ **ParaType. Addendum. 2. Moscow, 2000.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/paratype-addendum-2/)
+### *ParaType. Addendum. 2.* Moscow, 2000.
+**Bibliographic Description:** *ParaType. Addendum. 2: Каталог шрифтов*. Moscow: ParaType, 2000.  
+**Annotation:** The second addendum to the main ParaType type specimen catalog, documenting new text, display, and script font families with Cyrillic support released up to the year 2000. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/paratype-addendum-2/)
 
-+ **Sassoon, Rosemary. The Practical Guide to Lettering & Applied Calligraphy. New York, 1985.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/the-practical-guide-to-lettering/)
+### Sassoon, Rosemary. *The Practical Guide to Lettering & Applied Calligraphy.* New York, 1985.
+**Bibliographic Description:** Sassoon, Rosemary. *The Practical Guide to Lettering & Applied Calligraphy*. London: Thames and Hudson / New York: Abrams, 1985. 112 p. ISBN 0-500-27366-9.  
+**Annotation:** A hands-on instructional manual by British calligrapher and letterform researcher Rosemary Sassoon covering the fundamentals of broad-edged pen calligraphy alongside applied techniques for lettering on non-paper surfaces such as stone, wood, glass, metal, and textiles. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/the-practical-guide-to-lettering/)
 
-+ **Schenk, Walter. Die Schrift im Malerhandwerk. Leipzig, 1958.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/die-schrift-im-malerhandwerk/)
+### Schenk, Walter. *Die Schrift im Malerhandwerk.* Leipzig, 1958.
+**Bibliographic Description:** Schenk, Walter. *Die Schrift im Malerhandwerk: Vorlagen und Anleitungen für das Maler-, Lackierer- und Schilderhersteller-Handwerk*. Leipzig: Fachbuchverlag, 1958. 93 S. (First published: 1955).  
+**Annotation:** A professional trade handbook for sign painters, decorators, and lettering artisans, providing theoretical guidelines and practical construction plates for proportions, layout, and brush-lettering execution on facades, signage, and vehicles. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/die-schrift-im-malerhandwerk/)
 
-+ **Schriften-Atlas. Собрание различных шрифтов, инициал и монограмм разных времен.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/schriften-atlas/)
+### Petzendorfer, Ludwig. *Schriften-Atlas. Собрание различных шрифтов, инициал и монограмм разных времен.*
+**Bibliographic Description:** Petzendorfer, Ludwig. *Schriften-Atlas: Eine Sammlung der wichtigsten Schreib- und Druckschriften aus alter und neuer Zeit, nebst Initialen, Monogrammen, Wappen, Landesfarben und heraldischen Motiven* [cataloged in Bibliotekus under the subtitle *Собрание различных шрифтов, инициал и монограмм разных времен*]. Stuttgart: Julius Hoffmann Verlag, 1889.  
+**Annotation:** A celebrated late-19th-century German graphic atlas compiled by Ludwig Petzendorfer, featuring an extensive collection of historical and contemporary manuscript and printing types (including Slavic and Eastern scripts), decorative initials, monograms, coats of arms, and heraldic motifs. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/schriften-atlas/)
 
-+ **Szántó, Tibor. Abetű. Budapest, 1982.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/abetu/)
+### Szántó, Tibor. *Abetű.* Budapest, 1982.
+**Bibliographic Description:** Szántó, Tibor. *A betű: A betűtörténet és a korszerű betűművészet rövid áttekintése*. Budapest: Akadémiai Kiadó, 1982. 544 p. ISBN 963-05-0327-1.  
+**Annotation:** A landmark Hungarian monograph by typographer and book artist Tibor Szántó (*The Letter: A Brief Survey of Letter History and Contemporary Lettering Art*), tracing the evolution of writing and printing from antiquity to modernism, illustrated with hundreds of historical specimens and contemporary typefaces. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/abetu/)
 
-+ **The International Typebook. London: Studio Editions, 1992.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/the-international-typebook/)
+### *The International Typebook.* London: Studio Editions, 1992.
+**Bibliographic Description:** *The International Typebook*. London: Studio Editions, 1992.  
+**Annotation:** A comprehensive visual specimen reference cataloging hundreds of international serif, sans-serif, script, and display typefaces, organized systematically to aid graphic designers and typographers in typeface identification, pairing, and selection. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/the-international-typebook/)
 
-+ **Toots, Villu. 300 Burtu veidi. Riga, 1960.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/300-burtu-veidi/)
+### Toots, Villu. *300 Burtu veidi.* Riga, 1960.
+**Bibliographic Description:** Toots, Villu. *300 burtu veidi*. Rīga: Latvijas Valsts izdevniecība, 1960.  
+**Annotation:** A classic Latvian-language anthology of 300 calligraphic, drawn, and typographic alphabets compiled by renowned Estonian calligrapher and book designer Villu Toots, showcasing historical scripts, expressive hand-lettering, and modern display letterforms. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/300-burtu-veidi/)
 
-+ **Tracy, Walter. Letters of Credit. 2003.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/letters-of-credit/)
+### Tracy, Walter. *Letters of Credit.* 2003.
+**Bibliographic Description:** Tracy, Walter. *Letters of Credit: A View of Type Design*. Boston: David R. Godine, Publisher, 2003. 219 p. ISBN 978-1-56792-240-0. (First published: London: Gordon Fraser, 1986).  
+**Annotation:** A seminal work on type design theory and criticism by British typographer and Linotype type director Walter Tracy, covering essential technical aspects of type production—such as letter spacing, legibility, and proportional harmony—alongside critical profiles of influential type designers including Jan van Krimpen, Stanley Morison, Frederic Goudy, and W. A. Dwiggins. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/letters-of-credit/)
 
-+ **Treasury of Calligraphy. N. Y., 1984.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/treasury-of-calligraphy/)
+### *Treasury of Calligraphy.* N. Y., 1984.
+**Bibliographic Description:** *Treasury of Calligraphy: 219 Great Examples, 1522–1840* / edited by Jan Tschichold. New York: Dover Publications, Inc., 1984. 219 p. ISBN 0-486-24700-7.  
+**Annotation:** A curated visual anthology compiled by Jan Tschichold featuring 219 masterworks of European calligraphy from the 16th to the 19th century, showcasing historic writing manuals, copperplate flourishes, chancery cursives, and ornamental penmanship. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/treasury-of-calligraphy/)
 
-+ **Tschichold, Jan. Die neue Typographie. Berlin, 1987.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/die-neue-typographie/)
+### Tschichold, Jan. *Die neue Typographie.* Berlin, 1987.
+**Bibliographic Description:** Tschichold, Jan. *Die neue Typographie: Ein Handbuch für zeitgemäss Schaffende*. 2. Auflage (Reprint der Originalausgabe Berlin 1928). Berlin: Brinkmann & Bose, 1987. 240 S. ISBN 3-922660-20-7.  
+**Annotation:** A facsimile reprint of Jan Tschichold's revolutionary 1928 modernist manifesto advocating asymmetrical layouts, sans-serif typefaces, standardized DIN paper formats, and functional visual clarity over traditional centered book typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/die-neue-typographie/)
 
-+ **Type. A Visual History of Typefaces and Graphic Styles. Vol. I. 1628-1900. Köln, 2009.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/a-visual-history-of-typefaces-and-graphic-styles/1)
+### *Type. A Visual History of Typefaces and Graphic Styles. Vol. I. 1628-1900.* Köln, 2009.
+**Bibliographic Description:** De Jong, Cees W.; Purvis, Alston W.; Tholenaar, Jan (eds.). *Type: A Visual History of Typefaces and Graphic Styles*. Vol. 1: 1628–1900. Köln: Taschen, 2009. 360 p. ISBN 978-3-8365-1101-8.  
+**Annotation:** A richly illustrated historical survey drawn from the renowned Jan Tholenaar collection of rare type specimen books, documenting the evolution of printing types, decorative initials, and graphic ornaments from the early 17th century through the end of the 19th century. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/a-visual-history-of-typefaces-and-graphic-styles/1)
 
-+ **Type Cosmic. Digital type collection Serif. 1994.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/type-cosmic-serif/)
+### *Type Cosmic. Digital type collection Serif.* 1994.
+**Bibliographic Description:** *Type Cosmic: Digital Type Collection. Serif* / Institute of Typography Engineering Research. Tokyo: Evergreen, 1994.  
+**Annotation:** A mid-1990s digital type specimen catalog compiled by the Institute of Typography Engineering Research, presenting an extensive library of serif PostScript and TrueType fonts for desktop publishing and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/type-cosmic-serif/)
 
-+ **Williams, Robin. The Non-Designer’s Type Book. 1998.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/the-non-designers-type-book/)
+### Williams, Robin. *The Non-Designer’s Type Book.* 1998.
+**Bibliographic Description:** Williams, Robin. *The Non-Designer’s Type Book: Insights and Techniques for Creating Professional-Level Type*. Berkeley, CA: Peachpit Press, 1998. 224 p. ISBN 0-201-35367-9.  
+**Annotation:** An accessible, practical guide to typographic craft and micro-typography covering punctuation rules, kerning, tracking, leading, font pairing, and visual hierarchy for everyday publishing and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/the-non-designers-type-book/)
 
-+ **Woolman, Matthew. A Type detective story. Episode One: The Crime Scene. 1997.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/a-type-detective-story/)
+### Woolman, Matthew. *A Type detective story. Episode One: The Crime Scene.* 1997.
+**Bibliographic Description:** Woolman, Matthew. *A Type Detective Story: Episode One: The Crime Scene*. Crans-Près-Céligny, Switzerland: RotoVision, 1997. 128 p. ISBN 2-88046-326-2.  
+**Annotation:** A visually inventive introduction to typeface anatomy, classification, and forensic type identification structured as a detective mystery, helping designers distinguish subtle structural traits across historical and contemporary typefaces. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/a-type-detective-story/)
 
-+ **Адрианов, В. Н. Шрифты для карт и планов. Москва, 1939.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-dlya-kart-i-planov/)
+## II. Cyrillic-Script Publications
 
-+ **Акользин. Краткая теория искусства письма, предназначенная для диктанта и переписки учащимся писать. Москва, 1877.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kratkaya-teoriya-iskusstva-pisma/)
+### Адрианов, В. Н. *Шрифты для карт и планов.* Москва, 1939.
+**Bibliographic Description:** Адрианов, В. Н. *Шрифты для карт и планов* [Fonts for Maps and Plans]. Москва: Редбюро ГУГК при СНК СССР, 1939.  
+**Annotation:** A specialized cartographic lettering manual by Russian and Soviet cartographer Vladimir Nikolayevich Adrianov, presenting standardized Cyrillic and Latin alphabets, proportions, and construction rules for geographical maps, topographic plans, and technical drawings. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-dlya-kart-i-planov/)
+
+### Акользин. *Краткая теория искусства письма, предназначенная для диктанта и переписки учащимся писать.* Москва, 1877.
+**Bibliographic Description:** Акользин. *Краткая теория искусства письма, предназначенная для диктанта и переписки учащимся писать* [A Brief Theory of the Art of Writing, Intended for Dictation and Copying by Students Learning to Write]. Москва: Скоропечатня Гербека, 1877.  
+**Annotation:** A late-19th-century Russian pedagogical manual on penmanship and calligraphy providing concise theoretical instructions on posture, pen hold, letter proportions, and cursive rhythm for students practicing dictation and transcription. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kratkaya-teoriya-iskusstva-pisma/)
 
 + **Акционерное общество „Словолитни О. И. Леман“. С. Петербург и Москва.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/aktsionernoye-obschestvo-slovolitni/)
 
