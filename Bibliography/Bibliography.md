@@ -173,247 +173,487 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** Акользин. *Краткая теория искусства письма, предназначенная для диктанта и переписки учащимся писать* [A Brief Theory of the Art of Writing, Intended for Dictation and Copying by Students Learning to Write]. Москва: Скоропечатня Гербека, 1877.  
 **Annotation:** A late-19th-century Russian pedagogical manual on penmanship and calligraphy providing concise theoretical instructions on posture, pen hold, letter proportions, and cursive rhythm for students practicing dictation and transcription. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kratkaya-teoriya-iskusstva-pisma/)
 
-+ **Акционерное общество „Словолитни О. И. Леман“. С. Петербург и Москва.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/aktsionernoye-obschestvo-slovolitni/)
-
-+ **Альбом шрифтов. 1941 г. 1940.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/albom-shriftov-1941/)
-
-+ **Альбрехт Дюрер о шрифте. Москва, 1981.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/albrekht-dyurer-o-shrifte/)
-
-+ **Анисимов, В. И. Основы и рисование печатного шрифта. Петроград, 1922.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/osnovy-i-risovaniye-pechatnogo-shrifta/)
-
-+ **Барышников, Г. M., А. Ю. Бизяев, B. B. Ефимов, A. A. Моисеев, Э. И. Почтарь,  Ю. А. Ярмола. Шрифты. Разработка и использование. Москва. Издательство ЭКОМ, 1997, 288 с.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-razrabotka-i-ispolzovaniye/)
-
-+ **Богдеско, И. Т. Каллиграфия. Санкт-Петербург, 2005.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kalligrafiya/)
-
-+ **Большаков, М. В., Г. В. Гречихо, А. Г. Шицгал. Книжный шрифт. Москва, 1964.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/knizhniy-shrift/)
-
-+ **Ботвинник, М. Откуда есть пошел букварь. Минск, 1983.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/otkuda-est-poshel-bukvar/)
-
-+ **Буковецкая, О. Дизайн текста: шрифт, эффекты, цвет. Москва, 1999.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/dizayn-teksta/)
-
-+ **Васюк, В. Учимся писать шрифты вместе с Владимиром Васюком. Минск, 2001.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/uchimsya-pisat-shrifty/)
-
-+ **Ветвицкий, В. Г., В. Ф. Иванова, А. И. Моисеев. Современное русское письмо. Москва, 1974.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/sovremennoye-russkoye-pismo/)
-
-+ **Вышинский, П. С. Альбом шрифтов... Пропись для техников и чертежников. Варшава, 1898.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/propis-dlya-tekhnikov-i-chertezhnikov/)
-
-+ **Вольченко, С. Г. Самоучитель каллиграфии и скорописи для исправления почерка работников первичной сети С. Х. Кооперации. Москва, 1927.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/samouchitel-kalligrafii-i-skoropisi/)
-
-+ **Воронецкий, Б. В., Э. Д. Кузнецов. Шрифт. Ленинград, 1967.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-1967/)
-
-+ **Воронецкий, Б. В., Э. Д. Кузнецов. Шрифт. Ленинград, 1975.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-1975/)
-
-+ **Вяземский, Б., М. Урлауб. Газетные заголовочные шрифты. Ленинград, 1935.** [https://bibliotekus.artlebedev.ru/books/gazetnye-zagolovochnye-shrifty/)
-
-+ **Гессен, Л. И. Оформление книги. Ленинград, 1935.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/oformleniye-knigi/)
-
-+ **Гончаров, Г. Ф. Альбом топографических и художественных шрифтов. Тбилиси, 1947.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/albom-topograficheskikh-i-khudozhestvennykh-shriftov/)
-
-+ **Государственный трест ВСНХ Полиграф. Образцы шрифтов. Ленинград, 1927.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/gosudarstvenniy-trest-poligraf-obraztsy-shriftov/)
-
-+ **Градобоев, П. Русские прописи, заключающие в себе курс чистописания и скорописи, в постепенном порядке расположенный по новым методам Мидолли, Берлинера, Неделина и других иностранных каллиграфов. 1884.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/russkiye-propisi/)
-
-+ **Греков, Ф. В. Полный систематический курс чистописания, скорописи и письма тупым пером. Часть IV. Письмо тупым пером (круглого-Ronde, готическ., фактурн., славянск. и др.). Москва, 1882.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/polniy-sistematicheskiy-kurs-chistopisaniya/)
-
-+ **Декоративные шрифты. Минск, 1987.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/dekorativnye-shrifty-1987/)
-
-+ **Декоративные шрифты. Минск, 2005.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/dekorativnye-shrifty-2005/)
-
-+ **Демкин, А. Д. Образцы шрифтов и рамок для чертежей и планов. Москва, 1924.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-i-ramok/)
-
-+ **Дончева-Панайотова, Невяна. Аджарският книжовен и художествен център през XVII в. – Втори международен конгрес по българистика, София, 23 май - 3 юни 1986 г.** [Централна библиотека на БАН. Дигитална библиотека](https://digital.cl.bas.bg/bg/v/7288)
-
-+ **Егоров, И. Г. 100 образцов художественного шрифта. Москва, 1927.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/100-obraztsov-khudozhestvennogo-shrifta/)
-
-+ **Евсеев, И. Е. Объяснительный текст к образцам шрифтов: круглого (ronde), готического, фрактурного, батард, церковно-славянского и др. Москва, 1898.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obyasnitelniy-tekst-k-obraztsam-shriftov/)
-
-+ **Евсеев, И. Е. Образцы шрифтов круглого (ronde), готического, фрактурного, батард, славянского и др. 1907.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-razlichnykh-shriftov/)
-
-+ **Ефимов, В. В. Фотонаборные шрифты. Выпуск 2. Москва, 1985.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/foto-nabornye-shrifty-2/)
-
-+ **Ефимов, В. Великие шрифты. Шесть из тридцати. Кн. 1. Истоки. Москва, 2006.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/velikiye-shrifty-istoki/)
-
-+ **Ефимов, В., Э. Якупов. ПараТайп. Originals. Каталог шрифтов. 1998–2002. 3. Москва, 2003.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/paratype-originals-3/)
-
-+ **Ефимов, В., А. Шмелева. Великие шрифты. Шесть из тридцати. Кн. 2. Антиква. Москва, 2007.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/velikiye-shrifty-antikva/)
-
-+ **Журавский, А. Русские, французские и немецкие прописи для среднеучебных заведений и домашнего обучения с Наглядным указанием расстановки букв и слов по клеткам, а также наставлением держать себя во время письма.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/russkiye-frantsuzskiye-i-nemetskiye-propisi/)
-
-+ **Захаров, М. Ф. Картографические шрифты. Москва, 1940.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kartograficheskiye-shrifty/)
-
-+ **Иванов, А. В. Пособие при исправлении почерка, обучении чистописанию и конторской скорописи. Ч. 1. Москва, 1903.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/posobiye-pri-ispravlenii-pocherka-1/)
-
-+ **Извлечение из книги шрифтов. Москва, 1925.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/izvlecheniye-iz-knigi-shriftov/)
-
-+ **Искусство шрифта. Работы московских художников книги. Москва, 1960.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/iskusstvo-shrifta/)
-
-+ **Искусство шрифта. Работы московских художников книги. 1959–1974. Москва, 1977.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/raboty-moskovskikh-khudozhnikov-knigi/2/)
-
-+ **Йончев, В. Шрифтът през вековете. София, 1975.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shriftt-prez-vekovete/)
-
-+ **Календарь на 1913 год. С. Петербург и Москва, 1912.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kalendar-na-1913-god/)
-
-+ **Каллиграфия. Рукописные шрифты Запада и Востока. Под ред. Р. Клеминсона. Москва, 2008.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kalligrafiya-rukopisnye-shrifty/)
-
-+ **Каров, П. Шрифтовые технологии. Описание и инструментарий. Москва, 2001.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shriftovye-tekhnologii/)
-
-+ **Картотека шрифтов. Москва, 1948.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kartoteka-shriftov/)
-
-+ **Каталог Первой Всероссийской выставки печатного дела при Императорском Русском техническом обществе, состоящей под высоким покровительством Его Императорского Высочества великого князя Константина Константиновича. 19 февраля — 15 июня 1895.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/katalog-pervoy-vserossiyskoy-vystavki-pechatnogo-dela/)
-
-+ **Каталог ручных и машинных шрифтов. Москва, 1966.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/katalog-ruchnykh-i-mashinnykh-shriftov/)
-
-+ **Каталог товарных символов и шрифтов.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/katalog-tovarnykh-simvolov-i-shriftov/)
-
-+ **Каталог шрифтов Второй типографии Издательства Академии наук СССР. Москва, 1962.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/katalog-shriftov-akademii-nauk-sssr/)
-
-+ **Каталог шрифтов, имеющихся в типографии Картографической фабрики ВМФ. Смолев Б. В. (ред.). Москва, 1968.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/katalog-shriftov-kartograficheskoy-fabriki/)
-
-+ **Каталог шрифтов. Ленинград, 1985.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/katalog-shriftov/)
-
-+ **Кауч, М. Творческая каллиграфия. Искусство красивого письма. Москва, 1998.**
-
-+ **Кондратов, А. Книга о букве. Москва, 1975.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kniga-o-bukve/)
-
-+ **Королькова, А. Leksa Pro. Москва, 2006.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/leksa-pro/)
-
-+ **Кричевский, В. Типографика в терминах и образах. Т. 1. Москва, 2000.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/tipografika-v-terminakh-i-obrazakh-1/)
-
-+ **Кричевский, В. Типографика в терминах и образах. Т. 2. Москва, 2000.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/tipografika-v-terminakh-i-obrazakh-2/)
-
-+ **Куцын, Т. И. Начертание шрифтов. Пособие для архитекторов и инженеров. Москва, 1950.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/nachertaniye-shriftov/)
-
-+ **Линотип. Образцы шрифтов.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/linotip/)
-
-+ **Литке, А. Альбом монограмм для метки белья, гравирования, резьбы, штампования, выпиливания, отливки, чеканки и проч. Санкт-Петербург.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/albom-monogramm/)
-
-+ **Маймистов, М. Собрание шрифтов. Москва, 1897.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/sobraniye-shriftov-1897/)
-
-+ **Матвеев, В. Шрифты. Москва, 1954.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-matveyev/)
-
-+ **Меделяновский, Н. А. Выполнение надписей стандартным шрифтом. Москва, 1955.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/vypolneniye-nadpisey-standartnym-shriftom/)
-
-+ **Микеладзе, М. Д. Шрифты для надписей на чертежах. Тбилиси, 1960.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-dlya-nadpisey-na-chertezhakh/)
-
-+ **Младенов, Стефан. Кирилица или латиница. Български шрифт. – В: Българска книга. Кн. 3-4. София, 1930.**
-
-+ **Москвин, П. В. Руководство по технике каллиграфического письма и исправлению некрасивого почерка. Москва, 1927.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/rukovodstvo-po-tekhnike-kalligraficheskogo-pisma/)
-
-+ **Неруда, П. Ода типографии. Москва, 1972.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/oda-tipografii/)
-
-+ **Обзор графических искусств. Журнал печатного дела. Санкт-Петербург, 1882 год.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obzor-graficheskikh-iskusstv/)
-
-+ **Образцы славяно-русского книгопечатания с 1491 года. 1891.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-slavyano-russkogo-knigopechataniya/)
-
-+ **Образцы восточных шрифтов Академической типографии. Ленинград, 1928.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-vostochnykh-shriftov/)
-
-+ **Образцы шрифтов.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-1/)
-
-+ **Образцы шрифтов. Москва, 1935.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-1935/)
-
-+ **Образцы шрифтов. Ленинград, 1932.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-1932/)
-
-+ **Образцы шрифтов. 1933.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov/)
-
-+ **Образцы шрифтов типографии Академии МВД СССР.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-akademii-mvd-sssr/)
-
-+ **Образцы шрифтов словолитни Флинша.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-slovolitni-flinsha/)
-
-+ **Образцы шрифтов типографии Г. С. Ламакина.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-lamakina/)
-
-+ **Образцы шрифтов типо-литографии бр. Менерт, бывш. Кирстен в Москве.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipo-litografii-br-menert/)
-
-+ **Образцы шрифтов типографии и словолитни Императорской академии наук. Санкт-Петербург, 1870.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-imperatorskoy-akademii-nauk/)
-
-+ **Образцы шрифтов типографии рабочего издательства «Прибой» имени Евг. Соколовой. 1925.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-izdatelstva-priboy/)
-
-+ **От Азбуки Ивана Федорова до современного букваря. Богданов, В. П., Г. В. Карпюк (сост.). Москва, 1974.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/ot-azbuki-ivana-fedorova-do-sovremennogo-bukvarya/)
-
-+ **Пальмира. Шрифты. Инициалы. Бордюры. Виньетки.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/palmira-shrifty-initsialy/)
-
-+ **Писаревский, Д. А. Шрифты и их построение. Ленинград, 1927.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-i-ikh-postroyeniye-1/)
-
-+ **Проненко, Л. И. Каллиграфия для всех. Москва, 1990.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/kalligrafiya-dlya-vsekh/)
-
-+ **Рычкова, М. А. Каллиграфия для взрослых. Улан Удэ, 2009.**
-
-+ **Рiзник, М. Г. Письмо i шрифт. Кiев, 1978.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/pismo-i-shrift/)
-
-+ **Савелов, М. Русская систематическая пропись. 1912.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/russkaya-sistematicheskaya-propis/)
-
-+ **Самойлов, Н. Альбом более 500 русских монограмм. 1901.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/albom-russkikh-monogramm/)
-
-+ **Сборник шрифтов 001.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/sbornik-shriftov-001/)
-
-+ **Сборник шрифтов 002.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/sbornik-shriftov-002/)
-
-+ **Семченко, П. А. Основы шрифтовой графики. Минск, 1978.** [Семченко, П. А. Книги онлайн](https://www.koob.ru/semchenko_p_a/osnovy_shriftovoy_grafiki)
-
-+ **Смирнов, С. И. Шрифт и шрифтовой плакат. Москва, 1977.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1977/)
-
-+ **Смирнов, С. И. Шрифт и шрифтовой плакат. Москва, 1978.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1978/)
-
-+ **Смирнов, С. И. Шрифт и шрифтовой плакат. Москва, 1980.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1980/)
-
-+ **Смирнов, С. И. Шрифт и шрифтовой плакат. Москва, 1980.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1980/)
-
-+ **Снарский, О. В. Шрифты-алфавиты для рекламных и декоративно-оформительских работ. Киев, 1979.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-alfavity/)
-
-+ **Таранов, Н. Н. Рукописный шрифт. Львов, 1986.** [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
-
-+ **Таранов, Н. Н. Искусство рукописного шрифта. Москва, 1989.** [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
-
-+ **Таранов, Н. Н. Шрифт и образ. Москва, 1991.** [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
-
-+ **Таранов, Н. Н. Художественно-образная выразительность шрифтов. Волгоград, 2002.** [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
-
-+ **Тоотс, В. Современный шрифт. Москва, 1966.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/sovremenniy-shrift/)
-
-+ **Труды НИИПолиграфмаш. Выпуск. 13. Новые шрифты и орнаменты. Москва, 1961.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/novye-shrifty-i-ornamenty/)
-
-+ **Флоренская, О. Психология бытового шрифта. Санкт-Петербург, 2001.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/psikhologiya-bytovogo-shrifta/)
-
-+ **Флоренская, О. Психология бытового шрифта. Санкт-Петербург, 2001.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/psikhologiya-bytovogo-shrifta/)
-
-+ **Флоренская О., Ю. Гулитов, Ю. Молодковец, О. Шагапов, М. Харшак. От психологии бытового шрифта к графической археологии. Санкт-Петербург, 2006.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/ot-psikhologii-bytovogo-shrifta-k-graficheskoy-arkheologii/)
-
-+ **Фотонаборные шрифты. Москва, 1983.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/foto-nabornye-shrifty/)
-
-+ **Художественные шрифты и их построение. Ленинград, 1927.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/khudozhestvennye-shrifty/)
-
-+ **Художественные шрифты. Каллиграфия, рондо, готик, батард и 100 других образцов. Чехонин и Белуха (худ.). Ленинград, 1929.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/khudozhestvennye-shrifty-kalligrafiya/)
-
-+ **Чернихов, Я. Г., Н. А. Соболев. Построение шрифтов. Москва, 1958.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/postroyeniye-shriftov/).  [Второе издание, 2002.](https://bibliotekus.artlebedev.ru/books/postroyeniye-shriftov-2005/)
-
-+ **Шицгал, А. Г. Графическая основа русского гражданского шрифта. Москва, 1947.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/graficheskaya-osnova-russkogo-grazhdanskogo-shrifta/)
-
-+ **Шицгал, А. Г. Русский рисованный книжный шрифт советских художников. Альбом образцов. Москва, 1953.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/russkiy-risovanniy-knizhniy-shrift/)
-
-+ **Шицгал, А. Г. Русский гражданский шрифт. 1708–1958. Москва, 1959.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/russkiy-grazhdanskiy-shrift/)
-
-+ **Шицгал, А. Г. Русский типографский шрифт. Вопросы истории и практика применения. Москва, 1974.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/russkiy-tipografskiy-shrift-1974/)
-
-+ **Шицгал, А. Г. Русский типографский шрифт. Вопросы истории и практика применения. Москва, 1985.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/russkiy-tipografskiy-shrift-1985/)
-
-+ **Шпаковский, Ю. Ф. Шрифты. Справочное пособие дизайнера. Минск, 2006.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-spravochnoye-posobiye-dizaynera/)
-
-+ **Шпикерман, Э. О шрифте. Москва, 2005.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/o-shrifte/)
-
-+ **Шрифт. Зуськов, Д. С. (сост.). 1993.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift/)
-
-+ **Шрифт-конструктор. Дизайнеры о типографике. Москва, 2009.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-konstruktor/)
-
-+ **Шрифты. Минск, 1964.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty/)
-
-+ **Шрифты типографские. Москва, 1974.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-tipografskiye/)
-
-+ **Шрифты для проектов, планов и карт. Москва, 1987.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrifty-dlya-proyektov-planov-i-kart/)
-
-+ **Щипанов, А. С. Шрифт в клубной работе. Москва, 1962.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-v-klubnoy-rabote/)
-
-+ **Щипанов, А. С. Шрифт в клубной работе. Москва, 1965.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-v-klubnoy-rabote-1965/)
-
-+ **Энергия шрифтов. Кеглер Р., Грисшабер Д., Риггс Т. (под ред.). Москва, 2005.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/energiya-shriftov/)
-
-+ **Эмме, Б. Шрифт. Ленинград, 1931.** [Библиотекус](https://bibliotekus.artlebedev.ru/books/shrift-emme/)
+### *Акционерное общество „Словолитни О. И. Леман“.* С. Петербург и Москва.
+**Bibliographic Description:** *Акционерное общество „Словолитни О. И. Леман“: Образцы шрифтов и украшений* [Joint-Stock Company "Type Foundries of O. I. Lehmann": Specimens of Typefaces and Ornaments]. С.-Петербург; Москва: Акц. общ. „Словолитни О. И. Леман“, [early 20th century].  
+**Annotation:** A comprehensive type specimen catalog from the renowned Russian type foundry of Otto Ivanovich Lehmann in St. Petersburg and Moscow, showcasing pre-revolutionary Cyrillic and Latin book and display typefaces, decorative initials, borders, vignettes, and typographical ornaments. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/aktsionernoye-obschestvo-slovolitni/)
+
+### *Альбом шрифтов. 1941 г.* 1940.
+**Bibliographic Description:** *Альбом шрифтов. 1941 г.* [Album of Typefaces. 1941]. Москва: Гознак, 1940.  
+**Annotation:** An official pre-war Soviet type specimen album published by Goznak, documenting standardized Cyrillic and Latin printing typefaces, titling scripts, and ornamental lettering styles used in state printing and graphic production. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/albom-shriftov-1941/)
+
+### *Альбрехт Дюрер о шрифте.* Москва, 1981.
+**Bibliographic Description:** Дюрер, Альбрехт. *Альбрехт Дюрер о шрифте* [Albrecht Dürer on Type] / перевод и комментарии А. А. Сидорова. Москва: Книга, 1981.  
+**Annotation:** A Russian scholarly edition of the third book of Albrecht Dürer's famous 1525 treatise *Underweysung der Messung*, presenting his geometric construction of Roman capital letters and Gothic textura scripts based on precise mathematical proportions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/albrekht-dyurer-o-shrifte/)
+
+### Анисимов, В. И. *Основы и рисование печатного шрифта.* Петроград, 1922.
+**Bibliographic Description:** Анисимов, В. И. *Основы и рисование печатного шрифта* [Fundamentals and Drawing of Printing Type]. Петроград: Государственное издательство, 1922.  
+**Annotation:** A foundational early Soviet manual on the history, anatomy, and graphic construction of printing typefaces by Russian printing historian Vasily Ivanovich Anisimov, offering practical guidance for book artists and type designers. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/osnovy-i-risovaniye-pechatnogo-shrifta/)
+
+### Барышников, Г. M., А. Ю. Бизяев, B. B. Ефимов, A. A. Моисеев, Э. И. Почтарь, Ю. А. Ярмола. *Шрифты. Разработка и использование.* Москва. Издательство ЭКОМ, 1997, 288 с.
+**Bibliographic Description:** Барышников, Г. М.; Бизяев, А. Ю.; Ефимов, В. В.; Моисеев, А. А.; Почтарь, Э. И.; Ярмола, Ю. А. *Шрифты. Разработка и использование* [Typefaces: Design and Usage]. Москва: ЭКОМ, 1997. 288 с.  
+**Annotation:** A seminal Russian reference work on digital typography and type engineering written by leading specialists from ParaType and TypeMarket, covering typeface history, Cyrillic design principles, font formats (PostScript, TrueType), hinting, and desktop publishing standards. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-razrabotka-i-ispolzovaniye/)
+
+### Богдеско, И. Т. *Каллиграфия.* Санкт-Петербург, 2005.
+**Bibliographic Description:** Богдеско, И. Т. *Каллиграфия* [Calligraphy]. Санкт-Петербург: Агат, 2005.  
+**Annotation:** An instructional and artistic monograph by acclaimed Moldovan and Soviet graphic artist and calligrapher Ilya Trofimovich Bogdesko, illustrating historical and contemporary Cyrillic and Latin calligraphic scripts, pen techniques, and expressive letterform compositions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kalligrafiya/)
+
+### Большаков, М. В., Г. В. Гречихо, А. Г. Шицгал. *Книжный шрифт.* Москва, 1964.
+**Bibliographic Description:** Большаков, М. В.; Гречихо, Г. В.; Шицгал, А. Г. *Книжный шрифт* [Book Type]. Москва: Книга, 1964.  
+**Annotation:** A comprehensive Soviet study of book typography examining the historical development, optical legibility, classification, and aesthetic criteria of Cyrillic and Latin text typefaces in book publishing. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/knizhniy-shrift/)
+
+### Ботвинник, М. *Откуда есть пошел букварь.* Минск, 1983.
+**Bibliographic Description:** Ботвинник, М. Б. *Откуда есть пошел букварь* [Where the Primer Came From]. Минск: Вышэйшая школа, 1983.  
+**Annotation:** A historical survey by Belarusian scholar Marat Botvinnik tracing the origins and evolution of East Slavic primers (*bukvari*) and early Cyrillic educational typography from Ivan Fyodorov's 1574 *Azbuka* onward. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/otkuda-est-poshel-bukvar/)
+
+### Буковецкая, О. *Дизайн текста: шрифт, эффекты, цвет.* Москва, 1999.
+**Bibliographic Description:** Буковецкая, О. А. *Дизайн текста: шрифт, эффекты, цвет* [Text Design: Font, Effects, Color]. Москва: ДМК, 1999.  
+**Annotation:** A practical guide to typographic styling, digital font selection, decorative text effects, and color harmony in desktop publishing and graphic design, aimed at Russian-speaking designers and layout artists of the late 1990s. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/dizayn-teksta/)
+
+### Васюк, В. *Учимся писать шрифты вместе с Владимиром Васюком.* Минск, 2001.
+**Bibliographic Description:** Васюк, В. В. *Учимся писать шрифты вместе с Владимиром Васюком* [Learning to Write Letterforms with Vladimir Vasyuk]. Минск: Попурри, 2001.  
+**Annotation:** An instructional manual on hand-lettering, broad-edged pen calligraphy, and decorative alphabet construction by Belarusian graphic designer and calligrapher Vladimir Vasyuk, featuring step-by-step writing exercises and compositional examples. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/uchimsya-pisat-shrifty/)
+
+### Ветвицкий, В. Г., В. Ф. Иванова, А. И. Моисеев. *Современное русское письмо.* Москва, 1974.
+**Bibliographic Description:** Ветвицкий, В. Г.; Иванова, В. Ф.; Моисеев, А. И. *Современное русское письмо* [Modern Russian Writing]. Москва: Просвещение, 1974.  
+**Annotation:** A linguistic and paleographic study of the modern Russian alphabet, orthography, punctuation, and graphic structure of Cyrillic letterforms, examining the relationship between Russian phonetics, writing norms, and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/sovremennoye-russkoye-pismo/)
+
+### Вышинский, П. С. *Альбом шрифтов... Пропись для техников и чертежников.* Варшава, 1898.
+**Bibliographic Description:** Вышинский, П. С. *Альбом шрифтов... Пропись для техников и чертежников* [Album of Fonts... Copybook for Technicians and Draftsmen]. Варшава: Варшавская типография и литография, 1898.  
+**Annotation:** A late-19th-century technical lettering copybook compiled by P. S. Vyshinsky, offering standardized Cyrillic, Latin, and ornamental alphabets, numerals, and geometric construction grids for engineers, architects, and draftsmen. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/propis-dlya-tekhnikov-i-chertezhnikov/)
+
+### Вольченко, С. Г. *Самоучитель каллиграфии и скорописи для исправления почерка работников первичной сети С. Х. Кооперации.* Москва, 1927.
+**Bibliographic Description:** Вольченко, С. Г. *Самоучитель каллиграфии и скорописи для исправления почерка работников первичной сети С. Х. Кооперации* [Self-Instruction Manual of Calligraphy and Cursive for Improving the Handwriting of Workers in the Primary Network of Agricultural Cooperation]. Москва: Книгосоюз, 1927.  
+**Annotation:** A 1920s Soviet self-study penmanship manual designed to improve legibility and writing speed among clerical and cooperative workers through structured exercises in Cyrillic cursive and calligraphic strokes. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/samouchitel-kalligrafii-i-skoropisi/)
+
+### Воронецкий, Б. В., Э. Д. Кузнецов. *Шрифт.* Ленинград, 1967.
+**Bibliographic Description:** Воронецкий, Б. В.; Кузнецов, Э. Д. *Шрифт* [Type]. Ленинград: Художник РСФСР, 1967.  
+**Annotation:** A foundational Soviet manual on lettering art and typography by graphic artist Boris Voronetsky and art historian Erast Kuznetsov, examining the historical origins, structural anatomy, proportions, and expressive functions of Cyrillic and Latin letterforms. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-1967/)
+
+### Воронецкий, Б. В., Э. Д. Кузнецов. *Шрифт.* Ленинград, 1975.
+**Bibliographic Description:** Воронецкий, Б. В.; Кузнецов, Э. Д. *Шрифт* [Type]. 2-е изд., испр. и доп. Ленинград: Художник РСФСР, 1975.  
+**Annotation:** The revised and expanded second edition of Boris Voronetsky and Erast Kuznetsov's authoritative guide to lettering and typography, enriched with additional historical plates, compositional analyses, and practical exercises for graphic designers and book artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-1975/)
+
+### Вяземский, Б., М. Урлауб. *Газетные заголовочные шрифты.* Ленинград, 1935.
+**Bibliographic Description:** Вяземский, Б. А.; Урлауб, М. *Газетные заголовочные шрифты* [Newspaper Headline Typefaces]. Ленинград: Леноблиздат, 1935.  
+**Annotation:** A specialized 1930s Soviet handbook on newspaper typography and editorial design, presenting specimen alphabets, optical legibility guidelines, and layout recommendations for display and headline typefaces in periodical publishing. [Bibliotekus] [https://bibliotekus.artlebedev.ru/books/gazetnye-zagolovochnye-shrifty/)
+
+### Гессен, Л. И. *Оформление книги.* Ленинград, 1935.
+**Bibliographic Description:** Гессен, Л. И. *Оформление книги: Руководство по подготовке рукописи к печати* [Book Design: A Guide to Preparing a Manuscript for Print]. Ленинград: ОГИЗ, Государственное социально-экономическое издательство, Ленинградское отделение, 1935.  
+**Annotation:** A landmark treatise on book architecture, editorial production, and typographic layout by Soviet book designer and publishing theorist Lyubov Ilyinichna Gessen, detailing page proportions, margins, type selection, and technical specifications for book manufacturing. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/oformleniye-knigi/)
+
+### Гончаров, Г. Ф. *Альбом топографических и художественных шрифтов.* Тбилиси, 1947.
+**Bibliographic Description:** Гончаров, Г. Ф. *Альбом топографических и художественных шрифтов* [Album of Topographic and Artistic Fonts]. Тбилиси: Издание Тбилисского топографического техникума ГУГК при Совете Министров СССР, 1947.  
+**Annotation:** A post-war Soviet cartographic and decorative lettering specimen album published by the Tbilisi Topographic Technical School, featuring standardized Cyrillic and Latin alphabets, construction grids, and ornamental scripts for maps, plans, and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/albom-topograficheskikh-i-khudozhestvennykh-shriftov/)
+
+### *Государственный трест ВСНХ Полиграф. Образцы шрифтов.* Ленинград, 1927.
+**Bibliographic Description:** *Государственный трест ВСНХ Полиграф. Образцы шрифтов* [State Trust of the Supreme Council of the National Economy "Poligraf": Type Specimens]. Ленинград, 1927.  
+**Annotation:** An early Soviet type foundry specimen catalog issued by the State Printing Trust "Poligraf" in Leningrad, documenting the transition from pre-revolutionary foundry matrices to standardized Soviet Cyrillic and Latin text, titling, and display typefaces. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/gosudarstvenniy-trest-poligraf-obraztsy-shriftov/)
+
+### Градобоев, П. *Русские прописи, заключающие в себе курс чистописания и скорописи, в постепенном порядке расположенный по новым методам Мидолли, Берлинера, Неделина и других иностранных каллиграфов.* 1884.
+**Bibliographic Description:** Градобоев, П. *Русские прописи, заключающие в себе курс чистописания и скорописи, в постепенном порядке расположенный по новым методам Мидолли, Берлинера, Неделина и других иностранных каллиграфов* [Russian Copybooks, Containing a Course of Penmanship and Cursive, Arranged in Gradual Order According to the New Methods of Midolle, Berliner, Nedelin, and Other Foreign Calligraphers] / копировал И. Романов. [С издания 1858 года], 1884.  
+**Annotation:** A 19th-century Russian calligraphic copybook compiled by P. Gradoboyev (reproduced from the 1858 edition), presenting a progressive pedagogical course in Cyrillic penmanship and cursive script modeled on leading European calligraphic methods. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkiye-propisi/)
+
+### Греков, Ф. В. *Полный систематический курс чистописания, скорописи и письма тупым пером. Часть IV. Письмо тупым пером (круглого-Ronde, готическ., фактурн., славянск. и др.).* Москва, 1882.
+**Bibliographic Description:** Греков, Ф. В. *Полный систематический курс чистописания, скорописи и письма тупым пером*. Часть IV: Письмо тупым пером (круглого-Ronde, готическ., фактурн., славянск. и др.) [A Complete Systematic Course of Penmanship, Cursive, and Broad-Nib Writing. Part IV: Broad-Nib Writing (Round-Ronde, Gothic, Fraktur, Slavic, etc.)]. Москва: Типо-литография А. В. Дитмар, 1882.  
+**Annotation:** The fourth volume of F. V. Grekov's comprehensive 19th-century Russian calligraphic curriculum, devoted specifically to broad-nib pen lettering and featuring instructional plates and construction guidelines for French ronde, Gothic, Fraktur, and traditional Slavic scripts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/polniy-sistematicheskiy-kurs-chistopisaniya/)
+
+### *Декоративные шрифты.* Минск, 1987.
+**Bibliographic Description:** *Декоративные шрифты: Для художественно-оформительских работ* [Decorative Fonts: For Artistic and Display Work] / составитель Г. Ф. Кликушин. Минск: Полымя, 1987. 288 с.  
+**Annotation:** A widely used late-Soviet specimen anthology of ornamental, display, and hand-drawn Cyrillic and Latin alphabets compiled by Belarusian graphic artist Grigory Klikushin, offering practical letterform models for posters, book covers, exhibition design, and decorative lettering. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/dekorativnye-shrifty-1987/)
+
+### *Декоративные шрифты.* Минск, 2005.
+**Bibliographic Description:** Кликушин, Г. Ф. *Декоративные шрифты* [Decorative Fonts]. Минск: Архитектура-С, 2005.  
+**Annotation:** A modern reprint and reference edition of Grigory Klikushin's classic compendium of decorative and display alphabets, providing graphic designers, architects, and lettering artists with an extensive repertoire of stylized Cyrillic and Latin scripts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/dekorativnye-shrifty-2005/)
+
+### Демкин, А. Д. *Образцы шрифтов и рамок для чертежей и планов.* Москва, 1924.
+**Bibliographic Description:** Демкин, А. Д. *Образцы шрифтов и рамок для чертежей и планов* [Specimens of Fonts and Borders for Technical Drawings and Plans]. Москва: Издание автора, 1924.  
+**Annotation:** An early Soviet technical drafting manual self-published by A. D. Demkin, presenting standardized Cyrillic and Latin lettering alphabets, numerals, proportional grids, and decorative title borders for architectural, engineering, and cartographic drawings. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-i-ramok/)
+
+### Дончева-Панайотова, Невяна. *Аджарският книжовен и художествен център през XVII в.* – *Втори международен конгрес по българистика, София, 23 май - 3 юни 1986 г.*
+**Bibliographic Description:** Дончева-Панайотова, Невяна. *Аджарският книжовен и художествен център през XVII в.* [The Adzhar Literary and Artistic Center in the 17th Century]. В: *Втори международен конгрес по българистика, София, 23 май – 3 юни 1986 г.* Доклади. Т. 16: Изобразителни изкуства и архитектура. София: Българска академия на науките, 1988, с. 109–118.  
+**Annotation:** A scholarly paper by Bulgarian art and manuscript historian Nevyana Doncheva-Panayotova examining the 17th-century scribal school and illumination workshop in the village of Adzhar (present-day Svezhen, Bulgaria), highlighting its Cyrillic manuscript calligraphy, ornamental initials, and book decoration traditions. [Централна библиотека на БАН. Дигитална библиотека](https://digital.cl.bas.bg/bg/v/7288)
+
+### Егоров, И. Г. *100 образцов художественного шрифта.* Москва, 1927.
+**Bibliographic Description:** Егоров, И. Г. *100 образцов художественного шрифта* [100 Specimens of Artistic Lettering]. Москва: Издание автора, 1927.  
+**Annotation:** A 1920s Russian lettering specimen album compiled by I. G. Egorov, showcasing one hundred decorative, poster, and display Cyrillic alphabets reflecting the graphic aesthetics of the early Soviet period. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/100-obraztsov-khudozhestvennogo-shrifta/)
+
+### Евсеев, И. Е. *Объяснительный текст к образцам шрифтов: круглого (ronde), готического, фрактурного, батард, церковно-славянского и др.* Москва, 1898.
+**Bibliographic Description:** Евсеев, И. Е. *Объяснительный текст к образцам шрифтов: круглого (ronde), готического, фрактурного, батард, церковно-славянского и др.* [Explanatory Text to Specimens of Scripts: Round (Ronde), Gothic, Fraktur, Bâtarde, Church Slavonic, etc.]. Москва: Типо-литография Н. И. Гросман и К°, 1898.  
+**Annotation:** A late-19th-century Russian calligraphic treatise and instructional commentary by I. E. Evseev accompanying a portfolio of historical script specimens, detailing the ductus, pen angles, and structural rules of French ronde, Gothic, Fraktur, bâtarde, and Church Slavonic writing. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obyasnitelniy-tekst-k-obraztsam-shriftov/)
+
+### Евсеев, И. Е. *Образцы шрифтов круглого (ronde), готического, фрактурного, батард, славянского и др.* 1907.
+**Bibliographic Description:** Евсеев, И. Е. *Образцы шрифтов круглого (ronde), готического, фрактурного, батард, славянского и др.* [Specimens of Scripts: Round (Ronde), Gothic, Fraktur, Bâtarde, Slavic, etc.]. Москва: Наследники братьев Салаевых, 1907.  
+**Annotation:** A pre-revolutionary Russian calligraphic specimen portfolio compiled by I. E. Evseev, illustrating full alphabets and ornamental letterforms for French ronde, Gothic, Fraktur, bâtarde, and traditional Church Slavonic scripts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-razlichnykh-shriftov/)
+
+### Ефимов, В. В. *Фотонаборные шрифты. Выпуск 2.* Москва, 1985.
+**Bibliographic Description:** Ефимов, В. В. *Фотонаборные шрифты*. Выпуск 2 [Phototypesetting Fonts. Issue 2]. Москва: Книга, 1985.  
+**Annotation:** A late-Soviet specimen catalog and technical reference compiled by renowned Russian type designer Vladimir Yefimov, documenting Cyrillic and Latin phototypesetting typefaces developed for Soviet filmsetting equipment along with classification and usage specifications. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/foto-nabornye-shrifty-2/)
+
+### Ефимов, В. *Великие шрифты. Шесть из тридцати. Кн. 1. Истоки.* Москва, 2006.
+**Bibliographic Description:** Ефимов, В. В. *Великие шрифты: Шесть из тридцати*. Книга 1: Истоки [Great Typefaces: Six out of Thirty. Book 1: Origins]. Москва: ПараТайп, 2006.  
+**Annotation:** The first volume of Vladimir Yefimov's acclaimed historical series on landmark typefaces, tracing the paleographic and early typographic roots of Western and Cyrillic letterforms from Roman lapidary capitals and Carolingian minuscule to Renaissance humanism. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/velikiye-shrifty-istoki/)
+
+### Ефимов, В., Э. Якупов. *ПараТайп. Originals. Каталог шрифтов. 1998–2002. 3.* Москва, 2003.
+**Bibliographic Description:** Ефимов, В. В.; Якупов, Э. *ПараТайп. Originals: Каталог шрифтов. 1998–2002*. Выпуск 3 [ParaType Originals: Type Specimen Catalog. 1998–2002. Issue 3]. Москва: ParaType, 2003.  
+**Annotation:** A comprehensive type specimen catalog compiled by Vladimir Yefimov and Emil Yakupov showcasing original digital typefaces created by ParaType designers between 1998 and 2002, complete with character sets, multilingual Cyrillic extensions, and designer credits. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/paratype-originals-3/)
+
+### Ефимов, В., А. Шмелева. *Великие шрифты. Шесть из тридцати. Кн. 2. Антиква.* Москва, 2007.
+**Bibliographic Description:** Ефимов, В. В.; Шмелева, А. *Великие шрифты: Шесть из тридцати*. Книга 2: Антиква [Great Typefaces: Six out of Thirty. Book 2: Serif / Antiqua]. Москва: ПараТайп, 2007.  
+**Annotation:** The second volume of the *Great Typefaces* series by Vladimir Yefimov and Anna Shmeleva, analyzing the historical evolution, anatomy, and Cyrillic adaptations of six foundational serif typefaces—including Garamond, Baskerville, Bodoni, and Times. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/velikiye-shrifty-antikva/)
+
+### Журавский, А. *Русские, французские и немецкие прописи для среднеучебных заведений и домашнего обучения с Наглядным указанием расстановки букв и слов по клеткам, а также наставлением держать себя во время письма.*
+**Bibliographic Description:** Журавский, А. *Русские, французские и немецкие прописи для среднеучебных заведений и домашнего обучения с наглядным указанием расстановки букв и слов по клеткам, а также наставлением держать себя во время письма* [Russian, French, and German Copybooks for Secondary Educational Institutions and Home Instruction, with Visual Guidance on Placing Letters and Words in Grids, as Well as Instructions on Posture During Writing]. Москва: Наследники братьев Салаевых, [late 19th century].  
+**Annotation:** A multilingual 19th-century Russian school penmanship copybook offering grid-aligned handwriting models and ergonomic posture instructions for Russian cursive, French roundhand, and German Kurrent scripts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkiye-frantsuzskiye-i-nemetskiye-propisi/)
+
+### Захаров, М. Ф. *Картографические шрифты.* Москва, 1940.
+**Bibliographic Description:** Захаров, М. Ф. *Картографические шрифты* [Cartographic Fonts]. Москва: Издательство геодезической и картографической литературы ГУГК при СНК СССР, 1940.  
+**Annotation:** A pre-war Soviet cartographic lettering manual by M. F. Zakharov providing standardized Cyrillic and Latin alphabets, proportional construction rules, and optical legibility standards for mapmaking and geodetic drafting. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kartograficheskiye-shrifty/)
+
+### Иванов, А. В. *Пособие при исправлении почерка, обучении чистописанию и конторской скорописи. Ч. 1.* Москва, 1903.
+**Bibliographic Description:** Иванов, А. В. *Пособие при исправлении почерка, обучении чистописанию и конторской скорописи*. Часть 1 [A Manual for Correcting Handwriting, Teaching Penmanship, and Clerical Cursive. Part 1]. Москва: Типо-литография В. Ф. Кудинова, 1903.  
+**Annotation:** A pre-revolutionary Russian penmanship manual by A. V. Ivanov offering structured handwriting exercises, letterform proportions, and stroke drills for improving legibility and mastering rapid clerical cursive. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/posobiye-pri-ispravlenii-pocherka-1/)
+
+### *Извлечение из книги шрифтов.* Москва, 1925.
+**Bibliographic Description:** *Извлечение из книги шрифтов* [Excerpt from the Type Book]. Москва: Издательство треста Полиграф, 1925.  
+**Annotation:** An abridged early Soviet type specimen catalog issued by the State Printing Trust "Poligraf," presenting core Cyrillic and Latin text, titling, and display typefaces for everyday book and commercial printing. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/izvlecheniye-iz-knigi-shriftov/)
+
+### *Искусство шрифта. Работы московских художников книги.* Москва, 1960.
+**Bibliographic Description:** *Искусство шрифта: Работы московских художников книги* [The Art of Lettering: Works by Moscow Book Designers] / составитель Е. Б. Адамов. Москва: Искусство, 1960.  
+**Annotation:** A showcase anthology documenting the revival of bespoke hand-lettering, title-page calligraphy, and book cover typography among leading Moscow book artists during the post-war Soviet Thaw. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/iskusstvo-shrifta/)
+
+### *Искусство шрифта. Работы московских художников книги. 1959–1974.* Москва, 1977.
+**Bibliographic Description:** *Искусство шрифта: Работы московских художников книги. 1959–1974* [The Art of Lettering: Works by Moscow Book Designers. 1959–1974] / составители Е. Б. Адамов, В. В. Лазурский и др. Москва: Книга, 1977.  
+**Annotation:** A richly illustrated multilingual survey capturing fifteen years of achievement in Soviet book lettering, jacket design, experimental calligraphy, and original typeface creation by Moscow graphic artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/raboty-moskovskikh-khudozhnikov-knigi/2/)
+
+### Йончев, В. *Шрифтът през вековете.* София, 1975.
+**Bibliographic Description:** Йончев, Васил. *Шрифтът през вековете* [Lettering Through the Ages]. 2-ро изд. София: Български художник, 1975.  
+**Annotation:** A monumental monograph by renowned Bulgarian typographer, calligrapher, and professor Vasil Yonchev tracing the global and Slavic evolution of writing and printing from ancient pictographs, Greek, and Roman inscriptions through Glagolitic, Cyrillic, and modern book typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shriftt-prez-vekovete/)
+
+### *Календарь на 1913 год.* С. Петербург и Москва, 1912.
+**Bibliographic Description:** *Календарь на 1913 год* [Calendar for the Year 1913]. С.-Петербург; Москва: Акционерное общество «Словолитни О. И. Леман», 1912.  
+**Annotation:** A promotional desktop calendar and miniature type specimen issued by the O. I. Lehmann Type Foundry for 1913, showcasing decorative borders, vignettes, ornamental initials, and display typefaces in pre-revolutionary Russian printing style. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kalendar-na-1913-god/)
+
+### *Каллиграфия. Рукописные шрифты Запада и Востока.* Под ред. Р. Клеминсона. Москва, 2008.
+**Bibliographic Description:** *Каллиграфия: Рукописные шрифты Запада и Востока* [Calligraphy: Handwritten Scripts of the West and East] / под ред. Ральфа Клеминсона. Москва: Издательская группа «Контэнт», 2008.  
+**Annotation:** A Russian-language illustrated survey edited by British Slavist and paleographer Ralph Cleminson, exploring major historical writing traditions across Europe, the Slavic world, the Islamic world, and East Asia alongside practical insights into tools and letterforms. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kalligrafiya-rukopisnye-shrifty/)
+
+### Каров, П. *Шрифтовые технологии. Описание и инструментарий.* Москва, 2001.
+**Bibliographic Description:** Каров, Петер. *Шрифтовые технологии: Описание и инструментарий* [Font Technology: Description and Tools] / пер. с англ. Москва: Мир, 2001.  
+**Annotation:** The Russian translation of German digital typography pioneer Peter Karow's technical treatise on digital font formats, spline geometry, rasterization, hinting algorithms, and software tools for typeface production. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shriftovye-tekhnologii/)
+
+### *Картотека шрифтов.* Москва, 1948.
+**Bibliographic Description:** *Картотека шрифтов* [Card Index of Typefaces]. Москва: ВНИТО полиграфии и издательств, 1948.  
+**Annotation:** A post-war Soviet reference catalog published by the All-Union Scientific Engineering and Technical Society of Printing and Publishing (VNITO), systematically indexing and classifying Cyrillic and Latin metal typefaces available in Soviet printing houses. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kartoteka-shriftov/)
+
+### *Каталог Первой Всероссийской выставки печатного дела при Императорском Русском техническом обществе, состоящей под высоким покровительством Его Императорского Высочества великого князя Константина Константиновича. 19 февраля — 15 июня 1895.*
+**Bibliographic Description:** *Каталог Первой Всероссийской выставки печатного дела при Императорском Русском техническом обществе, состоящей под высоким покровительством Его Императорского Высочества великого князя Константина Константиновича. 19 февраля — 15 июня 1895. С.-Петербург — Соляной Городок* [Catalog of the First All-Russian Exhibition of Printing Under the Imperial Russian Technical Society... February 19 – June 15, 1895]. С.-Петербург: Типо-литография Шредера, 1895.  
+**Annotation:** The official exhibition catalog of the landmark 1895 First All-Russian Printing Exhibition in St. Petersburg, documenting pre-revolutionary Russian type foundries, printing houses, book arts, graphic machinery, and historical typographic specimens. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/katalog-pervoy-vserossiyskoy-vystavki-pechatnogo-dela/)
+
+### *Каталог ручных и машинных шрифтов.* Москва, 1966.
+**Bibliographic Description:** *Каталог ручных и машинных шрифтов* [Catalog of Hand-Set and Machine-Set Typefaces]. Москва: Книга, 1966.  
+**Annotation:** An official Soviet printing industry type specimen catalog presenting standardized Cyrillic and Latin typefaces for hand composition, Linotype, and Monotype machines, complete with point sizes, character sets, and typographical ornaments. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/katalog-ruchnykh-i-mashinnykh-shriftov/)
+
+### *Каталог товарных символов и шрифтов.*
+**Bibliographic Description:** *Каталог товарных символов и шрифтов* [Catalog of Commercial Symbols and Typefaces]. Ставрополь: Рекламный комбинат Ставропольского крайпотребсоюза, [Soviet period].  
+**Annotation:** A Soviet commercial design and sign-painting specimen catalog produced by the Advertising Combine of the Stavropol Regional Consumer Union, featuring display lettering alphabets, trade emblems, pictograms, and decorative borders for retail and exhibition signage. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/katalog-tovarnykh-simvolov-i-shriftov/)
+
+### *Каталог шрифтов Второй типографии Издательства Академии наук СССР.* Москва, 1962.
+**Bibliographic Description:** *Каталог шрифтов Второй типографии Издательства Академии наук СССР* [Catalog of Typefaces of the Second Printing House of the Publishing House of the USSR Academy of Sciences]. Москва: Издательство Академии наук СССР, 1962.  
+**Annotation:** A specialized academic printing house type specimen book showcasing Cyrillic, Latin, Greek, and scientific-mathematical typefaces, special symbols, and diacritics used for scholarly and scientific publications of the USSR Academy of Sciences. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/katalog-shriftov-akademii-nauk-sssr/)
+
+### *Каталог шрифтов, имеющихся в типографии Картографической фабрики ВМФ.* Смолев Б. В. (ред.). Москва, 1968.
+**Bibliographic Description:** *Каталог шрифтов, имеющихся в типографии Картографической фабрики ВМФ* [Catalog of Typefaces Available in the Printing House of the Naval Cartographic Factory] / под ред. Б. В. Смолева. Москва: Типография Картографической фабрики ВМФ, 1968.  
+**Annotation:** A technical type specimen catalog edited by B. V. Smolev for the Soviet Navy Cartographic Factory, presenting specialized cartographic, hydrographic, and tabular typefaces along with point-size metrics and map-labeling standards. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/katalog-shriftov-kartograficheskoy-fabriki/)
+
+### *Каталог шрифтов.* Ленинград, 1985.
+**Bibliographic Description:** *Каталог шрифтов* [Catalog of Typefaces]. Ленинград: Лениздат, 1985.  
+**Annotation:** A comprehensive late-Soviet printing house type specimen catalog issued by Lenizdat, illustrating metal and phototypesetting Cyrillic and Latin fonts, titling faces, rules, and decorative elements used in Leningrad book and periodical publishing. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/katalog-shriftov/)
+
+### Кауч, М. *Творческая каллиграфия. Искусство красивого письма.* Москва, 1998.
+**Bibliographic Description:** Кауч, Мэри. *Творческая каллиграфия: Искусство красивого письма* [Creative Calligraphy: The Art of Beautiful Writing] / пер. с англ. Москва: Белфакс, 1998.  
+**Annotation:** A Russian-language illustrated handbook translated from English, introducing beginners and enthusiasts to broad-nib pen techniques, classic Western calligraphic hands, decorative flourishes, and layout ideas for handmade stationery and art projects.
+  
+### Кондратов, А. *Книга о букве.* Москва, 1975.
+**Bibliographic Description:** Кондратов, А. М. *Книга о букве* [The Book About the Letter]. Москва: Советская Россия, 1975.  
+**Annotation:** A popular-science narrative by Soviet linguist and writer Alexander Kondratov exploring the origins of writing systems, the decipherment of ancient scripts, the evolution of the Cyrillic alphabet, and the cultural history of typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kniga-o-bukve/)
+
+### Королькова, А. *Leksa Pro.* Москва, 2006.
+**Bibliographic Description:** Королькова, А. *Leksa Pro*. Москва: ParaType, 2006.  
+**Annotation:** A type specimen booklet by Russian type designer Alexandra Korolkova presenting *Leksa Pro*, a contemporary humanist serif typeface family with extensive Cyrillic and Latin character support, small caps, and ligatures. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/leksa-pro/)
+
+### Кричевский, В. *Типографика в терминах и образах. Т. 1.* Москва, 2000.
+**Bibliographic Description:** Кричевский, В. Г. *Типографика в терминах и образах*. Том 1: А–П [Typography in Terms and Images. Vol. 1: A–P]. Москва: СЛОВО / SLOVO, 2000.  
+**Annotation:** The first volume of graphic designer and art historian Vladimir Krichevsky's encyclopedic reference work, pairing sharp theoretical definitions of typographic concepts with rich visual examples from Russian and international graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/tipografika-v-terminakh-i-obrazakh-1/)
+
+### Кричевский, В. *Типографика в терминах и образах. Т. 2.* Москва, 2000.
+**Bibliographic Description:** Кричевский, В. Г. *Типографика в терминах и образах*. Том 2: Р–Я [Typography in Terms and Images. Vol. 2: R–Ya]. Москва: СЛОВО / SLOVO, 2000.  
+**Annotation:** The concluding volume of Vladimir Krichevsky's illustrated typographic lexicon, completing the alphabetical survey of typographic terminology, layout principles, and historical letterform specimens. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/tipografika-v-terminakh-i-obrazakh-2/)
+
+### Куцын, Т. И. *Начертание шрифтов. Пособие для архитекторов и инженеров.* Москва, 1950.
+**Bibliographic Description:** Куцын, Т. И. *Начертание шрифтов: Пособие для архитекторов и инженеров* [Drawing Letterforms: A Manual for Architects and Engineers]. Москва: Государственное издательство архитектуры и градостроительства, 1950.  
+**Annotation:** A post-war Soviet architectural lettering manual by T. I. Kutsyn providing geometric construction grids, proportional rules, and classical Roman and Cyrillic alphabets for architectural blueprints, facades, and monumental inscriptions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/nachertaniye-shriftov/)
+
+### *Линотип. Образцы шрифтов.*
+**Bibliographic Description:** *Линотип: Образцы шрифтов* [Linotype: Type Specimens]. Берлин: Mergenthaler Setzmaschinen-Fabrik, [early 20th century].  
+**Annotation:** A Russian-language type specimen catalog issued by the Mergenthaler Linotype company, showcasing Cyrillic and Latin hot-metal slug-casting matrices, point sizes, and compositional samples for newspaper and book printing. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/linotip/)
+
+### Литке, А. *Альбом монограмм для метки белья, гравирования, резьбы, штампования, выпиливания, отливки, чеканки и проч.* Санкт-Петербург.
+**Bibliographic Description:** Литке, А. *Альбом монограмм для метки белья, гравирования, резьбы, штампования, выпиливания, отливки, чеканки и проч.* [Album of Monograms for Marking Linen, Engraving, Carving, Stamping, Fretwork, Casting, Chasing, etc.]. С.-Петербург: Издание А. Ф. Маркса, [late 19th century].  
+**Annotation:** A pre-revolutionary Russian pattern book of interlaced Cyrillic and Latin monograms and ciphers compiled by A. Litke, designed as a practical reference for embroidery, metal engraving, jewelry, woodcarving, and decorative crafts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/albom-monogramm/)
+
+### Маймистов, М. *Собрание шрифтов.* Москва, 1897.
+**Bibliographic Description:** Маймистов, М. *Собрание шрифтов* [Collection of Fonts]. Москва: Литография Р. Бахман, 1897.  
+**Annotation:** A late-19th-century Russian lithographed specimen album of ornamental, display, and calligraphic alphabets compiled by M. Maimistov for sign painters, engravers, lithographers, and decorative artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/sobraniye-shriftov-1897/)
+
+### Матвеев, В. *Шрифты.* Москва, 1954.
+**Bibliographic Description:** Матвеев, В. *Шрифты* [Fonts]. Москва: Искусство, 1954.  
+**Annotation:** A mid-20th-century Soviet practical manual on hand-drawn display lettering and poster alphabets by graphic artist V. Matveev, presenting proportional construction models and decorative Cyrillic scripts for commercial art and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-matveyev/)
+
+### Меделяновский, Н. А. *Выполнение надписей стандартным шрифтом.* Москва, 1955.
+**Bibliographic Description:** Меделяновский, Н. А. *Выполнение надписей стандартным шрифтом* [Executing Lettering in Standard Script]. Москва: Учпедгиз, 1955.  
+**Annotation:** A Soviet pedagogical handbook on technical lettering by N. A. Medelyanovsky, teaching students and draftsmen the standardized GOST construction rules, proportions, and stroke sequences for engineering and architectural drawings. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/vypolneniye-nadpisey-standartnym-shriftom/)
+
+### Микеладзе, М. Д. *Шрифты для надписей на чертежах.* Тбилиси, 1960.
+**Bibliographic Description:** Микеладзе, М. Д. *Шрифты для надписей на чертежах* [Fonts for Inscriptions on Technical Drawings]. Тбилиси: Цодна, 1960.  
+**Annotation:** A technical drafting reference manual published in Tbilisi by M. D. Mikeladze, providing standardized letterform grids, proportional ratios, and practical guidelines for clear inscriptions on engineering plans and blueprints. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-dlya-nadpisey-na-chertezhakh/)
+
+### Младенов, Стефан. *Кирилица или латиница. Български шрифт.* – В: *Българска книга.* Кн. 3-4. София, 1930.
+**Bibliographic Description:** Младенов, Стефан. *Кирилица или латиница. Български шрифт* [Cyrillic or Latin. Bulgarian Typeface]. В: *Българска книга*, 1930, кн. 3–4, с. 253–258. София.  
+**Annotation:** A seminal essay by prominent Bulgarian linguist Stefan Mladenov defending the historical, phonetic, and cultural fitness of the Cyrillic alphabet for the Bulgarian language against proposals for Latinization, while calling for the aesthetic refinement of modern Bulgarian printing typefaces.
+
+### Москвин, П. В. *Руководство по технике каллиграфического письма и исправлению некрасивого почерка.* Москва, 1927.
+**Bibliographic Description:** Москвин, П. В. *Руководство по технике каллиграфического письма и исправлению некрасивого почерка* [Manual on the Technique of Calligraphic Writing and Correcting Poor Handwriting]. Москва: Издание автора, 1927.  
+**Annotation:** A 1920s Russian self-instruction guide to penmanship and handwriting remediation by P. V. Moskvin, detailing nib mechanics, posture, rhythmic arm movement, and progressive Cyrillic script exercises. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/rukovodstvo-po-tekhnike-kalligraficheskogo-pisma/)
+
+### Неруда, П. *Ода типографии.* Москва, 1972.
+**Bibliographic Description:** Неруда, Пабло. *Ода типографии* [Ode to Typography] / пер. с исп. О. Савича; худож. Н. И. Калита. Москва: Книга, 1972.  
+**Annotation:** A bibliophile Russian edition of Chilean poet Pablo Neruda's celebrated poem *Oda a la tipografía*, translated by Ovady Savich and illustrated with wood engravings by Nikolai Kalita, celebrating the beauty, craft, and cultural power of movable type and the printed word. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/oda-tipografii/)
+
+### *Обзор графических искусств. Журнал печатного дела.* Санкт-Петербург, 1882 год.
+**Bibliographic Description:** *Обзор графических искусств: Журнал печатного дела* [Review of Graphic Arts: Journal of the Printing Trade] / под ред. Э. Д. Гоппе. С.-Петербург: Издание Эдуарда Гоппе, 1882.  
+**Annotation:** A bound annual volume of the pioneering Russian printing and graphic arts trade periodical published by Eduard Hoppe in St. Petersburg, featuring articles on typographic technology, typefounding, book design, and specimen inserts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obzor-graficheskikh-iskusstv/)
+
+### *Образцы славяно-русского книгопечатания с 1491 года.* 1891.
+**Bibliographic Description:** *Образцы славяно-русского книгопечатания с 1491 года* [Specimens of Slavo-Russian Book Printing Since 1491]. С.-Петербург: Типография товарищества «Общественная польза», 1891.  
+**Annotation:** A historical paleographic and typographic album marking the 400th anniversary of Cyrillic printing, reproducing facsimile pages and Church Slavonic typefaces from early printed books beginning with Schweipolt Fiol's 1491 Kraków editions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-slavyano-russkogo-knigopechataniya/)
+
+### *Образцы восточных шрифтов Академической типографии.* Ленинград, 1928.
+**Bibliographic Description:** *Образцы восточных шрифтов Академической типографии* [Specimens of Oriental Typefaces of the Academic Printing House]. Ленинград: Издательство Академии наук СССР, 1928.  
+**Annotation:** A specialized type specimen book of the USSR Academy of Sciences Printing House in Leningrad, showcasing its historic collection of non-Latin metal typefaces—including Arabic, Persian, Hebrew, Syriac, Sanskrit, Tibetan, Mongolian, and CJK scripts—used for Orientalist scholarship. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-vostochnykh-shriftov/)
+
+### *Образцы шрифтов.*
+**Bibliographic Description:** *Образцы шрифтов* [Type Specimens]. [Russia / USSR, 20th century].  
+**Annotation:** A printer's type specimen catalog presenting an assortment of Cyrillic and Latin text, titling, and display metal typefaces, numerals, and typographical rules available for commercial and book composition. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-1/)
+
+### *Образцы шрифтов.* Москва, 1935.
+**Bibliographic Description:** *Образцы шрифтов* [Type Specimens]. Москва: 39-я типография «Мособлполиграф», 1935.  
+**Annotation:** A 1930s Moscow printing house type specimen book issued by the 39th Printing House of Mosoblpoligraf, displaying its inventory of Cyrillic and Latin body types, display faces, borders, and ornaments for periodical and book production. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-1935/)
+
+### *Образцы шрифтов.* Ленинград, 1932.
+**Bibliographic Description:** *Образцы шрифтов* [Type Specimens]. Ленинград: Госкартогеодезия ГГУ ВСНХ СССР, 1932.  
+**Annotation:** A specialized early-1930s Soviet cartographic and geodetic type specimen catalog issued by Goskartogeodeziya in Leningrad, documenting standardized Cyrillic and Latin typefaces used for map labeling, tables, and topographic publications. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-1932/)
+
+### *Образцы шрифтов.* 1933.
+**Bibliographic Description:** *Образцы шрифтов* [Type Specimens]. [СССР]: Типография промышленно-кооперативного товарищества «Коммуна труда», 1933.  
+**Annotation:** A 1933 type specimen catalog issued by the printing house of the "Kommuna Truda" industrial cooperative, illustrating its working stock of Cyrillic and Latin display faces, text fonts, and decorative borders for jobbing and commercial printing. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov/)
+
+### *Образцы шрифтов типографии Академии МВД СССР.*
+**Bibliographic Description:** *Образцы шрифтов типографии Академии МВД СССР* [Type Specimens of the Printing House of the Academy of the Ministry of Internal Affairs of the USSR]. Москва: Типография Академии МВД СССР, [Soviet period].  
+**Annotation:** An institutional Soviet printing house type specimen booklet showcasing the Cyrillic and Latin body types, display faces, and typographical rules available for departmental academic and administrative publications. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-akademii-mvd-sssr/)
+
+### *Образцы шрифтов словолитни Флинша.*
+**Bibliographic Description:** *Образцы шрифтов словолитни Флинша* [Type Specimens of the Flinsch Type Foundry]. Франкфурт-на-Майне / С.-Петербург: Словолитня Флинша, [late 19th – early 20th century].  
+**Annotation:** A Russian-market type specimen catalog issued by the renowned German Flinsch Type Foundry (Schriftgießerei Flinsch), presenting Cyrillic adaptations of its Art Nouveau display faces, body types, decorative borders, and typographical ornaments. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-slovolitni-flinsha/)
+
+### *Образцы шрифтов типографии Г. С. Ламакина.*
+**Bibliographic Description:** *Образцы шрифтов типографии Г. С. Ламакина* [Type Specimens of the Printing House of G. S. Lamakin]. [Россия]: Типография Г. С. Ламакина, [late 19th – early 20th century].  
+**Annotation:** A pre-revolutionary Russian commercial printing house specimen catalog showcasing G. S. Lamakin's working collection of Cyrillic and Latin text fonts, ornamental titling typefaces, vignettes, and decorative frames. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-lamakina/)
+
+### *Образцы шрифтов типо-литографии бр. Менерт, бывш. Кирстен в Москве.*
+**Bibliographic Description:** *Образцы шрифтов типо-литографии бр. Менерт, бывш. Кирстен в Москве* [Type Specimens of the Typo-Lithography of the Mehnert Brothers, Formerly Kirsten, in Moscow]. Москва: Типо-литография братьев Менерт, бывш. Кирстен, [late 19th – early 20th century].  
+**Annotation:** A pre-revolutionary Moscow printing and lithography firm specimen album presenting a rich repertoire of Russian and Western display typefaces, calligraphic scripts, ornamental borders, and stock vignettes. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipo-litografii-br-menert/)
+
+### *Образцы шрифтов типографии и словолитни Императорской академии наук.* Санкт-Петербург, 1870.
+**Bibliographic Description:** *Образцы шрифтов типографии и словолитни Императорской академии наук* [Type Specimens of the Printing House and Type Foundry of the Imperial Academy of Sciences]. С.-Петербург: Типография Императорской академии наук, 1870.  
+**Annotation:** A landmark 19th-century Russian typographic specimen book documenting the extensive Cyrillic, Church Slavonic, Glagolitic, Latin, Greek, and Oriental metal type collections cast and used by the Imperial Academy of Sciences in St. Petersburg. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-imperatorskoy-akademii-nauk/)
+
+### *Образцы шрифтов типографии рабочего издательства «Прибой» имени Евг. Соколовой.* 1925.
+**Bibliographic Description:** *Образцы шрифтов типографии рабочего издательства «Прибой» имени Евг. Соколовой* [Type Specimens of the Printing House of the Workers' Publishing House "Priboy" Named After Evgeniya Sokolova]. Ленинград: Прибой, 1925.  
+**Annotation:** An early Soviet Leningrad printing house specimen catalog issued by the "Priboy" publishing house, displaying pre-revolutionary and early Soviet metal typefaces, display lettering, and decorative ornaments used in mass political and literary editions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/obraztsy-shriftov-tipografii-izdatelstva-priboy/)
+
+### *От Азбуки Ивана Федорова до современного букваря.* Богданов, В. П., Г. В. Карпюк (сост.). Москва, 1974.
+**Bibliographic Description:** *От Азбуки Ивана Федорова до современного букваря: К 400-летию выхода в свет «Азбуки» Ивана Федорова* [From Ivan Fyodorov's Primer to the Modern ABC-Book: On the 400th Anniversary of the Publication of Ivan Fyodorov's "Azbuka"] / составители В. П. Богданов, Г. В. Карпюк. Москва: Просвещение, 1974.  
+**Annotation:** A commemorative historical anthology compiled by V. P. Bogdanov and G. V. Karpyuk tracing four centuries of East Slavic and Russian primers from Ivan Fyodorov's 1574 *Azbuka* to 20th-century alphabet books, illustrated with facsimile pages and evolving Cyrillic letterforms. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/ot-azbuki-ivana-fedorova-do-sovremennogo-bukvarya/)
+
+### *Пальмира. Шрифты. Инициалы. Бордюры. Виньетки.*
+**Bibliographic Description:** *Пальмира: Шрифты. Инициалы. Бордюры. Виньетки* [Palmyra: Typefaces. Initials. Borders. Vignettes]. С.-Петербург; Москва: Акционерное общество «Словолитни О. И. Леман», [early 20th century].  
+**Annotation:** A specialized Art Nouveau (*Style Moderne*) type specimen booklet issued by the O. I. Lehmann Type Foundry, presenting the "Palmira" decorative display typeface alongside matching ornamental initials, floral borders, and typographic vignettes. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/palmira-shrifty-initsialy/)
+
+### Писаревский, Д. А. *Шрифты и их построение.* Ленинград, 1927.
+**Bibliographic Description:** Писаревский, Д. А. *Шрифты и их построение* [Typefaces and Their Construction]. Ленинград: Издание автора, 1927.  
+**Annotation:** A foundational 1920s Soviet manual on lettering construction and graphic typography by D. A. Pisarevsky, providing geometric proportion systems, stroke-weight rules, and Cyrillic and Latin alphabets for artists, draftsmen, and book designers. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-i-ikh-postroyeniye-1/)
+
+### Проненко, Л. И. *Каллиграфия для всех.* Москва, 1990.
+**Bibliographic Description:** Проненко, Л. И. *Каллиграфия для всех* [Calligraphy for Everyone]. Москва: Книга, 1990.  
+**Annotation:** A classic, richly illustrated practical handbook by renowned Russian calligrapher and educator Leonid Pronenko introducing broad-nib and pointed-pen tools, stroke mechanics, historical Slavic and Latin scripts, and expressive calligraphic composition. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kalligrafiya-dlya-vsekh/)
+
+### Рычкова, М. А. *Каллиграфия для взрослых.* Улан Удэ, 2009.
+**Bibliographic Description:** Рычкова, М. А. *Каллиграфия для взрослых* [Calligraphy for Adults]. Улан-Удэ: [б. и.], 2009.  
+**Annotation:** A contemporary Russian practical workbook and instructional guide by M. A. Rychkova designed to help adult learners improve handwriting legibility, master rhythmic pen control, and practice decorative Cyrillic calligraphy.
+
+### Рiзник, М. Г. *Письмо i шрифт.* Кiев, 1978.
+**Bibliographic Description:** Різник, М. Г. *Письмо і шрифт* [Writing and Type]. Київ: Вища школа, 1978.  
+**Annotation:** A comprehensive Ukrainian-language textbook by graphic artist and book designer Mykhailo Riznyk examining the historical evolution of writing systems, Cyrillic and Latin paleography, letterform anatomy, and modern book typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/pismo-i-shrift/)
+
+### Савелов, М. *Русская систематическая пропись.* 1912.
+**Bibliographic Description:** Савелов, М. *Русская систематическая пропись* [Russian Systematic Copybook]. Москва: Издание А. Д. Ступина, 1912.  
+**Annotation:** A pre-revolutionary Russian school penmanship copybook published by A. D. Stupin, providing progressive exercises in cursive stroke formation, letter connections, and calligraphic proportions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkaya-sistematicheskaya-propis/)
+
+### Самойлов, Н. *Альбом более 500 русских монограмм.* 1901.
+**Bibliographic Description:** Самойлов, Н. *Альбом более 500 русских монограмм* [Album of More Than 500 Russian Monograms]. [Москва]: [б. и.], 1901.  
+**Annotation:** A turn-of-the-century pattern album compiled by N. Samoilov presenting over five hundred ornamental interlaced Cyrillic letter combinations for engravers, jewelers, embroiders, and decorative craftsmen. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/albom-russkikh-monogramm/)
+
+### *Сборник шрифтов 001.*
+**Bibliographic Description:** *Сборник шрифтов 001* [Collection of Typefaces 001]. [Россия / СССР, 20th century].  
+**Annotation:** An untitled type and lettering specimen compilation digitized in the Bibliotekus archive, showcasing decorative Cyrillic and Latin display alphabets and graphic lettering models. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/sbornik-shriftov-001/)
+
+### *Сборник шрифтов 002.*
+**Bibliographic Description:** Писаревский, Д. А. *Сборник шрифтов 002: Астора. Знание. Симфония* [Collection of Typefaces 002: Astora. Znanie. Simfoniya]. [Ленинград, 1920s].  
+**Annotation:** A 1920s Soviet lettering specimen collection attributed to D. A. Pisarevsky, featuring constructed display alphabets—including *Astora*, *Znanie*, and *Simfoniya*—designed for poster, book cover, and commercial graphic work. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/sbornik-shriftov-002/)
+
+### Семченко, П. А. *Основы шрифтовой графики.* Минск, 1978.
+**Bibliographic Description:** Семченко, П. А. *Основы шрифтовой графики* [Fundamentals of Lettering Graphics]. Минск: Вышэйшая школа, 1978.  
+**Annotation:** A comprehensive textbook by Belarusian graphic artist and educator Pyotr Semchenko covering the history of writing, anatomical structure of Cyrillic and Latin letterforms, optical compensation, and rhythmic lettering composition. [Семченко, П. А. Книги онлайн](https://www.koob.ru/semchenko_p_a/osnovy_shriftovoy_grafiki)
+
+### Смирнов, С. И. *Шрифт и шрифтовой плакат.* Москва, 1977.
+**Bibliographic Description:** Смирнов, С. И. *Шрифт и шрифтовой плакат* [Lettering and the Typographic Poster]. Москва: Плакат, 1977.  
+**Annotation:** The first edition of Soviet graphic designer S. I. Smirnov's influential practical manual on hand-drawn display lettering, visual hierarchy, and composition in Soviet poster art and visual propaganda. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1977/)
+
+### Смирнов, С. И. *Шрифт и шрифтовой плакат.* Москва, 1978.
+**Bibliographic Description:** Смирнов, С. И. *Шрифт и шрифтовой плакат* [Lettering and the Typographic Poster]. 2-е изд. Москва: Плакат, 1978.  
+**Annotation:** The second edition of S. I. Smirnov's instructional guide for poster artists and designers, detailing tool techniques, proportional construction of Cyrillic poster alphabets, and expressive typographic layout. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1978/)
+
+### Смирнов, С. И. *Шрифт и шрифтовой плакат.* Москва, 1980.
+**Bibliographic Description:** Смирнов, С. И. *Шрифт и шрифтовой плакат* [Lettering and the Typographic Poster]. 3-е изд. Москва: Плакат, 1980.  
+**Annotation:** The third edition of S. I. Smirnov's standard Soviet reference work on poster lettering, presenting step-by-step construction methods, brush and pen alphabets, and compositional examples. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1980/)
+
+### Снарский, О. В. *Шрифты-алфавиты для рекламных и декоративно-оформительских работ.* Киев, 1979.
+**Bibliographic Description:** Снарский, О. В. *Шрифты-алфавиты для рекламных и декоративно-оформительских работ* [Typeface Alphabets for Advertising and Decorative Design Work]. Киев: Реклама, 1979.  
+**Annotation:** A late-1970s Ukrainian practical specimen book by graphic designer Oleg Snarsky offering original Cyrillic and Latin display alphabets, modular letterforms, and decorative scripts for signage, packaging, and exhibition graphics. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-i-shriftovoy-plakat-1980/)
+
+### Снарский, О. В. *Шрифты-алфавиты для рекламных и декоративно-оформительских работ.* Киев, 1979.
+**Bibliographic Description:** Снарский, О. В. *Шрифты-алфавиты для рекламных и декоративно-оформительских работ* [Typeface Alphabets for Advertising and Decorative Design Work]. Киев: Реклама, 1979.  
+**Annotation:** A late-1970s Ukrainian practical specimen book by graphic designer Oleg Snarsky offering original Cyrillic and Latin display alphabets, modular letterforms, and decorative scripts for signage, packaging, and exhibition graphics. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-alfavity/)
+
+### Таранов, Н. Н. *Рукописный шрифт.* Львов, 1986.
+**Bibliographic Description:** Таранов, Н. Н. *Рукописный шрифт* [Calligraphic / Handwritten Script]. Львов: Вища школа, 1986.  
+**Annotation:** A practical and theoretical manual by Russian calligrapher and professor Nikolai Taranov examining the expressive potential, historical evolution, and tool techniques of broad-nib and pointed-pen Cyrillic and Latin handwriting. [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
+
+### Таранов, Н. Н. *Искусство рукописного шрифта.* Москва, 1989.
+**Bibliographic Description:** Таранов, Н. Н. *Искусство рукописного шрифта* [The Art of Calligraphic Script]. Москва: Издательство МПИ, 1989.  
+**Annotation:** A comprehensive instructional work by N. N. Taranov exploring rhythmic penmanship, compositional harmony, and creative calligraphic interpretation for book design and graphic art. [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
+
+### Таранов, Н. Н. *Шрифт и образ.* Москва, 1991.
+**Bibliographic Description:** Таранов, Н. Н. *Шрифт и образ* [Letterform and Image]. Москва: Издательство МПИ, 1991.  
+**Annotation:** A study by N. N. Taranov investigating the semantic and visual expressiveness of hand-lettered and typographic forms, showing how historical scripts and calligraphic gestures convey emotional and cultural imagery. [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
+
+### Таранов, Н. Н. *Художественно-образная выразительность шрифтов.* Волгоград, 2002.
+**Bibliographic Description:** Таранов, Н. Н. *Художественно-образная выразительность шрифтов* [Artistic and Figurative Expressiveness of Letterforms]. Волгоград: Перемена, 2002.  
+**Annotation:** A monograph by N. N. Taranov analyzing the structural, historical, and expressive features of Cyrillic and Latin scripts in book, poster, and applied graphic design, tracing the path from classical models to expressive visual imagery. [Таранов, Н. Н. Книги онлайн](https://www.koob.ru/taranov_n_n/)
+
+### Тоотс, В. *Современный шрифт.* Москва, 1966.
+**Bibliographic Description:** Тоотс, Виллу. *Современный шрифт* [Modern Lettering] / пер. с эст. Москва: Книга, 1966.  
+**Annotation:** A landmark Russian translation of Estonian calligrapher and book designer Villu Toots's influential treatise, surveying 20th-century European and Soviet calligraphic, hand-lettered, and typographic styles with rich visual specimens. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/sovremenniy-shrift/)
+
+### *Труды НИИПолиграфмаш. Выпуск 13. Новые шрифты и орнаменты.* Москва, 1961.
+**Bibliographic Description:** *Труды НИИПолиграфмаш*. Выпуск 13: *Новые шрифты и орнаменты* [Transactions of NIIPoligrafmash. Issue 13: New Typefaces and Ornaments]. Москва: Типография НИИПолиграфмаш, 1961.  
+**Annotation:** A technical research bulletin issued by the All-Union Scientific Research Institute of Printing Machinery, presenting newly designed Soviet metal and phototypesetting typefaces, ornaments, and typographic standardization studies. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/novye-shrifty-i-ornamenty/)
+
+### Флоренская, О. *Психология бытового шрифта.* Санкт-Петербург, 2001.
+**Bibliographic Description:** Флоренская, Ольга. *Психология бытового шрифта* [Psychology of Vernacular Lettering]. Санкт-Петербург: Красный матрос, 2001.  
+**Annotation:** An artist's book and visual essay by St. Petersburg artist Olga Florenskaya documenting and playfully analyzing amateur, handwritten, and vernacular street signage, notices, and everyday inscriptions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/psikhologiya-bytovogo-shrifta/)
+
+### Флоренская О., Ю. Гулитов, Ю. Молодковец, О. Шагапов, М. Харшак. *От психологии бытового шрифта к графической археологии.* Санкт-Петербург, 2006.
+**Bibliographic Description:** Флоренская, О., Гулитов, Ю., Молодковец, Ю., Шагапов, О., Харшак, М. *От психологии бытового шрифта к графической археологии* [From the Psychology of Vernacular Lettering to Graphic Archaeology]. Санкт-Петербург: Издательский дом Literra Scripta, 2006.  
+**Annotation:** A collaborative visual research publication by leading Russian artists, graphic designers, and photographers exploring urban vernacular typography, weathered signs, and everyday street graphics as artifacts of contemporary visual culture. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/ot-psikhologii-bytovogo-shrifta-k-graficheskoy-arkheologii/)
+
+### *Фотонаборные шрифты.* Москва, 1983.
+**Bibliographic Description:** *Фотонаборные шрифты* [Phototypesetting Typefaces] / сост. Г. И. Козубов, В. В. Ефимов. Москва: Книга, 1983.  
+**Annotation:** A comprehensive late-Soviet type specimen catalog compiled by Gennady Kozubov and Vladimir Yefimov, showcasing Cyrillic and Latin typefaces adapted and newly designed for Soviet phototypesetting equipment. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/foto-nabornye-shrifty/)
+
+### *Художественные шрифты и их построение.* Ленинград, 1927.
+**Bibliographic Description:** *Художественные шрифты и их построение* [Artistic Typefaces and Their Construction] / под ред. А. М. Иерусалимского. Ленинград: Благо, 1927.  
+**Annotation:** A 1920s Leningrad practical manual edited by A. M. Ierusalimsky offering geometric construction grids, proportional guidelines, and ornamental Cyrillic and Latin display alphabets for artists, sign painters, and draftsmen. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/khudozhestvennye-shrifty/)
+
+### *Художественные шрифты. Каллиграфия, рондо, готик, батард и 100 других образцов.* Чехонин и Белуха (худ.). Ленинград, 1929.
+**Bibliographic Description:** *Художественные шрифты: Каллиграфия, рондо, готик, батард и 100 других образцов* [Artistic Scripts: Calligraphy, Ronde, Gothic, Bâtarde and 100 Other Specimens] / худож. С. В. Чехонин, Е. Д. Белуха. Ленинград: Благо, 1929.  
+**Annotation:** A celebrated late-1920s specimen album featuring letterforms and calligraphic alphabets by master graphic artists Sergei Chekhonin and Evgeny Belukha, presenting historical Western hands alongside decorative Cyrillic display scripts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/khudozhestvennye-shrifty-kalligrafiya/)
+
+### Чернихов, Я. Г., Н. А. Соболев. *Построение шрифтов.* Москва, 1958.
+**Bibliographic Description:** Чернихов, Я. Г., Соболев, Н. А. *Построение шрифтов* [Construction of Letterforms]. Москва: Искусство, 1958 (2-е изд.: Москва: Архитектура-С, 2005).  
+**Annotation:** A monumental theoretical and practical treatise by avant-garde architect Yakov Chernikhov and N. A. Sobolev presenting a rigorous geometric and proportional system for constructing Cyrillic and Latin architectural, display, and typographic alphabets. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/postroyeniye-shriftov/).  [Второе издание, 2002.](https://bibliotekus.artlebedev.ru/books/postroyeniye-shriftov-2005/)
+
+### Шицгал, А. Г. *Графическая основа русского гражданского шрифта.* Москва, 1947.
+**Bibliographic Description:** Шицгал, А. Г. *Графическая основа русского гражданского шрифта* [The Graphic Basis of the Russian Civil Typeface]. Москва: Государственное научно-техническое издательство текстильной, легкой и полиграфической промышленности, 1947.  
+**Annotation:** A foundational historical and paleographic study by Soviet type historian Abram Shitsgal analyzing the origins, manuscript models, and early-18th-century graphic development of Peter the Great's Civil Type (*grazhdansky shrift*). [Bibliotekus](https://bibliotekus.artlebedev.ru/books/graficheskaya-osnova-russkogo-grazhdanskogo-shrifta/)
+
+### Шицгал, А. Г. *Русский рисованный книжный шрифт советских художников. Альбом образцов.* Москва, 1953.
+**Bibliographic Description:** Шицгал, А. Г. *Русский рисованный книжный шрифт советских художников: Альбом образцов* [Russian Hand-Drawn Book Lettering by Soviet Artists: Album of Specimens]. Москва: Искусство, 1953.  
+**Annotation:** An illustrated specimen album compiled by Abram Shitsgal showcasing hand-lettered book covers, title pages, and custom Cyrillic alphabets created by leading Soviet graphic artists and book designers. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkiy-risovanniy-knizhniy-shrift/)
+
+### Шицгал, А. Г. *Русский гражданский шрифт. 1708–1958.* Москва, 1959.
+**Bibliographic Description:** Шицгал, А. Г. *Русский гражданский шрифт. 1708–1958* [The Russian Civil Typeface. 1708–1958]. Москва: Искусство, 1959.  
+**Annotation:** A comprehensive 250-year history of Russian secular printing typography by Abram Shitsgal, tracing the evolution of Cyrillic metal typefaces from the Petrine reform of 1708 through mid-20th-century Soviet type design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkiy-grazhdanskiy-shrift/)
+
+### Шицгал, А. Г. *Русский типографский шрифт. Вопросы истории и практика применения.* Москва, 1974.
+**Bibliographic Description:** Шицгал, А. Г. *Русский типографский шрифт: Вопросы истории и практика применения* [The Russian Printing Typeface: Historical Issues and Practical Application]. Москва: Книга, 1974.  
+**Annotation:** The first edition of Abram Shitsgal's authoritative reference work combining a historical survey of Russian printing types with practical guidelines on typeface classification, legibility, and book design application. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkiy-tipografskiy-shrift-1974/)
+
+### Шицгал, А. Г. *Русский типографский шрифт. Вопросы истории и практика применения.* Москва, 1985.
+**Bibliographic Description:** Шицгал, А. Г. *Русский типографский шрифт: Вопросы истории и практика применения* [The Russian Printing Typeface: Historical Issues and Practical Application]. 2-е изд., перераб. и доп. Москва: Книга, 1985.  
+**Annotation:** The revised and expanded second edition of Abram Shitsgal's standard manual on Russian printing typography, updating historical analysis and contemporary Soviet type classification for publishers, editors, and book designers. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkiy-tipografskiy-shrift-1985/)
+
+### Шпаковский, Ю. Ф. *Шрифты. Справочное пособие дизайнера.* Минск, 2006.
+**Bibliographic Description:** Шпаковский, Ю. Ф. *Шрифты: Справочное пособие дизайнера* [Typefaces: A Designer's Reference Manual]. Минск: Харвест, 2006.  
+**Annotation:** A practical reference handbook by Belarusian researcher Yuri Shpakovsky introducing graphic and editorial designers to typeface classification, Cyrillic font selection, typographic anatomy, and layout rules. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-spravochnoye-posobiye-dizaynera/)
+
+### Шпикерман, Э. *О шрифте.* Москва, 2005.
+**Bibliographic Description:** Шпикерман, Эрик. *О шрифте* [Stop Stealing Sheep & Find Out How Type Works] / пер. с англ. Москва: ПараТайп, 2005.  
+**Annotation:** The Russian edition of German typographer Erik Spiekermann's acclaimed introductory guide to how typography works, adapted with Cyrillic examples by ParaType to explain typeface personality, readability, and layout craft. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/o-shrifte/)
+
+### *Шрифт.* Зуськов, Д. С. (сост.). 1993.
+**Bibliographic Description:** *Шрифт* [Type / Lettering] / сост. Д. С. Зуськов. [Россия]: НПК «Имидж LTD»; Творческая мастерская «Кредо», 1993.  
+**Annotation:** An early-1990s Russian specimen compilation assembled by D. S. Zuskov, presenting decorative Cyrillic and Latin alphabets, display lettering models, and graphic design samples for commercial artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift/)
+
+### *Шрифт-конструктор. Дизайнеры о типографике.* Москва, 2009.
+**Bibliographic Description:** *Шрифт-конструктор: Дизайнеры о типографике* [Type-Constructor: Designers on Typography]. Москва: ПараТайп, 2009.  
+**Annotation:** A contemporary collection of essays, interviews, and practical reflections by leading Russian type and graphic designers published by ParaType, exploring modular letterform construction, Cyrillic typeface design, and modern typographic practice. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-konstruktor/)
+
+### *Шрифты.* Минск, 1964.
+**Bibliographic Description:** *Шрифты* [Typefaces]. Минск: Высшая школа, 1964.  
+**Annotation:** A mid-1960s Soviet educational manual and specimen compilation issued by Vysshaya Shkola in Minsk, presenting Cyrillic and Latin lettering models, proportional construction rules, and display alphabets for students and graphic artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty/)
+
+### *Шрифты типографские.* Москва, 1974.
+**Bibliographic Description:** *Шрифты типографские* [Printing Typefaces] / под ред. А. Н. Стрелковой. Москва: Книга, 1974.  
+**Annotation:** A standard Soviet typographic reference catalog edited by A. N. Strelkova, systematically presenting GOST-standardized Cyrillic and Latin metal printing typefaces, point sizes, and technical specifications for publishers and print shops. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-tipografskiye/)
+
+### *Шрифты для проектов, планов и карт.* Москва, 1987.
+**Bibliographic Description:** *Шрифты для проектов, планов и карт* [Typefaces for Projects, Plans, and Maps]. Москва: Недра, 1987.  
+**Annotation:** A late-Soviet specialized technical manual published by Nedra, providing standardized Cyrillic and Latin lettering alphabets, numerical systems, and proportional grids for cartography, geological plans, and engineering drawings. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrifty-dlya-proyektov-planov-i-kart/)
+
+### Щипанов, А. С. *Шрифт в клубной работе.* Москва, 1962.
+**Bibliographic Description:** Щипанов, А. С. *Шрифт в клубной работе* [Lettering in Club Work]. Москва: Профиздат, 1962.  
+**Annotation:** The first edition of A. S. Shchipanov's practical guide for amateur graphic artists and cultural club decorators, explaining brush and pen lettering techniques, banner layout, and simple Cyrillic display alphabets. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-v-klubnoy-rabote/)
+
+### Щипанов, А. С. *Шрифт в клубной работе.* Москва, 1965.
+**Bibliographic Description:** Щипанов, А. С. *Шрифт в клубной работе* [Lettering in Club Work]. 2-е изд. Москва: Профиздат, 1965.  
+**Annotation:** The second edition of A. S. Shchipanov's popular Soviet manual on applied display lettering, offering expanded alphabet specimens, tool instructions, and compositional templates for posters, wall newspapers, and public notices. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-v-klubnoy-rabote-1965/)
+
+### *Энергия шрифтов.* Кеглер Р., Грисшабер Д., Риггс Т. (под ред.). Москва, 2005.
+**Bibliographic Description:** *Энергия шрифтов* [Indie Fonts] / под ред. Р. Кеглера, Д. Грисшабера, Т. Риггса; пер. с англ. Москва: Издательский дом РИП-холдинг, 2005.  
+**Annotation:** The Russian edition of the international showcase *Indie Fonts*, featuring specimen catalogs, design commentary, and creative experiments from independent digital type foundries and contemporary type designers. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/energiya-shriftov/)
+
+### Эмме, Б. *Шрифт.* Ленинград, 1931.
+**Bibliographic Description:** Эмме, Борис Николаевич. *Шрифт* [Lettering / Type]. Ленинград: ОГИЗ—ИЗОГИЗ, 1931.  
+**Annotation:** An early-1930s Soviet instructional booklet by artist and art historian Boris Emme introducing the fundamentals of hand-drawn lettering, stroke construction, and practical Cyrillic alphabets for posters, signage, and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shrift-emme/)
 
