@@ -2,10 +2,25 @@
 
 ## I. Latin-Script Publications
 
+### Bringhurst, Robert. *The Elements of Typographic Style.* 2012.
+**Bibliographic Description:**
+BRINGHURST, Robert, 2012. *The Elements of Typographic Style*. 4th ed. Seattle: Hartley & Marks. ISBN 978-0-88179-212-6.  
+**Annotation:** A foundational manual on modern typography examining rhythm, proportions, page harmony, historical typeface classification, and technical rules for typesetting.
+
+### Brown, Tim. *Flexible Typesetting.* 2018.
+**Bibliographic Description:**
+BROWN, Tim, 2018. *Flexible Typesetting*. New York: A Book Apart. ISBN 978-1-937557-72-0.  
+**Annotation:** A practical guide to contemporary web typography focused on designing adaptable text systems that scale dynamically across varying screen sizes and devices.
+
 ### Cabarga, Leslie. *Logo, font & lettering bible.* 2004.
 **Bibliographic Description:**
 Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Design, Construction and Usage of Alphabets and Symbols*. Cincinnati, Ohio: How Design Books, 2004. 240 p. ISBN 1-58180-436-9.  
 **Annotation:** A practical manual by American designer and lettering artist Leslie Cabarga covering the design of logos, custom typefaces, and hand-lettering. It guides readers through the entire workflow from traditional pencil-and-ink sketching to precise vector construction in digital software. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/logo-font-and-lettering-bible/)
+
+### Cheng, Karen. *Designing Type.* 2020.
+**Bibliographic Description:**
+CHENG, Karen, 2020. *Designing Type*. 2nd ed. New Haven: Yale University Press. ISBN 978-0-300-24991-0.  
+**Annotation:** A detailed visual and technical reference for digital typeface design analyzing optical corrections, proportions, stroke weights, and character construction across an entire font family.
 
 ### *Collections Fonvelles de Lettres Chiffres Armoiries Attributs.* 1 cahier. 1868.
 **Bibliographic Description:** *Collections Nouvelles de Lettres, Chiffres, Armoiries, Attributs : 1er cahier* [cataloged in Bibliotekus under the spelling *Collections Fonvelles...*]. Paris: [s. n.], 1868.  
@@ -47,6 +62,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** Haley, Allan. *Alphabet: The History, Evolution, and Design of the Letters We Use Today*. London: Thames & Hudson / New York: Watson-Guptill Publications, 1995. 127 p. ISBN 0-500-27835-0.  
 **Annotation:** A richly illustrated survey of the origin and graphic evolution of each letter of the modern Latin alphabet, along with numerals, punctuation marks, and the ampersand, tracing their transformation from ancient pictograms to digital typefaces. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/alphabet/)
 
+### Haralambous, Yannis. *Fonts & Encodings.* 2007.
+**Bibliographic Description:**
+HARALAMBOUS, Yannis, 2007. *Fonts & Encodings*. Sebastopol: O'Reilly Media. ISBN 978-0-596-10242-5.  
+**Annotation:** A comprehensive technical reference covering digital font technologies, the Unicode standard, font formats (TrueType, OpenType, PostScript), and programming complex typographic features.
+
 ### *Hauptprobe. J. G. Schelter & Giesecke, Leipzig. 1 Band. Schriften Messinglinien usw.* 1912.
 **Bibliographic Description:** *Hauptprobe. J. G. Schelter & Giesecke, Leipzig. 1. Band: Schriften, Messinglinien usw.* Leipzig: J. G. Schelter & Giesecke, 1912.  
 **Annotation:** A comprehensive type specimen catalog (Volume 1) from the renowned Leipzig type foundry J. G. Schelter & Giesecke, featuring book and display typefaces across Latin, Cyrillic, Greek, and Hebrew scripts, alongside musical notation, decorative initials, ornaments, and brass rules. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/schriften-messinglinien-usw/)
@@ -87,6 +107,16 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** *Linotype Library: Font Explorer / Type Index*. Bad Homburg: Linotype Library GmbH, 2001.  
 **Annotation:** Official type catalog of the German type foundry Linotype Library from the early 21st century, presenting classified specimens and technical specifications for thousands of digital typefaces, including classics like Helvetica, Univers, Frutiger, Sabon, and Optima. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/linotype-library/)
 
+### Localfonts. *Typography in Bulgaria – XIX Century.* 2024.
+**Bibliographic Description:**
+LOCALFONTS, 2024. *Typography in Bulgaria – XIX Century* [online]. Sofia: Localfonts [viewed 7 December 2026]. Available from: https://localfonts.eu  
+**Annotation:** A specialized online publication analyzing the development of Bulgarian typography, book printing, and type specimens during the 19th-century Bulgarian National Revival.
+
+### Lupton, Ellen. *Thinking with Type.* 2010.
+**Bibliographic Description:**
+LUPTON, Ellen, 2010. *Thinking with Type: A Critical Guide for Designers, Writers, Editors, & Students*. 2nd ed. New York: Princeton Architectural Press. ISBN 978-1-56898-969-3.  
+**Annotation:** An accessible, richly illustrated handbook for students and designers structured into three core sections: letter anatomy, text organization, and working with typographic grids.
+
 ### McLean, Ruari. *Jan Tschichold: A Life in Tipography.* 1997.
 **Bibliographic Description:** McLean, Ruari. *Jan Tschichold: A Life in Typography*. New York: Princeton Architectural Press, 1997. 128 p. ISBN 1-56898-084-1.  
 **Annotation:** A biographical and visual study by Ruari McLean dedicated to the life and career of Jan Tschichold (1902–1974), tracing his evolution from his revolutionary modernist manifesto *Die neue Typographie* (1928) to his return to classical symmetry and his redesign of Penguin Books. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/a-life-in-tipography/)
@@ -103,6 +133,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** Muzika, František. *Die schöne Schrift in der Entwicklung des lateinischen Alphabets*. Band II. Hanau am Main: Verlag Werner Dausien / Prag: Artia, 1965. 669 S.  
 **Annotation:** The second volume of František Muzika's comprehensive history of the Latin alphabet, dedicated to the evolution of printing types from Gutenberg's movable type through the Renaissance, Baroque, and Neoclassical periods up to 20th-century typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/die-sch%C3%B6ne-schrift-2/)
 
+### Noordzij, Gerrit. *The Stroke: Theory of Writing.* 2005.
+**Bibliographic Description:**
+NOORDZIJ, Gerrit, 2005. *The Stroke: Theory of Writing*. London: Hyphen Press. ISBN 978-0-907259-30-5.  
+**Annotation:** A seminal theoretical treatise by Dutch typographer Gerrit Noordzij establishing the fundamental relationship between calligraphic tool movement, stroke contrast, and printed typeface construction.
+
 ### *ParaType. Originals. 1.* Moscow, 1997.
 **Bibliographic Description:** *ParaType. Originals. 1: Каталог шрифтов*. Moscow: Parallel Graphics (ParaType), 1997.  
 **Annotation:** The first original type specimen catalog of the leading Russian type foundry ParaType (formerly Parallel Graphics), showcasing digital Cyrillic and Latin typefaces designed or adapted by Vladimir Yefimov and his colleagues during the 1990s. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/paratype-originals-1/)
@@ -110,6 +145,16 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 ### *ParaType. Addendum. 2.* Moscow, 2000.
 **Bibliographic Description:** *ParaType. Addendum. 2: Каталог шрифтов*. Moscow: ParaType, 2000.  
 **Annotation:** The second addendum to the main ParaType type specimen catalog, documenting new text, display, and script font families with Cyrillic support released up to the year 2000. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/paratype-addendum-2/)
+
+### Pasko, Jason. *Variable Fonts: A Practical Guide for Web Designers.* 2021.
+**Bibliographic Description:**
+PASKO, Jason, 2021. *Variable Fonts: A Practical Guide for Web Designers*. London: Routledge.  
+**Annotation:** A practical guide to working with variable fonts on the web, covering variation axes, performance optimization, and CSS typographic control.
+
+### Santa Maria, Jason. *On Web Typography.* 2014.
+**Bibliographic Description:**
+SANTA MARIA, Jason, 2014. *On Web Typography*. New York: A Book Apart. ISBN 978-1-937557-19-5.  
+**Annotation:** A practical manual on selecting, pairing, and sizing web fonts, emphasizing screen readability, visual hierarchy, and building typographic systems for digital products.
 
 ### Sassoon, Rosemary. *The Practical Guide to Lettering & Applied Calligraphy.* New York, 1985.
 **Bibliographic Description:** Sassoon, Rosemary. *The Practical Guide to Lettering & Applied Calligraphy*. London: Thames and Hudson / New York: Abrams, 1985. 112 p. ISBN 0-500-27366-9.  
@@ -163,6 +208,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** Woolman, Matthew. *A Type Detective Story: Episode One: The Crime Scene*. Crans-Près-Céligny, Switzerland: RotoVision, 1997. 128 p. ISBN 2-88046-326-2.  
 **Annotation:** A visually inventive introduction to typeface anatomy, classification, and forensic type identification structured as a detective mystery, helping designers distinguish subtle structural traits across historical and contemporary typefaces. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/a-type-detective-story/)
 
+### Zhukov, Maxim. *The Cyrillic Script: History, Evolution, and Modern Typography.* 2011.
+**Bibliographic Description:**
+ZHUKOV, Maxim, 2011. *The Cyrillic Script: History, Evolution, and Modern Typography*. New York: Type Directors Club.  
+**Annotation:** A study examining the graphic evolution of the Cyrillic script from Old Bulgarian manuscripts and the Petrine Civil Type reform to contemporary challenges in adapting Latin typefaces to Cyrillic.
+
 ## II. Cyrillic-Script Publications
 
 ### Адрианов, В. Н. *Шрифты для карт и планов.* Москва, 1939.
@@ -184,6 +234,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 ### *Альбрехт Дюрер о шрифте.* Москва, 1981.
 **Bibliographic Description:** Дюрер, Альбрехт. *Альбрехт Дюрер о шрифте* [Albrecht Dürer on Type] / перевод и комментарии А. А. Сидорова. Москва: Книга, 1981.  
 **Annotation:** A Russian scholarly edition of the third book of Albrecht Dürer's famous 1525 treatise *Underweysung der Messung*, presenting his geometric construction of Roman capital letters and Gothic textura scripts based on precise mathematical proportions. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/albrekht-dyurer-o-shrifte/)
+
+### Атанасов, Петър. Начало на българското книгопечатане. София, 1980.
+**Bibliographic Description:**
+АТАНАСОВ, Петър, 1980. *Начало на българското книгопечатане* [The Beginning of Bulgarian Book Printing]. София: Наука и изкуство.
+**Annotation:** A historical study tracing the origins of Cyrillic and Bulgarian book printing.
 
 ### Анисимов, В. И. *Основы и рисование печатного шрифта.* Петроград, 1922.
 **Bibliographic Description:** Анисимов, В. И. *Основы и рисование печатного шрифта* [Fundamentals and Drawing of Printing Type]. Петроград: Государственное издательство, 1922.  
@@ -208,6 +263,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 ### Буковецкая, О. *Дизайн текста: шрифт, эффекты, цвет.* Москва, 1999.
 **Bibliographic Description:** Буковецкая, О. А. *Дизайн текста: шрифт, эффекты, цвет* [Text Design: Font, Effects, Color]. Москва: ДМК, 1999.  
 **Annotation:** A practical guide to typographic styling, digital font selection, decorative text effects, and color harmony in desktop publishing and graphic design, aimed at Russian-speaking designers and layout artists of the late 1990s. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/dizayn-teksta/)
+
+### Българска кирилица. Инициатива за популяризиране на българската форма на кирилицата. София, 2020.
+**Bibliographic Description:**
+БЪЛГАРСКА КИРИЛИЦА, 2020. *Инициатива за популяризиране на българската форма на кирилицата* [Initiative for Popularizing the Bulgarian Form of Cyrillic] [online]. София: Фондация за активно развитие на уеб (ФАРУ) / BGWeb. Available from: bgweb.bg
+**Annotation:** A digital informational portal presenting guidelines for implementing the localized Bulgarian form of Cyrillic.
 
 ### Васюк, В. *Учимся писать шрифты вместе с Владимиром Васюком.* Минск, 2001.
 **Bibliographic Description:** Васюк, В. В. *Учимся писать шрифты вместе с Владимиром Васюком* [Learning to Write Letterforms with Vladimir Vasyuk]. Минск: Попурри, 2001.  
@@ -244,6 +304,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 ### Гончаров, Г. Ф. *Альбом топографических и художественных шрифтов.* Тбилиси, 1947.
 **Bibliographic Description:** Гончаров, Г. Ф. *Альбом топографических и художественных шрифтов* [Album of Topographic and Artistic Fonts]. Тбилиси: Издание Тбилисского топографического техникума ГУГК при Совете Министров СССР, 1947.  
 **Annotation:** A post-war Soviet cartographic and decorative lettering specimen album published by the Tbilisi Topographic Technical School, featuring standardized Cyrillic and Latin alphabets, construction grids, and ornamental scripts for maps, plans, and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/albom-topograficheskikh-i-khudozhestvennykh-shriftov/)
+
+### Гордон, Юрий. Книга про буквы от Аа до Яя. Москва, 2006.
+**Bibliographic Description:**
+ГОРДОН, Юрий, 2006. *Книга про буквы от Аа до Яя* [A Book About Letters from Aa to Yaya]. Москва: Издательство Студии Артемия Лебедева. ISBN 5-98062-006-0.
+**Annotation:** An analysis of the anatomy and evolution of Cyrillic letters in digital design.
 
 ### *Государственный трест ВСНХ Полиграф. Образцы шрифтов.* Ленинград, 1927.
 **Bibliographic Description:** *Государственный трест ВСНХ Полиграф. Образцы шрифтов* [State Trust of the Supreme Council of the National Economy "Poligraf": Type Specimens]. Ленинград, 1927.  
@@ -305,6 +370,16 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** Журавский, А. *Русские, французские и немецкие прописи для среднеучебных заведений и домашнего обучения с наглядным указанием расстановки букв и слов по клеткам, а также наставлением держать себя во время письма* [Russian, French, and German Copybooks for Secondary Educational Institutions and Home Instruction, with Visual Guidance on Placing Letters and Words in Grids, as Well as Instructions on Posture During Writing]. Москва: Наследники братьев Салаевых, [late 19th century].  
 **Annotation:** A multilingual 19th-century Russian school penmanship copybook offering grid-aligned handwriting models and ergonomic posture instructions for Russian cursive, French roundhand, and German Kurrent scripts. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/russkiye-frantsuzskiye-i-nemetskiye-propisi/)
 
+### Зарков, Стоян. Български шрифтове. Добрич, 2026.
+**Bibliographic Description:**
+ЗАРКОВ, Стоян, 2026. *Български шрифтове* [Bulgarian Typefaces]. Добрич: Матадор 74.
+**Annotation:** A survey catalog of Bulgarian type art and contemporary type design.
+
+### Зарков, Стоян. Шрифтове: „българска“ кирилица. Добрич, 2024.
+**Bibliographic Description:**
+ЗАРКОВ, Стоян, 2024. *Шрифтове: „българска“ кирилица* [Typefaces: "Bulgarian" Cyrillic]. Добрич: Матадор 74. ISBN 978-954-371-784-2.
+**Annotation:** A specialized publication dedicated to the graphic features of the Bulgarian form of Cyrillic.
+
 ### Захаров, М. Ф. *Картографические шрифты.* Москва, 1940.
 **Bibliographic Description:** Захаров, М. Ф. *Картографические шрифты* [Cartographic Fonts]. Москва: Издательство геодезической и картографической литературы ГУГК при СНК СССР, 1940.  
 **Annotation:** A pre-war Soviet cartographic lettering manual by M. F. Zakharov providing standardized Cyrillic and Latin alphabets, proportional construction rules, and optical legibility standards for mapmaking and geodetic drafting. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kartograficheskiye-shrifty/)
@@ -325,9 +400,19 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 **Bibliographic Description:** *Искусство шрифта: Работы московских художников книги. 1959–1974* [The Art of Lettering: Works by Moscow Book Designers. 1959–1974] / составители Е. Б. Адамов, В. В. Лазурский и др. Москва: Книга, 1977.  
 **Annotation:** A richly illustrated multilingual survey capturing fifteen years of achievement in Soviet book lettering, jacket design, experimental calligraphy, and original typeface creation by Moscow graphic artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/raboty-moskovskikh-khudozhnikov-knigi/2/)
 
+### Йончев, Васил. Шрифтът през вековете. София, 1974.
+**Bibliographic Description:**
+ЙОНЧЕВ, Васил, 1974. *Шрифтът през вековете* [Lettering Through the Ages]. 1-во изд. София: Български художник.
+**Annotation:** A monumental monograph by renowned Bulgarian typographer, calligrapher, and professor Vasil Yonchev tracing the global and Slavic evolution of writing and printing from ancient pictographs, Greek, and Roman inscriptions through Glagolitic, Cyrillic, and modern book typography.
+
 ### Йончев, В. *Шрифтът през вековете.* София, 1975.
-**Bibliographic Description:** Йончев, Васил. *Шрифтът през вековете* [Lettering Through the Ages]. 2-ро изд. София: Български художник, 1975.  
+**Bibliographic Description:** Йончев, Васил, 1975. *Шрифтът през вековете* [Lettering Through the Ages]. 2-ро изд. София: Български художник.  
 **Annotation:** A monumental monograph by renowned Bulgarian typographer, calligrapher, and professor Vasil Yonchev tracing the global and Slavic evolution of writing and printing from ancient pictographs, Greek, and Roman inscriptions through Glagolitic, Cyrillic, and modern book typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shriftt-prez-vekovete/)
+
+### Йончев, Васил; Йончева, Олга. Древен и съвременен български шрифт. София, 1982.
+**Bibliographic Description:**
+ЙОНЧЕВ, Васил и Олга ЙОНЧЕВА, 1982. *Древен и съвременен български шрифт* [Ancient and Contemporary Bulgarian Lettering]. София: Български художник.
+**Annotation:** An investigation into Old Bulgarian scripts and contemporary letter design.
 
 ### *Календарь на 1913 год.* С. Петербург и Москва, 1912.
 **Bibliographic Description:** *Календарь на 1913 год* [Calendar for the Year 1913]. С.-Петербург; Москва: Акционерное общество «Словолитни О. И. Леман», 1912.  
@@ -376,6 +461,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 ### Кондратов, А. *Книга о букве.* Москва, 1975.
 **Bibliographic Description:** Кондратов, А. М. *Книга о букве* [The Book About the Letter]. Москва: Советская Россия, 1975.  
 **Annotation:** A popular-science narrative by Soviet linguist and writer Alexander Kondratov exploring the origins of writing systems, the decipherment of ancient scripts, the evolution of the Cyrillic alphabet, and the cultural history of typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/kniga-o-bukve/)
+
+### Королькова, Александра. Живая типографика. Москва, 2007.
+**Bibliographic Description:**
+КОРОЛЬКОВА, Александра, 2007. *Живая типографика* [Living Typography]. Москва: IndexMarket. ISBN 978-5-9901107-1-7.
+**Annotation:** A guide covering typeface classification and the specifics of setting Cyrillic texts.
 
 ### Королькова, А. *Leksa Pro.* Москва, 2006.
 **Bibliographic Description:** Королькова, А. *Leksa Pro*. Москва: ParaType, 2006.  
@@ -488,6 +578,11 @@ Cabarga, Leslie. *Logo, Font & Lettering Bible: A Comprehensive Guide to the Des
 ### *Пальмира. Шрифты. Инициалы. Бордюры. Виньетки.*
 **Bibliographic Description:** *Пальмира: Шрифты. Инициалы. Бордюры. Виньетки* [Palmyra: Typefaces. Initials. Borders. Vignettes]. С.-Петербург; Москва: Акционерное общество «Словолитни О. И. Леман», [early 20th century].  
 **Annotation:** A specialized Art Nouveau (*Style Moderne*) type specimen booklet issued by the O. I. Lehmann Type Foundry, presenting the "Palmira" decorative display typeface alongside matching ornamental initials, floral borders, and typographic vignettes. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/palmira-shrifty-initsialy/)
+
+### Петрова-Проданова, Захарина. *Красивите букви. Кратка история на шрифта и практическа калиграфия.* София, 2023.
+**Bibliographic Description:**
+Петрова-Проданова, Захарина. *Красивите букви. Кратка история на шрифта и практическа калиграфия* [Beautiful Letters: A Short History of Type and Practical Calligraphy]. София: Нов български университет, 2023. 220 с. ISBN 978-619-233-258-7.  
+**Annotation:** A richly illustrated monograph and practical calligraphy manual by Bulgarian graphic designer, calligrapher, and New Bulgarian University lecturer Zaharina Petrova-Prodanova. It traces the chronological evolution of 35 historical Latin and Cyrillic scripts across Antiquity and the Middle Ages, the Renaissance and Baroque, and Old Bulgarian writing traditions (9th–18th centuries), incorporating the Bulgarian form of Cyrillic alongside memories of Prof. Vasil Yonchev and original calligraphic compositions.
 
 ### Писаревский, Д. А. *Шрифты и их построение.* Ленинград, 1927.
 **Bibliographic Description:** Писаревский, Д. А. *Шрифты и их построение* [Typefaces and Their Construction]. Ленинград: Издание автора, 1927.  
