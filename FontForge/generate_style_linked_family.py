@@ -51,58 +51,6 @@ WEIGHTS = [
     ("Black",      1.000, 900),
 ]
 
-target_font = fontforge.activeFont()
-fg_layer_name = target_font.activeLayer
-bg_layer_idx = 0
-
-open_fonts = fontforge.fonts()
-source_font = None
-for f in open_fonts:
-    if f != target_font:
-        source_font = f
-        break
-
-if target_font.path:
-    default_dir = os.path.dirname(target_font.path)
-    raw_name = os.path.splitext(os.path.basename(target_font.path))[0]
-else:
-    default_dir = os.path.expanduser("~")
-    raw_name = target_font.familyname if target_font.familyname else "MyFont"
-
-base_family = raw_name.split("-")[0].strip()
-
-user_input = fontforge.askString(
-    "Generate Static Font Family (Style Linked)",
-    "Enter Base Name, Format (.otf, .ttf, .ufo), and Output Folder separated by commas:",
-    f"{base_family}, .otf, {default_dir}"
-)
-
-if not user_input or user_input.count(",") < 2:
-    raise SystemExit
-
-parts = [p.strip() for p in user_input.split(",", 2)]
-family_name = parts[0]
-file_ext = parts[1].lower()
-out_dir = parts[2]
-
-if not file_ext.startswith("."):
-    file_ext = "." + file_ext
-
-if not os.path.exists(out_dir):
-    fontforge.postError("Directory Error", f"Output folder does not exist:\n{out_dir}")
-    raise SystemExit
-
-selected_glyphs = list(target_font.selection.byGlyphs)
-if not selected_glyphs:
-    selected_glyphs = list(target_font.glyphs())
-
-if source_font:
-    src_fg_name = source_font.activeLayer
-    for glyph in selected_glyphs:
-        g_name = glyph.glyphname
-        if g_name in source_font:
-            glyph.layers[bg_layer_idx] = source_font[g_name].layers[src_fg_name]
-
 def apply_style_linking(font_obj, base_family_name, style_name, os2_weight):
     font_obj.fontname = f"{base_family_name}-{style_name}"
     font_obj.fullname = f"{base_family_name} {style_name}"
@@ -185,6 +133,62 @@ def draw_interpolated_contour(pen, c_fore, c_back, factor):
     else:
         pen.endPath()
 
+target_font = fontforge.activeFont()
+if target_font is None:
+    fontforge.postError("Font Error", "No active font found.")
+    raise SystemExit
+
+fg_layer_name = target_font.activeLayer
+bg_layer_idx = 0
+
+open_fonts = fontforge.fonts()
+source_font = None
+for f in open_fonts:
+    if f != target_font:
+        source_font = f
+        break
+
+if target_font.path:
+    default_dir = os.path.dirname(target_font.path)
+    raw_name = os.path.splitext(os.path.basename(target_font.path))[0]
+else:
+    default_dir = os.path.expanduser("~")
+    raw_name = target_font.familyname if target_font.familyname else "MyFont"
+
+base_family = raw_name.split("-")[0].strip()
+
+user_input = fontforge.askString(
+    "Generate Static Font Family (Style Linked)",
+    "Enter Base Name, Format (.otf, .ttf, .ufo), and Output Folder separated by commas:",
+    f"{base_family}, .otf, {default_dir}"
+)
+
+if not user_input or user_input.count(",") < 2:
+    raise SystemExit
+
+parts = [p.strip() for p in user_input.split(",", 2)]
+family_name = parts[0]
+file_ext = parts[1].lower()
+out_dir = parts[2]
+
+if not file_ext.startswith("."):
+    file_ext = "." + file_ext
+
+if not os.path.exists(out_dir):
+    fontforge.postError("Directory Error", f"Output folder does not exist:\n{out_dir}")
+    raise SystemExit
+
+selected_glyphs = list(target_font.selection.byGlyphs)
+if not selected_glyphs:
+    selected_glyphs = list(target_font.glyphs())
+
+if source_font:
+    src_fg_name = source_font.activeLayer
+    for glyph in selected_glyphs:
+        g_name = glyph.glyphname
+        if g_name in source_font:
+            glyph.layers[bg_layer_idx] = source_font[g_name].layers[src_fg_name]
+
 temp_font = fontforge.font()
 temp_font.encoding = "UnicodeFull"
 temp_font.em = target_font.em
@@ -201,7 +205,6 @@ last_stats = {"ok": 0, "empty_bg": 0, "mismatch": 0}
 
 for style_name, factor, os2_weight in WEIGHTS:
     apply_style_linking(temp_font, family_name, style_name, os2_weight)
-
     stats = {"ok": 0, "empty_bg": 0, "mismatch": 0}
 
     for glyph in selected_glyphs:
@@ -271,11 +274,6 @@ for style_name, factor, os2_weight in WEIGHTS:
 
 temp_font.close()
 
-msg = (
-    f"Generated {len(generated_files)} style-linked fonts in:\n{out_dir}\n\n"
-    f"Per-font stats:\n"
-    f"- Interpolated glyphs: {last_stats['ok']}\n"
-    f"- Skipped (empty Back layer): {last_stats['empty_bg']}\n"
-    f"- Skipped (point/contour mismatch): {last_stats['mismatch']}"
-)
-fontforge.postNotice("Family Generation Complete", msg)
+m1 = f"Generated {len(generated_files)} fonts in:\n{out_dir}\n\n"
+m2 = f"OK: {last_stats['ok']} | Empty Back: {last_stats['empty_bg']} | Mismatch: {last_stats['mismatch']}"
+fontforge.postNotice("Family Generation Complete", m1 + m2)
