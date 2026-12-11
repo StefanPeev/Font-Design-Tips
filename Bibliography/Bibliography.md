@@ -2,14 +2,24 @@
 
 ## I. Latin-Script Publications
 
+### Beier, Sofie. *Type Tricks: Your Personal Guide to Type Design.* 2017.
+**Bibliographic Description:** Beier, Sofie, 2017. *Type Tricks: Your Personal Guide to Type Design*. Amsterdam: BIS Publishers, 2017.
+**Annotation:** In the first volume of her typography user manual series, type designer and Royal Danish Academy professor Sofie Beier presents a compact, heavily illustrated reference guide on the fundamentals of typeface creation. Drawing from her teaching experience and academic research, Beier outlines the sequential stages of the type design workflow alongside more than 200 practical tips. The manual covers letter anatomy, stroke weight, letter skeletons, spacing, and how to balance positive and negative shapes through perceptual—rather than strictly mathematical—adjustments. Designed for quick visual reference, it serves as an accessible handbook for both typography students learning the rules of letterform construction and experienced designers seeking a refresher on core principles.
+
+### Beier, Sofie. *Type Tricks: Layout Design: Your Personal Guide to Layout Design.* 2021.
+**Bibliographic Description:** Beier, Sofie, 2021. *Type Tricks: Layout Design: Your Personal Guide to Layout Design*. Amsterdam: BIS Publishers, 2021.
+**Annotation:** In the second installment of the Type Tricks trilogy, Sofie Beier shifts focus from individual letterforms to the broader structure and rules of typographic layout across print and digital media. Featuring over 200 illustrated tips with minimal text, the book breaks down the working process of arranging readable, cohesive layouts. Core topics include grid systems, visual hierarchy, emphasis, leading, letter spacing, paragraph breaks, and text alignment. Intended for graphic design students, practitioners, and non-professionals working with text, this visual manual distills essential layout conventions into practical guidelines that support both clear reading and creative flexibility.
+
+### Beier, Sofie. *Type Tricks: User Design: Your Personal Guide to User Design.* 2022.
+**Bibliographic Description:** Beier, Sofie, 2022. *Type Tricks: User Design: Your Personal Guide to User Design*. Amsterdam: BIS Publishers, 2022.
+**Annotation:** The final volume in Sofie Beier’s Type Tricks series translates peer-reviewed scientific research on typeface legibility and reading ergonomics into more than 140 illustrated, double-page spreads. Organized around different reading modes, media constraints, and reader needs, the manual explains how letter shapes and font choices affect reading performance in challenging contexts such as signage, micro-type, spatial graphics, and skim-reading. It also provides evidence-based guidance for designing accessible typography for specific groups, including older adults, children, and readers with low vision or dyslexia. Complete with an academic reference list, the book bridges scientific legibility studies and everyday design practice for graphic designers, UI/UX practitioners, and anyone preparing text for diverse audiences.
+
 ### Bringhurst, Robert. *The Elements of Typographic Style.* 2012.
-**Bibliographic Description:**
-BRINGHURST, Robert, 2012. *The Elements of Typographic Style*. 4th ed. Seattle: Hartley & Marks. ISBN 978-0-88179-212-6.  
+**Bibliographic Description:** BRINGHURST, Robert, 2012. *The Elements of Typographic Style*. 4th ed. Seattle: Hartley & Marks. ISBN 978-0-88179-212-6.  
 **Annotation:** A foundational manual on modern typography examining rhythm, proportions, page harmony, historical typeface classification, and technical rules for typesetting.
 
 ### Brown, Tim. *Flexible Typesetting.* 2018.
-**Bibliographic Description:**
-BROWN, Tim, 2018. *Flexible Typesetting*. New York: A Book Apart. ISBN 978-1-937557-72-0.  
+**Bibliographic Description:** BROWN, Tim, 2018. *Flexible Typesetting*. New York: A Book Apart. ISBN 978-1-937557-72-0.  
 **Annotation:** A practical guide to contemporary web typography focused on designing adaptable text systems that scale dynamically across varying screen sizes and devices.
 
 ### Cabarga, Leslie. *Logo, font & lettering bible.* 2004.
@@ -25,10 +35,6 @@ CHENG, Karen, 2020. *Designing Type*. 2nd ed. New Haven: Yale University Press. 
 ### *Collections Fonvelles de Lettres Chiffres Armoiries Attributs.* 1 cahier. 1868.
 **Bibliographic Description:** *Collections Nouvelles de Lettres, Chiffres, Armoiries, Attributs : 1er cahier* [cataloged in Bibliotekus under the spelling *Collections Fonvelles...*]. Paris: [s. n.], 1868.  
 **Annotation:** A 19th-century French engraving and calligraphic pattern book (first fascicle) featuring decorative alphabets, interlaced ciphers/monograms, heraldic coats of arms, and ornamental attributes intended as models for engravers, jewelers, lithographers, and decorative artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/collections-fonvelles-de-lettres/)
-
-### Rehn, Ludwig. *Das Monogramm vom Fachmann.*
-**Bibliographic Description:** Rehn, Ludwig. *Das Monogramm vom Fachmann* / gezeichnet von Ludwig Rehn, Graveur- und Goldschmiedemeister. Leipzig: Wilhelm Diebener Verlag, [ca. 1920–1924]. 24 plates (528 monograms).  
-**Annotation:** A specialized portfolio of 528 two-letter monograms created by German master engraver and goldsmith Ludwig Rehn. Rather than overly ornate flourishes, the plates emphasize clean, functional, and adaptable letterforms tailored for engraving on metalware, cutlery, and jewelry.[Bibliotekus](https://bibliotekus.artlebedev.ru/books/das-monogramm-vom-fachmann/)
 
 ### Day, Lewis F. *Alphabets old & new.* London, 1995.
 **Bibliographic Description:** Day, Lewis Foreman. *Alphabets Old & New: For the Use of Craftsmen, with an Introductory Essay on 'Art in the Alphabet'*. London: Senate (Tiger Books International), 1995. 256 p. ISBN 1-85958-160-9. (First published: London: B. T. Batsford, 1898).  
@@ -46,13 +52,17 @@ CHENG, Karen, 2020. *Designing Type*. 2nd ed. New Haven: Yale University Press. 
 **Bibliographic Description:** Enschedé, Charles. *Typefoundries in the Netherlands from the Fifteenth to the Nineteenth Century: A History Based Mainly on Material in the Collection of Joh. Enschedé en Zonen at Haarlem* / translated with revisions and notes by Harry Carter; edited by Lotte Hellinga. Haarlem: Stichting Museum Enschedé, 1978. xxviii, 477 p. ISBN 90-70024-13-6.  
 **Annotation:** A monumental scholarly history of Dutch typefounding from the 15th to the 19th century, based on the surviving punches, matrices, and specimens of the historic Haarlem firm Joh. Enschedé en Zonen. Printed using authentic historical metal types, it documents rare faces and ornaments. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/typefoundries-in-the-netherlands/)
 
-### Faulmann, Karl. *Illustrirte Geschichte der Buchdruckerkunst.* Wien, 1882.
-**Bibliographic Description:** Faulmann, Karl. *Illustrirte Geschichte der Buchdruckerkunst, mit besonderer Berücksichtigung ihrer technischen Entwicklung bis zur Gegenwart*. Wien; Pest; Leipzig: A. Hartleben’s Verlag, 1882. viii, 806 S., 14 Taf., 12 Beil.  
-**Annotation:** An encyclopedic history of printing and its technical development written by Austrian typographer and paleographer Karl Faulmann. Lavishly illustrated with chromolithographs, fold-out plates, and hundreds of specimen engravings, it covers global writing systems, early presses, and typefounding. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/illustrirte-geschichte-der-buchdruckerkunst/)
+### Fakour, Sina. *Reviving Linear Elamite (2300–1880 BCE): The Oldest Known Phonetic Writing System.* 2024 (pub. 2026).
+**Bibliographic Description:** Fakour, Sina, 2024. *Reviving Linear Elamite (2300–1880 BCE): The Oldest Known Phonetic Writing System.* In Proceedings of Grapholinguistics in the 21st Century, 2024, edited by Yannis Haralambous, 247–274. Brest: Fluxus Editions, 2026.
+**Annotation:** In this peer-reviewed study published by Fluxus Editions, Iranian type designer and researcher Sina Fakour documents a two-year research and font-design project conducted at the Atelier National de Recherche Typographique (ANRT) in Nancy, France. Building on French archaeologist François Desset’s 2020 decipherment of the ancient Iranian script, Fakour examines the historical origins, materiality, and visual anatomy of Linear Elamite—the world's oldest known purely phonetic writing system. By analyzing roughly forty surviving inscriptions across stone, clay, silver, and gold, the author traces how ancient engraving tools and surfaces shaped the script's geometric contours. The paper details the design methodology behind Hatamti, a comprehensive four-style digital typeface family containing roughly 400 glyphs, providing archaeologists, linguists, and historians with an essential tool for digital scholarly publishing and ongoing Unicode standardization.
 
 ### *Fancy alphabets.* 2000.
 **Bibliographic Description:** Grafton, Carol Belanger (ed.). *Dover Decorative Letters* [cataloged in Bibliotekus as *Fancy alphabets*]. Mineola, NY: Dover Publications, 2000. 72 p. ISBN 0-486-99942-4 (or related compilation from the *Dover Pictorial Archive Series*).  
 **Annotation:** A compilation of ornate and decorative alphabets sourced from rare historical specimens spanning the Middle Ages, the Victorian era, and Art Nouveau. Intended as a practical visual archive for graphic designers, illustrators, and lettering artists. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/fancy-alphabets/)
+
+### Faulmann, Karl. *Illustrirte Geschichte der Buchdruckerkunst.* Wien, 1882.
+**Bibliographic Description:** Faulmann, Karl. *Illustrirte Geschichte der Buchdruckerkunst, mit besonderer Berücksichtigung ihrer technischen Entwicklung bis zur Gegenwart*. Wien; Pest; Leipzig: A. Hartleben’s Verlag, 1882. viii, 806 S., 14 Taf., 12 Beil.  
+**Annotation:** An encyclopedic history of printing and its technical development written by Austrian typographer and paleographer Karl Faulmann. Lavishly illustrated with chromolithographs, fold-out plates, and hundreds of specimen engravings, it covers global writing systems, early presses, and typefounding. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/illustrirte-geschichte-der-buchdruckerkunst/)
 
 ### Gutsche, Siegfried. *Plakat schrift.* Berlin, 1963.
 **Bibliographic Description:** Gutsche, Siegfried. *Plakatschrift: Lehrbuch für die Berufsausbildung*. Berlin: Volk und Wissen Volkseigener Verlag, 1963. (First published: 1959).  
@@ -75,6 +85,10 @@ HARALAMBOUS, Yannis, 2007. *Fonts & Encodings*. Sebastopol: O'Reilly Media. ISBN
 **Bibliographic Description:** Heller, Steven; Fili, Louise. *Design Connoisseur: An Eclectic Collection of Imagery and Type*. New York: Allworth Press, 2000. 208 p. ISBN 1-58115-069-5.  
 **Annotation:** An eclectic visual anthology curated by design historians Steven Heller and Louise Fili, showcasing rare typographic specimens, vignettes, trademarks, ornaments, and catalog pages from the period 1900–1940. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/design-connoisseur/)
 
+### Henestrosa, Cristóbal, Laura Meseguer, and José Scaglione. How to Create Typefaces: From Sketch to Screen. 2017 (2nd ed., 2026).
+**Bibliographic Description:** Henestrosa, Cristóbal, Laura Meseguer, and José Scaglione, 2017. *How to Create Typefaces: From Sketch to Screen*. Madrid: Tipo e Editorial, 2017 (2nd ed., Porto: itemzero, 2026).
+**Annotation:** Written by three veteran type designers and educators—Cristóbal Henestrosa, Laura Meseguer, and José Scaglione—this step-by-step manual guides readers through the entire typeface creation workflow, from initial analog sketches to digital production. Originally published in Spanish as Cómo crear tipografías and updated in a revised English second edition by itemzero, the book breaks down letterform anatomy, optical adjustments, Bézier curve construction, character sets, spacing, and family planning. Supported by more than 120 technical diagrams and skeletal grids, it serves as an accessible, comprehensive textbook for students and novice type designers seeking a structured methodology for building functional fonts.
+
 ### Hlavsa, O. *Typografická písma latinková.* Praha, 1960.
 **Bibliographic Description:** Hlavsa, Oldřich. *Typografická písma latinková* / odborná spolupráce František Sedláček. 2., doplněné a upravené vyd. Praha: Státní nakladatelství technické literatury (SNTL), 1960. 496 s.  
 **Annotation:** A classic reference work by prominent Czech typographer and book designer Oldřich Hlavsa, presenting a systematic classification and complete alphabet specimens of historical and modern Latin printing types accompanied by an analysis of their aesthetic and functional qualities. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/typograficka-pisma-latinkova/)
@@ -83,9 +97,17 @@ HARALAMBOUS, Yannis, 2007. *Fonts & Encodings*. Sebastopol: O'Reilly Media. ISBN
 **Bibliographic Description:** Hlavsa, Oldřich; Wick, Karel. *Typographia: Písmo, ilustrace, kniha*. Praha: SNTL – Nakladatelství technické literatury, 1976. 351 s.  
 **Annotation:** The first volume of a monumental three-volume series by Oldřich Hlavsa and Karel Wick on book design and typography, examining the relationship between type, illustration, and book architecture through notable examples of Czech and international book graphics. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/typographia/)
 
+### Hochuli, Jost. Detail in Typography. 2008 (repr., 2015).
+**Bibliographic Description:** Hochuli, Jost, 2008. *Detail in Typography*. London: Hyphen Press, 2008 (repr., Paris: Éditions B42, 2015).
+**Annotation:** In this compact, authoritative primer on micro-typography, Swiss book designer Jost Hochuli examines the minute visual details that govern reading comfort and legibility within a text column. Originally developed from a series of educational booklets in the late 1980s and reissued by Éditions B42, the book systematically analyzes the optical mechanics of individual letters, letterspacing, word spacing, line length, and leading. Richly illustrated with comparative typesetting examples, Hochuli demonstrates how subtle adjustments to spacing and proportion prevent visual fatigue and elevate everyday book and editorial typography.
+
 ### Houston, Keith. *Shady Characters. The Secret Life of Punctuation, Symbols & Other Typographical Marks.* New York, 2013.
 **Bibliographic Description:** Houston, Keith. *Shady Characters: The Secret Life of Punctuation, Symbols & Other Typographical Marks*. New York; London: W. W. Norton & Company, 2013. 352 p. ISBN 978-0-393-06442-1.  
 **Annotation:** An engaging exploration of the hidden history of punctuation marks and typographical symbols from antiquity to the digital age, tracing the origins and cultural evolution of the ampersand (`&`), octothorpe (`#`), at sign (`@`), pilcrow (`¶`), interrobang (`‽`), dash, and manicule (`☞`). [Bibliotekus](https://bibliotekus.artlebedev.ru/books/shady-characters/)
+
+### Hurka, Céline, and Nóra Békés. Reviving Type. 2019.
+**Bibliographic Description:** Hurka, Céline, and Nóra Békés, 2019. *Reviving Type*. Foreword by Frank E. Blokland. The Hague: Acute Publishing, 2019.
+**Annotation:** Co-authored and designed by type designers Céline Hurka and Nóra Békés—graduates of the Type and Media program at the Royal Academy of Art in The Hague—Reviving Type functions as a hands-on manual and comparative case study for digitizing historical typefaces. Weaving together two parallel archival investigations—Hurka’s revival of the sixteenth-century Renaissance types of Claude Garamont and Robert Granjon, and Békés’s revival of the seventeenth-century Baroque types of Miklós Kis Misztótfalusi—the book guides readers from inspecting original metal punches and printed specimens to making contemporary digital Bézier and spacing decisions. Illustrated with archival photography and technical diagrams, it serves as a practical "cookbook" for students and type designers navigating historical fidelity versus modern adaptation.
 
 ### Johnston, E. *Writing & Illuminating & Lettering.* Toronto, 1995.
 **Bibliographic Description:** Johnston, Edward. *Writing & Illuminating & Lettering*. New York; Toronto: Dover Publications (Courier Corporation), 1995. 434 p. ISBN 0-486-28534-0. (First published: London: John Hogg, 1906).  
@@ -99,23 +121,37 @@ HARALAMBOUS, Yannis, 2007. *Fonts & Encodings*. Sebastopol: O'Reilly Media. ISBN
 **Bibliographic Description:** Kennedy, Paul E. (sel.). *Modern Display Alphabets: 100 Complete Fonts*. New York: Dover Publications, 1974. 102 p. (Dover Pictorial Archive Series). ISBN 0-486-23097-X.  
 **Annotation:** A catalog of 100 complete display fonts (uppercase, lowercase, numerals, and punctuation) from the phototypesetting era of the 1960s and 1970s, showcasing distinctive titling, inline, shadowed, and experimental typefaces used in advertising, posters, and packaging. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/modern-display-alphabets/)
 
+### Kinross, Robin. Modern Typography: An Essay in Critical History. 1992 (2nd ed., 2004).
+**Bibliographic Description:** Kinross, Robin, 1992. *Modern Typography: An Essay in Critical History*. London: Hyphen Press, 1992 (2nd ed., 2004; repr., Paris: Éditions B42, 2023).
+**Annotation:** In this foundational work of design historiography, British typographer, writer, and Hyphen Press publisher Robin Kinross traces the development of Western typography from roughly 1700 to the late twentieth century. Rather than treating "modern typography" merely as a twentieth-century avant-garde style, Kinross defines modernity as an articulate, self-conscious approach to printing that began with Enlightenment standardization—such as Joseph Moxon’s Mechanick Exercises, the romain du roi, and the Fournier and Didot point systems. Connecting typographic evolution to social, economic, and technological shifts across Britain, France, Germany, the Low Countries, and Switzerland, the book remains a cornerstone text for understanding typography as a disciplined intellectual and material practice.
+
 ### Korger, Hildegard. *Handbook of Type and Lettering.* London, 1992.
 **Bibliographic Description:** Korger, Hildegard. *Handbook of Type and Lettering*. New York: Design Press / London: Lund Humphries, 1992. 256 p. ISBN 0-8306-1834-1 (US) / 0-85331-625-2 (UK).  
 **Annotation:** A systematic instructional and practical handbook on calligraphy, hand-lettering, and typography featuring exercises with various writing tools, specimens of historical and modern letterforms, and examples of their application in posters, books, and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/handbook-of-type-and-lettering/)
+
+### Kudrnovská, Linda, ed. *Building Ligatures: The Power of Type.* 2022.
+**Bibliographic Description:** Kudrnovská, Linda, ed., 2022. *Building Ligatures: The Power of Type*. Designed by Filip Blažek. Prague: TypeTogether, 2022.
+**Annotation:** Published to celebrate the fifteenth anniversary of the  independent international type foundry TypeTogether, this edited anthology brings together practical essays, type specimens, and historical reflections from more than fifty collaborators. Edited by design journalist Linda Kudrnovská and designed by Filip Blažek, the volume uses the typographic ligature as a metaphor for the global relationships and technical craft behind contemporary typeface design. Its core "Know-How" section features contributions from foundry co-founders Veronika Burian and José Scaglione alongside noted typographers and scholars—including Fiona Ross, Catherine Dixon, Gerry Leonidas, and Gerard Unger—covering font quality, licensing, digital typesetting, and multiscript typography. Illustrated with archival foundry photography and a multi-script anatomical fold-out chart spanning Arabic, Chinese, Cyrillic, Devanagari, Greek, Latin, and Thai, the book serves as an accessible resource on collaborative type design and global script development.
 
 ### *LinoType Library.* 2001.
 **Bibliographic Description:** *Linotype Library: Font Explorer / Type Index*. Bad Homburg: Linotype Library GmbH, 2001.  
 **Annotation:** Official type catalog of the German type foundry Linotype Library from the early 21st century, presenting classified specimens and technical specifications for thousands of digital typefaces, including classics like Helvetica, Univers, Frutiger, Sabon, and Optima. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/linotype-library/)
 
 ### Localfonts. *Typography in Bulgaria – XIX Century.* 2024.
-**Bibliographic Description:**
-LOCALFONTS, 2024. *Typography in Bulgaria – XIX Century* [online]. Sofia: Localfonts [viewed 7 December 2026]. Available from: https://localfonts.eu  
+**Bibliographic Description:** LOCALFONTS, 2024. *Typography in Bulgaria – XIX Century* [online]. Sofia: Localfonts [viewed 7 December 2026]. Available from: https://localfonts.eu  
 **Annotation:** A specialized online publication analyzing the development of Bulgarian typography, book printing, and type specimens during the 19th-century Bulgarian National Revival.
 
 ### Lupton, Ellen. *Thinking with Type.* 2010.
-**Bibliographic Description:**
-LUPTON, Ellen, 2010. *Thinking with Type: A Critical Guide for Designers, Writers, Editors, & Students*. 2nd ed. New York: Princeton Architectural Press. ISBN 978-1-56898-969-3.  
+**Bibliographic Description:** LUPTON, Ellen, 2010. *Thinking with Type: A Critical Guide for Designers, Writers, Editors, & Students*. 2nd ed. New York: Princeton Architectural Press. ISBN 978-1-56898-969-3.  
 **Annotation:** An accessible, richly illustrated handbook for students and designers structured into three core sections: letter anatomy, text organization, and working with typographic grids.
+
+### Mafundikwa, Saki. Afrikan Alphabets: The Story of Writing in Afrika. 2004 (repr., 2007).
+**Bibliographic Description:** Mafundikwa, Saki, 2004. *Afrikan Alphabets: The Story of Writing in Afrika*. West New York, NJ: Mark Batty Publisher, 2004 (repr., 2007).
+**Annotation:** In this groundbreaking visual survey, Zimbabwean graphic designer and educator Saki Mafundikwa documents more than twenty indigenous African writing systems, syllabaries, and graphic symbol traditions across the continent and the African diaspora. Challenging Eurocentric assumptions about African literacy and graphic history, the book traces the origins, structures, and cultural meanings of scripts ranging from ancient Egyptian hieroglyphs and Ge'ez to Vai, Nsibidi, Adinkra, Mende, and Bamum. Richly illustrated with hand-drawn glyphs, cultural artifacts, and historical photographs, the volume serves as both an essential historical record and a design resource celebrating African typographic heritage.
+
+### Majoor, Martin, and Sébastien Morlighem. *José Mendoza y Almeida.* 2010.
+**Bibliographic Description:** Majoor, Martin, and Sébastien Morlighem, 2010. *José Mendoza y Almeida*. Introduction by Jan Middendorp. Paris: Ypsilon Éditeur / Bibliothèque Typographique, 2010.
+**Annotation:** Published as the inaugural volume in the Bibliothèque Typographique series, this bilingual monograph offers the first full-length study of influential French type designer, calligrapher, and educator José Mendoza y Almeida. Featuring an introduction by Jan Middendorp alongside five analytical essays by type designer Martin Majoor and design historian Sébastien Morlighem, the book examines Mendoza’s creative process behind landmark typefaces such as Pascal, Photina, and ITC Mendoza Roman, as well as his calligraphic scripts. Illustrated with previously unpublished original drawings, sketches, and archival specimens, the volume documents how Mendoza bridged traditional broad-nibbed penmanship with phototypesetting and early digital type design.
 
 ### McLean, Ruari. *Jan Tschichold: A Life in Tipography.* 1997.
 **Bibliographic Description:** McLean, Ruari. *Jan Tschichold: A Life in Typography*. New York: Princeton Architectural Press, 1997. 128 p. ISBN 1-56898-084-1.  
@@ -133,10 +169,9 @@ LUPTON, Ellen, 2010. *Thinking with Type: A Critical Guide for Designers, Writer
 **Bibliographic Description:** Muzika, František. *Die schöne Schrift in der Entwicklung des lateinischen Alphabets*. Band II. Hanau am Main: Verlag Werner Dausien / Prag: Artia, 1965. 669 S.  
 **Annotation:** The second volume of František Muzika's comprehensive history of the Latin alphabet, dedicated to the evolution of printing types from Gutenberg's movable type through the Renaissance, Baroque, and Neoclassical periods up to 20th-century typography. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/die-sch%C3%B6ne-schrift-2/)
 
-### Noordzij, Gerrit. *The Stroke: Theory of Writing.* 2005.
-**Bibliographic Description:**
-NOORDZIJ, Gerrit, 2005. *The Stroke: Theory of Writing*. London: Hyphen Press. ISBN 978-0-907259-30-5.  
-**Annotation:** A seminal theoretical treatise by Dutch typographer Gerrit Noordzij establishing the fundamental relationship between calligraphic tool movement, stroke contrast, and printed typeface construction.
+### Noordzij, Gerrit. The Stroke: Theory of Writing. 2005 (2nd ed., 2019).
+**Bibliographic Description:** Noordzij, Gerrit, 2005. *The Stroke: Theory of Writing*. Translated by Peter Enneson. London: Hyphen Press, 2005. ISBN 978-0-907259-30-5. (2nd ed., Amsterdam: De Buitenkant, 2019).
+**Annotation:** First published in Dutch in 1985 as *De streek* and translated into English by Hyphen Press, this influential treatise by Dutch type designer and educator Gerrit Noordzij presents a unified theory of writing and letterform construction. Drawing on his decades of teaching at the Royal Academy of Art in The Hague, Noordzij demonstrates that all western letterforms—whether written with a broad-nibbed pen, pointed brush, or digital vector tool—are governed by the relationship between white space and stroke contrast. Through concise analytical prose and hand-drawn diagrams, he introduces foundational concepts such as translation and expansion to bridge the artificial divide between calligraphy and typography.
 
 ### *ParaType. Originals. 1.* Moscow, 1997.
 **Bibliographic Description:** *ParaType. Originals. 1: Каталог шрифтов*. Moscow: Parallel Graphics (ParaType), 1997.  
@@ -151,9 +186,16 @@ NOORDZIJ, Gerrit, 2005. *The Stroke: Theory of Writing*. London: Hyphen Press. I
 PASKO, Jason, 2021. *Variable Fonts: A Practical Guide for Web Designers*. London: Routledge.  
 **Annotation:** A practical guide to working with variable fonts on the web, covering variation axes, performance optimization, and CSS typographic control.
 
+### Rehn, Ludwig. *Das Monogramm vom Fachmann.*
+**Bibliographic Description:** Rehn, Ludwig. *Das Monogramm vom Fachmann* / gezeichnet von Ludwig Rehn, Graveur- und Goldschmiedemeister. Leipzig: Wilhelm Diebener Verlag, [ca. 1920–1924]. 24 plates (528 monograms).  
+**Annotation:** A specialized portfolio of 528 two-letter monograms created by German master engraver and goldsmith Ludwig Rehn. Rather than overly ornate flourishes, the plates emphasize clean, functional, and adaptable letterforms tailored for engraving on metalware, cutlery, and jewelry.[Bibliotekus](https://bibliotekus.artlebedev.ru/books/das-monogramm-vom-fachmann/)
+
+### Saltz, Ina. Typography Essentials: 100 Design Principles for Working with Type. 2009 (rev. ed., 2019).
+**Bibliographic Description:** Saltz, Ina, 2009. *Typography Essentials: 100 Design Principles for Working with Type*. Beverly, MA: Rockport Publishers, 2009 (rev. ed., 2019).
+**Annotation:** Designed as a practical, hands-on reference guide, Ina Saltz’s Typography Essentials distills core typographic rules and best practices into 100 concise principles. Organized progressively into four sections—The Letter, The Word, The Paragraph, and The Page—the book addresses letterform selection, hierarchy, alignment, grid structures, and expressive contrast across both print and digital screen media. Illustrated with international examples from books, magazines, posters, and digital interfaces, this accessible manual helps graphic design students and working practitioners apply foundational typographic conventions with confidence.
+
 ### Santa Maria, Jason. *On Web Typography.* 2014.
-**Bibliographic Description:**
-SANTA MARIA, Jason, 2014. *On Web Typography*. New York: A Book Apart. ISBN 978-1-937557-19-5.  
+**Bibliographic Description:** SANTA MARIA, Jason, 2014. *On Web Typography*. New York: A Book Apart. ISBN 978-1-937557-19-5.  
 **Annotation:** A practical manual on selecting, pairing, and sizing web fonts, emphasizing screen readability, visual hierarchy, and building typographic systems for digital products.
 
 ### Sassoon, Rosemary. *The Practical Guide to Lettering & Applied Calligraphy.* New York, 1985.
@@ -167,6 +209,14 @@ SANTA MARIA, Jason, 2014. *On Web Typography*. New York: A Book Apart. ISBN 978-
 ### Petzendorfer, Ludwig. *Schriften-Atlas. Собрание различных шрифтов, инициал и монограмм разных времен.*
 **Bibliographic Description:** Petzendorfer, Ludwig. *Schriften-Atlas: Eine Sammlung der wichtigsten Schreib- und Druckschriften aus alter und neuer Zeit, nebst Initialen, Monogrammen, Wappen, Landesfarben und heraldischen Motiven* [cataloged in Bibliotekus under the subtitle *Собрание различных шрифтов, инициал и монограмм разных времен*]. Stuttgart: Julius Hoffmann Verlag, 1889.  
 **Annotation:** A celebrated late-19th-century German graphic atlas compiled by Ludwig Petzendorfer, featuring an extensive collection of historical and contemporary manuscript and printing types (including Slavic and Eastern scripts), decorative initials, monograms, coats of arms, and heraldic motifs. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/schriften-atlas/)
+
+### Singh, Vaibhav, ed. Contextual Alternate: Journal of Communication, Technology, Design, and History. Vols. 1–5 (2021–2025).
+**Bibliographic Description:** Singh, Vaibhav, ed., 2021–2025. *Contextual Alternate:* Journal of Communication, Technology, Design, and History. Vols. 1–5. London: Contextual Alternate, 2021–2025.
+**Annotation:** Edited and published by type designer and historian Vaibhav Singh with illustrations by Poonam Athalye, Contextual Alternate is an independent, print-only annual scholarly journal examining the intersections of print culture, technology, design, and history. Beginning with Volume 1 in 2021 and spanning five annual editions through 2025, the journal features peer-informed essays and primary archival specimens focused heavily on non-Latin scripts and Asian print traditions—including South Asian woodblock and lithographic printing, Indian photocomposition, Japanese etching, and nineteenth-century missionary tracts. By foregrounding underrepresented regional printing histories alongside technical typography, the series provides design historians and researchers with critical primary documentation beyond Western typographic canons.
+
+### Smeijers, Fred. *Counterpunch: Making Type in the Sixteenth Century, Designing Typefaces Now.* 1996 (2nd ed., 2011).
+**Bibliographic Description:** Smeijers, Fred, 1996. *Counterpunch: Making Type in the Sixteenth Century, Designing Typefaces Now*. London: Hyphen Press, 1996 (2nd ed., 2011).
+**Annotation:** In this foundational treatise on letterform construction, Dutch type designer and educator Fred Smeijers bridges the craft of sixteenth-century metal punchcutting with contemporary digital typeface design. Drawing on his own hands-on research into Renaissance masters such as Hendrik van den Keere and Pierre Haultin, Smeijers explains how steel punches and counterpunches were carved to produce repeatable, harmonious type. His central argument—that designers must shape letters from the inside out by balancing internal white spaces against black strokes—offers practical lessons for modern font software users. Generously illustrated with the author’s diagrams, historical specimens, and enlarged photographs of surviving punches from the Plantin-Moretus Museum, the book serves as both an accessible history of early type manufacture and an essential manual for working type designers.
 
 ### Szántó, Tibor. *Abetű.* Budapest, 1982.
 **Bibliographic Description:** Szántó, Tibor. *A betű: A betűtörténet és a korszerű betűművészet rövid áttekintése*. Budapest: Akadémiai Kiadó, 1982. 544 p. ISBN 963-05-0327-1.  
@@ -199,6 +249,14 @@ SANTA MARIA, Jason, 2014. *On Web Typography*. New York: A Book Apart. ISBN 978-
 ### *Type Cosmic. Digital type collection Serif.* 1994.
 **Bibliographic Description:** *Type Cosmic: Digital Type Collection. Serif* / Institute of Typography Engineering Research. Tokyo: Evergreen, 1994.  
 **Annotation:** A mid-1990s digital type specimen catalog compiled by the Institute of Typography Engineering Research, presenting an extensive library of serif PostScript and TrueType fonts for desktop publishing and graphic design. [Bibliotekus](https://bibliotekus.artlebedev.ru/books/type-cosmic-serif/)
+
+### Unger, Gerard. Theory of Type Design. 2018.
+**Bibliographic Description:** Unger, Gerard, 2018. *Theory of Type Design*. Designed by Hansje van Halem. Rotterdam: nai010 publishers, 2018.
+**Annotation:** Completed shortly before his passing, this landmark monograph by renowned Dutch type designer and professor Gerard Unger presents the first comprehensive theoretical framework dedicated specifically to typeface design. Published by nai010 publishers and structured into twenty-four concise chapters, the book examines how language structure, visual perception, cognitive reading processes, and evolving digital technologies shape letterforms. Supported by more than 200 color illustrations, historical comparisons, and an extensive glossary of typographic terms, Unger balances aesthetic expression with functional legibility, offering students, practitioners, and scholars an authoritative synthesis of why typefaces look and behave the way they do.
+
+### Weber, Hendrik. *Italic: What Gives Typography Its Emphasis.* 2020.
+**Bibliographic Description:** Weber, Hendrik, 2020. *Italic: What Gives Typography Its Emphasis*. Zurich: Niggli, 2020.
+**Annotation:** In the first comprehensive monograph dedicated exclusively to cursive and italic typography, German type designer Hendrik Weber examines the visual anatomy, history, and expressive function of italic letterforms. Originating from his graduate research under Fred Smeijers in Leipzig, the book contrasts authentic, rhythm-driven italic construction against mechanically slanted digital romans. Weber traces the evolution of italics from Renaissance humanist handwriting to contemporary digital typesetting, compiling systematic style patterns to define the tangible characteristics of "italic nature". Written for graphic designers, typographers, and students, this richly illustrated treatise provides both historical context and practical criteria for evaluating, pairing, and designing effective italic type.
 
 ### Williams, Robin. *The Non-Designer’s Type Book.* 1998.
 **Bibliographic Description:** Williams, Robin. *The Non-Designer’s Type Book: Insights and Techniques for Creating Professional-Level Type*. Berkeley, CA: Peachpit Press, 1998. 224 p. ISBN 0-201-35367-9.  
