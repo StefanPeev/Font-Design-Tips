@@ -34,7 +34,7 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 
 Place the Python script in FontForge's Python startup directory so it loads automatically when FontForge starts.
 
-### 1. Standard Installations
+### Standard Installations
 - **Linux / macOS:**
   Copy `[script_name].py` to:
   ```text
@@ -48,7 +48,7 @@ Place the Python script in FontForge's Python startup directory so it loads auto
   %APPDATA%\FontForge\python\
   ```
 
-### 2. Portable Installations (Windows)
+### Portable Installations (Windows)
 1. Locate your portable FontForge directory and open the Python startup folder:
    ```text
    <FontForgePortable>\share\fontforge\python\
@@ -56,7 +56,7 @@ Place the Python script in FontForge's Python startup directory so it loads auto
    *(Create the `python` folder if it does not already exist. You can verify the exact startup paths inside FontForge via **File > Execute Script...** by running `import fontforge; fontforge.postNotice("Paths", str(fontforge.scriptPath()))`.)*
 2. Copy `[script_name].py` into that folder.
 
-### 3. Activate
+### Activate
 Completely restart **FontForge** after copying the file.
 
 ---
