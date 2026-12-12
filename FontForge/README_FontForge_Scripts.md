@@ -14,7 +14,7 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
    - [1. FontForge Simplepolator](#1-fontforge-simplepolator)
    - [2. FontForge Layer Manager](#2-fontforge-layer-manager)
    - [3. FontForge Static Font Family Generator)](#3-FontForge-Static-Font-Family-Generator)
-   - [4. Interpolate Style Linked Family](#4-interpolate-style-linked-family)
+   - [4. Interpolate Style Linked Font Family](#4-interpolate-style-linked-font-family)
 4. [License & Disclaimer](#license--disclaimer)
 
 ---
@@ -26,7 +26,7 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 | [**FontForge Simplepolator**](#1-fontforge-simplepolator) | `simplepolator.py` | A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. | - |
 | [**FontForge Layer Manager**](#2-fontforge-layer-manager) | `layer_manager.py` | A lightweight, GUI-driven Python plugin for **FontForge** that simplifies batch layer management across a single active glyph, a custom selection of glyphs, or an entire font project. | - |
 | [**FontForge Static Font Family Generator**](#3-FontForge-Static-Font-Family-Generator) | `generate_style_linked_family.py` | A Python script for FontForge that interpolates between two font masters (Thin and Black) to generate a complete 9-weight static font family in a single click, complete with cross-platform OpenType style linking. | - |
-| [**Interpolate Style Linked Family**](#4-interpolate-style-linked-family) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
+| [**Interpolate Style Linked Family**](#4-interpolate-style-linked-font-family) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
 
 
 ---
