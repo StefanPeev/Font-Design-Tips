@@ -11,7 +11,7 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 1. [Overview & Script Index](#overview--script-index)
 2. [Installation](#installation)
 3. [Scripts Documentation](#scripts-documentation)
-   - [1. FontForge Simplepolator v.2.0](#1-fontforge-simplepolator-v.2.0)
+   - [1. FontForge Simplepolator](#1-fontforge-simplepolator)
    - [2. FontForge Layer Manager](#2-fontforge-layer-manager)
    - [3. Adjust Anchors (FontLab 9)](#3-adjust-anchors-fontlab-9)
    - [4. Anchor Names (FontLab 9)](#4-anchor-names-fontlab-9)
@@ -23,7 +23,7 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 
 | Script Name | File | Purpose | Scope |
 | :--- | :--- | :--- | :--- |
-| [**FontForge Simplepolator v.2.0**](#1-fontforge-simplepolator-v.2.0) | `simplepolator.py` | A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. | - |
+| [**FontForge Simplepolator**](#1-fontforge-simplepolator) | `simplepolator.py` | A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. | - |
 | [**FontForge Layer Manager**](#2-fontforge-layer-manager) | `layer_manager.py` | A lightweight, GUI-driven Python plugin for **FontForge** that simplifies batch layer management across a single active glyph, a custom selection of glyphs, or an entire font project. | - |
 | [**Interpolate Style Linked Family**](#3-interpolate-style-linked-family) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
 | [**FontForge Static Font Family Generator**](#4-FontForge-Static-Font-Family-Generator) | `generate_style_linked_family.py` | A Python script for FontForge that interpolates between two font masters (Thin and Black) to generate a complete 9-weight static font family in a single click, complete with cross-platform OpenType style linking. | - |
@@ -63,7 +63,7 @@ Completely restart **FontForge** after copying the file.
 
 ## Scripts Documentation
 
-### 1. FontForge Simplepolator v.2.0
+### 1. FontForge Simplepolator
 
 A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. See how it works in the [video tutorial](https://www.youtube.com/watch?v=QzUyu032LxM).
 
