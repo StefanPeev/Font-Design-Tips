@@ -14,6 +14,7 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
    - [1. FontForge Simplepolator](#1-fontforge-simplepolator)
    - [2. FontForge Layer Manager](#2-fontforge-layer-manager)
    - [3. Interpolate Style Linked Font Family](#3-interpolate-style-linked-font-family)
+   - [4. OpenType Feature Auditor for FontForge](#4-opentype-feature-auditor-for-fontforge)
 4. [License & Disclaimer](#license--disclaimer)
 
 ---
@@ -24,9 +25,8 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 | :--- | :--- | :--- | :--- |
 | [**FontForge Simplepolator**](#1-fontforge-simplepolator) | `simplepolator.py` | A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. | - |
 | [**FontForge Layer Manager**](#2-fontforge-layer-manager) | `layer_manager.py` | A lightweight, GUI-driven Python plugin for **FontForge** that simplifies batch layer management across a single active glyph, a custom selection of glyphs, or an entire font project. | - |
-| [**FontForge Static Font Family Generator**](#3-FontForge-Static-Font-Family-Generator) | `generate_style_linked_family.py` | A Python script for FontForge that interpolates between two font masters (Thin and Black) to generate a complete 9-weight static font family in a single click, complete with cross-platform OpenType style linking. | - |
-| [**Interpolate Style Linked Family**](#4-interpolate-style-linked-font-family) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
-
+| [**Interpolate Style Linked Family**](#3-interpolate-style-linked-font-family) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
+| [**OpenType Feature Auditor for FontForge**](#4-opentype-feature-auditor-for-fontforge) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
 
 ---
 
@@ -280,3 +280,58 @@ The script uses the following interpolation factors, OS/2 weight classes, and SF
 Copyright © 2026 **Stefan Peev**  
 Released under the [MIT License](https://opensource.org).
 
+---
+
+### 4. OpenType Feature Auditor for FontForge
+
+A native Python diagnostic and linting tool for **FontForge** that audits OpenType Feature (`.fea`) tables, scores code quality from `0` to `100`, detects common compilation or lookup ordering bugs, and suggests class optimizations using FontForge's built-in dialog interface.
+
+#### ✨ Features
+
+* **Quality Score (`0–100`):** Evaluates the overall health of your OpenType `GSUB`/`GPOS` tables and displays a clear summary score.
+* **Glyph Inventory Validation:**
+  * Scans rules and classes for glyph names that do not exist in the active font.
+* **Class & Lookup Hygiene:**
+  * Identifies unused OpenType `@classes` (automatically ignoring auto-generated kerning and mark classes such as `_Lt`, `_Rt`, `MMK_`, `kc`, and `mark`).
+  * Detects unused global `lookup` blocks that are never called in any feature.
+* **Logic, Ordering & Duplicate Checks:**
+  * **Feature & Lookup Ordering:** Warns if `liga` precedes `locl` or `smcp` in lookup execution order.
+  * **Unreachable Ligatures:** Flags shorter ligature rules placed before longer ones within the same lookup (e.g., `sub f f by ...` before `sub f f i by ...`).
+  * **Duplicate Rules:** Detects identical `sub` or `pos` statements within the same lookup or feature.
+* **Cyrillic & Bulgarian (`BGR`) Localization Checks:**
+  * Automatically checks fonts containing Cyrillic glyphs for `languagesystem cyrl dflt;`, `languagesystem cyrl BGR;`, and `language BGR` blocks in `locl`.
+* **Smart Optimization Helper (`Copy @Classes`):**
+  * Finds repeated inline glyph groups (`[...]`) used 3 or more times, shows the exact features where they appear (`Found in: ...`), and copies ready-to-paste `@class` definitions directly to your system clipboard.
+* **Zero External Dependencies:** Uses only FontForge's built-in `fontforge` module and standard Python libraries (`re`, `tempfile`, `subprocess`) — works reliably even in portable builds without `tkinter`.
+
+#### 📋 Requirements
+
+* **FontForge** with Python 3 scripting support enabled (compatible with standard desktop and Portable builds on Windows, macOS, and Linux).
+
+#### 🚀 Installation
+
+1. **Download from GitHub:**
+   * Click the green **`<> Code`** button at the top of this repository and select **Download ZIP** (or download `opentype_feature_auditor_fontforge.py` directly).
+   * Extract the downloaded ZIP archive to locate the `.py` script file.
+2. **Locate the FontForge Python Scripts Folder:**
+   * **Windows (Installed):** `C:\Users\<YourUsername>\AppData\Roaming\FontForge\python\`
+   * **Windows (Portable):** `<FontForgePortableFolder>\share\fontforge\python\`
+   * **macOS / Linux:** `~/.config/fontforge/python/` (or `~/.FontForge/python/`)
+3. **Copy the Script:**
+   * Copy `opentype_feature_auditor_fontforge.py` into the `python` folder.
+4. **Restart FontForge:**
+   * Close and **restart FontForge** so it automatically registers the new menu item.
+
+#### 🛠 Usage
+
+1. Open any font project in **FontForge**.
+2. In the font window top menu bar, go to **Tools → OpenType Feature Auditor**.
+3. Review the audit dialog (the report is also printed to FontForge's console/warnings output):
+   * **CRITICAL ERRORS:** Missing glyphs, feature order conflicts, or unreachable ligatures.
+   * **WARNINGS:** Unused classes, unused lookups, duplicate rules, or missing language declarations.
+   * **OPTIMIZATIONS:** Repeated inline glyph lists with exact feature locations (`Found in: ...`).
+4. Click **Copy @Classes** (when optimizations are found) or **Copy Report** to copy the output directly to your clipboard.
+
+#### 📄 License
+
+This project is licensed under the **MIT License** — see the script header or the `LICENSE` file for details.
