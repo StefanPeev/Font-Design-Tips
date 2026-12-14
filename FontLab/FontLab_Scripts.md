@@ -564,7 +564,7 @@ Detects vertical and horizontal stems (both straight segments and curved extrema
 
 ---
 
-### 13. OpenType Feature Auditor
+### 13. OpenType Feature Auditor (FontLab 9)
 
 **File:** `OpenType_Feature_Auditor.py`
 
