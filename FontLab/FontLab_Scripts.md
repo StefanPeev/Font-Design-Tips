@@ -24,6 +24,7 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
    - [10. Select Glyphs by Anchor (FontLab 9)](#10-select-glyphs-by-anchor-fontlab-9)
    - [11. Select Glyphs from File](#11-select-glyphs-from-file)
    - [12. Stem Finder Pro (FontLab 9)](#12-stem-finder-pro-fontlab-9)
+   - [13. OpenType Feature Auditor (FontLab 9)](#13-opentype-feature-auditor-fontlab-9)
 5. [License & Disclaimer](#license--disclaimer)
 
 ---
@@ -44,6 +45,7 @@ A collection of Python 3.11 + PythonQt automation scripts for **FontLab 9**, des
 | [**Select Glyphs by Anchor (FontLab 9)**](#10-select-glyphs-by-anchor-fontlab-9) | `Select_Glyphs_by_Anchor_FL9.py` | Filters and previews glyphs by anchor presence/absence and selects or opens them in a Glyph Window. | Active or All Masters |
 | [**Select Glyphs from File**](#11-select-glyphs-from-file) | `Select_Glyphs_from_File_FL9.py` | A Python script for **FontLab 9** (also compatible with FontLab 7 & 8) that opens a native system file picker dialog to load a `.txt` or `.csv` list of glyph names and selects all matching glyphs in the active Font window. | Active or All Masters |
 | [**Stem Finder Pro (FontLab 9)**](#12-stem-finder-pro-fontlab-9) | `Stem_Finder_Pro_FL9.py` | Locates straight and curved stems matching a target width `± tolerance`, highlights nodes, and opens matched glyphs. | Active or All Masters |
+| [**OpenType Feature Auditor (FontLab 9)**](#13-opentype-feature-auditor-fontlab-9) | `Stem_Finder_Pro_FL9.py` | A native PythonQt diagnostic and linting tool for **FontLab 9** that audits OpenType Feature (`.fea`) code, scores code quality from `0` to `100`, detects common compilation or logic bugs, and suggests class optimizations through a floating UI window. | - |
 
 ---
 
@@ -562,6 +564,65 @@ Detects vertical and horizontal stems (both straight segments and curved extrema
 
 ---
 
+### 13. OpenType Feature Auditor
+
+**File:** `OpenType_Feature_Auditor.py`
+
+A native PythonQt diagnostic and linting tool for **FontLab 9** that audits OpenType Feature (`.fea`) code, scores code quality from `0` to `100`, detects common compilation or logic bugs, and suggests class optimizations through a floating UI window.
+
+#### ✨ Features
+
+* **Quality Score (`0–100`):** Color-coded health badge (`Green` ≥ 85, `Yellow` 60–84, `Red` < 60) that updates live as you refine your code.
+* **Glyph Inventory & Export Validation:**
+  * Detects glyph names referenced in FEA rules or classes that do not exist in the current font.
+  * Flags glyphs marked as **non-exporting** that are still referenced inside active OpenType rules.
+* **Class & Lookup Hygiene:**
+  * Identifies unused OpenType `@classes` (automatically ignoring auto-generated kerning classes such as `_Lt`, `_Rt`, `MMK_`, and `mark` classes).
+  * Detects unused global `lookup` blocks that are never called in any feature.
+* **Logic, Ordering & Duplicate Checks:**
+  * **Feature Ordering:** Warns if `liga` precedes `locl` or `smcp`.
+  * **Unreachable Ligatures:** Flags shorter ligature rules placed before longer ones within the same block (e.g., `sub f f by ...` before `sub f f i by ...`).
+  * **Duplicate Rules:** Detects identical `sub` or `pos` statements within the same lookup or feature.
+* **Cyrillic & Bulgarian (`BGR`) Localization Checks:**
+  * Automatically checks fonts containing Cyrillic glyphs for `languagesystem cyrl dflt;`, `languagesystem cyrl BGR;`, and `language BGR` blocks in `locl`.
+* **Smart Optimization Helper (`💡 Copy Suggested @Classes`):**
+  * Finds repeated inline glyph groups (`[...]`) used 3 or more times, displays the exact features where they appear (`Found in: ...`), and copies ready-to-paste `@class` definitions to your clipboard.
+* **Non-Blocking Floating UI:** Stays on top of FontLab so you can edit your Features/Classes panels and click **🔄 Re-run Audit** without closing the tool.
+
+#### 📋 Requirements
+
+* **FontLab 9** (uses FontLab's built-in Python 3 and `PythonQt` environment — no external packages required).
+
+#### 🚀 Installation
+
+1. **Download from GitHub:**
+   * Click the green **`<> Code`** button at the top of this repository and select **Download ZIP** (or download `OpenType Feature Auditor.py` directly).
+   * Extract the downloaded ZIP archive to find `OpenType Feature Auditor.py`.
+2. **Locate the FontLab Scripts Folder:**
+   * Open **FontLab 9**.
+   * In the top menu bar, go to **Scripts → Open Scripts Folder** (typically located in `Documents/FontLab/Scripts` on Windows and macOS).
+3. **Copy the Script:**
+   * Copy `OpenType Feature Auditor.py` into the opened `Scripts` folder (optionally inside a subfolder such as `OpenType/` or `Audit/` to organize your menu).
+4. **Restart FontLab:**
+   * Close and **restart FontLab 9** so the application registers the new script in the **Scripts** menu.
+
+#### 🛠 Usage
+
+1. Open any font project in FontLab 9.
+2. Run **Scripts → OpenType Feature Auditor** (or **Scripts → [Subfolder] → OpenType Feature Auditor**).
+3. Review the categorized report:
+   * **🚨 Critical Errors:** Issues that will break compilation or cause unreachable substitutions.
+   * **⚠️ Warnings:** Unused classes, unused lookups, duplicate rules, or missing language declarations.
+   * **💡 Optimizations:** Repeated inline glyph lists with exact feature locations (`Found in: ...`).
+4. *(Optional)* Click **💡 Copy Suggested @Classes** to copy formatted `@class` blocks to your clipboard, paste them into your **Prefix** tab, and replace the repeated groups in your features.
+5. Click **🔄 Re-run Audit** after making edits to verify your updated score.
+
+#### 📄 License
+
+This project is licensed under the **MIT License** — see the header in `OpenType Feature Auditor.py` or the `LICENSE` file for details.
+
+---
+
 ## License & Disclaimer
 
 All scripts in this repository are offered under the **MIT License**.
@@ -591,3 +652,4 @@ SOFTWARE.
 ```
 
 > **Note:** Always save a backup copy of your font file before running batch modification scripts.
+
