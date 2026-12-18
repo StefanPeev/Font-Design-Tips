@@ -1,5 +1,5 @@
 """
-Script Name: interpolate_style_linked_family.py
+Script Name: generate_static_family.py
 Description: FontForge Python script to interpolate between two open masters
              (Active = Thin [0.0], Second = Black [1.0]) into a 9-weight
              style-linked static font family (.otf, .ttf, .ufo, .sfd).
