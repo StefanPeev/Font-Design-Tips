@@ -11,9 +11,9 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 3. [Scripts Documentation](#scripts-documentation)
    - [1. FontForge Simplepolator](#1-fontforge-simplepolator)
    - [2. FontForge Layer Manager](#2-fontforge-layer-manager)
-   - [3. Fitcurve](#3-fitcurve)
+   - [3. FontForge Fit Curve](#3-fontforge-fit-curve)
    - [4. OpenType Feature Auditor for FontForge](#4-opentype-feature-auditor-for-fontforge)
-   - [5. Guidelines](#5-guidelines)
+   - [5. FontForge Guidelines](#5-fontforge-guidelines)
    - [6. Generate Static Family](#6-generate-static-family)
 
 ---
@@ -24,11 +24,10 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 | :--- | :--- | :--- | :--- |
 | [**FontForge Simplepolator**](#1-fontforge-simplepolator) | `simplepolator.py` | A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. | - |
 | [**FontForge Layer Manager**](#2-fontforge-layer-manager) | `layer_manager.py` | A lightweight, GUI-driven Python plugin for **FontForge** that simplifies batch layer management across a single active glyph, a custom selection of glyphs, or an entire font project. | - |
-| [**Fitcurve**](#3-fitcurve) | `fitcurve.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Fit curve** command to the **Tools** menu in the Glyph window. It adjusts the handle tension ("squareness" or roundness) of selected Cubic Bézier curve segments by a given percentage without altering their tangent angles. | - |
+| [**FontForge Fit Curve**](#3-fontforge-fit-curve) | `fitcurve.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Fit curve** command to the **Tools** menu in the Glyph window. It adjusts the handle tension ("squareness" or roundness) of selected Cubic Bézier curve segments by a given percentage without altering their tangent angles. | - |
 | [**OpenType Feature Auditor for FontForge**](#4-opentype-feature-auditor-for-fontforge) | `opentype_feature_auditor_fontforge.py` | A native Python diagnostic and linting tool for **FontForge** that audits OpenType Feature (`.fea`) tables, scores code quality from `0` to `100`, detects common compilation or lookup ordering bugs, and suggests class optimizations using FontForge's built-in dialog interface. | - |
-| [**Guidelines**](#5-guidelines) | `guidelines.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Guidelines** submenu to the **Tools** menu in the Glyph window. It automatically creates and manages per-glyph horizontal, vertical, italic/angled, two-point vector, midpoint, and contour-center guidelines on a dedicated, non-exporting background layer named `glyph.guides`. | - |
+| [**FontForge Guidelines**](#5-fontforge-guidelines) | `guidelines.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Guidelines** submenu to the **Tools** menu in the Glyph window. It automatically creates and manages per-glyph horizontal, vertical, italic/angled, two-point vector, midpoint, and contour-center guidelines on a dedicated, non-exporting background layer named `glyph.guides`. | - |
 | [**Generate Static Family**](#6-generate-static-family) | `generate_static_family.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Generate Static Family** command to the **Tools** menu in the Font window. | - |
-
 
 ---
 
@@ -46,7 +45,7 @@ Place the Python script in FontForge's Python startup directory so it loads auto
   *(or `~/.config/fontforge/python/` depending on your FontForge build)*
 
 - **Windows (Installed):**
-  Copy `[script_name]` to:
+  Copy `[script_name].py` to:
   ```text
   %APPDATA%\FontForge\python\
   ```
@@ -79,10 +78,6 @@ Inspired by the Simplepolator FontLab/RoboFont script by Pablo Impallari ([Simpl
 - **Automatic Compatibility Check:** Verifies contour counts, point counts per contour, and component reference counts between both selected glyphs before interpolating, reporting exact mismatches if found.
 - **Interactive Step Prompt:** Prompts for the desired number of intermediate interpolated glyphs (default: `5`) each time the tool is executed.
 - **Automatic Advance Width Interpolation:** Linearly interpolates both foreground outlines and glyph advance widths, creating unencoded glyph slots named `<glyphname>.interp_<percentage>`.
-
-#### Activate
-
-Completely restart **FontForge** after copying the file.
 
 #### 🛠️ Usage
 
@@ -159,25 +154,10 @@ FontForge Menu: [ Tools ] ──▶ [ Layer Manager... ]
 └───────────────┘             └───────────────┘             └───────────────┘
 ```
 
-#### 🚀 Installation
-
-#### Option 1: Install as a Permanent Menu Plugin (Recommended)
-1. Locate your FontForge user `python` directory:
-   * **Linux / macOS:** `~/.config/fontforge/python/`
-   * **Windows:** `C:\Users\<YourUsername>\AppData\Roaming\FontForge\python\`
-   *(Tip: You can verify your exact directory by running `import fontforge, os; fontforge.postNotice("Path", os.path.join(fontforge.getPrefs("PrefsDir") or "", "python"))` inside FontForge's script dialog.)*
-2. Copy `layer_manager.py` into that `python` folder (create the folder if it does not exist).
-3. Restart FontForge. The tool will appear under **Tools → Layer Manager...** in both the Font View and Glyph View.
-
-#### Option 2: Run On-Demand (No Installation)
-1. Open your font in FontForge.
-2. Go to **File → Execute Script...**
-3. Paste the contents of `layer_manager.py` (or load the file) and click **OK**.
-
 #### 🛠️ Usage
 
 1. Open your `.sfd` project in FontForge.
-2. Launch **Tools → Layer Manager...**
+2. Launch **Tools > Layer Manager...**
 3. Choose an **Operation**:
    * **Add Layer:** Enter a layer name and select whether it should act as a *Background (Guide)* or *Foreground (Printable)* layer.
    * **Delete Layer:** Select an existing custom layer to clear its contents.
@@ -187,7 +167,7 @@ FontForge Menu: [ Tools ] ──▶ [ Layer Manager... ]
 
 #### Technical Notes & Limitations
 
-* **Removing Empty Layer Names from Master List:** To prevent stability issues in FontForge's C core, deleting a layer clears all outline data on the targeted glyphs rather than forcibly removing the key from `font.layers` via Python. If you wish to remove an unused layer name from the font's master layer table completely, navigate to **Element → Font Info → Layers** after clearing it.
+* **Removing Empty Layer Names from Master List:** To prevent stability issues in FontForge's C core, deleting a layer clears all outline data on the targeted glyphs rather than forcibly removing the key from `font.layers` via Python. If you wish to remove an unused layer name from the font's master layer table completely, navigate to **Element > Font Info > Layers** after clearing it.
 * **File Format:** Always save your working files in FontForge's native **`.sfd`** format to preserve custom layers, as compiled formats like `.otf` and `.ttf` flatten or discard non-standard guide layers upon export.
 
 #### 📄 License
@@ -215,25 +195,6 @@ It adjusts the handle tension ("squareness" or roundness) of selected Cubic Béz
 #### 📋 Requirements
 
 * FontForge built with **Python 3** support.
-
-#### 🚀 Installation
-
-Place `fitcurve.py` into your FontForge Python plugins directory:
-
-* **Linux / macOS:** 
-  ```text
-  ~/.config/fontforge/python/
-  ```
-* **Windows:** 
-  ```text
-  %APPDATA%\FontForge\python\
-  ```
-* **Windows (Portable):** 
-  ```text
-  <FontForge_Folder>\share\fontforge\python\
-  ```
-
-Restart FontForge after placing `fitcurve.py` in the folder.
 
 #### 🛠️ Usage
 
@@ -282,24 +243,10 @@ A native Python diagnostic and linting tool for **FontForge** that audits OpenTy
 
 * **FontForge** with Python 3 scripting support enabled (compatible with standard desktop and Portable builds on Windows, macOS, and Linux).
 
-#### 🚀 Installation
-
-1. **Download from GitHub:**
-   * Download `opentype_feature_auditor_fontforge.py` directly.
-   * Extract the downloaded ZIP archive to locate the `.py` script file.
-2. **Locate the FontForge Python Scripts Folder:**
-   * **Windows (Installed):** `C:\Users\<YourUsername>\AppData\Roaming\FontForge\python\`
-   * **Windows (Portable):** `<FontForgePortableFolder>\share\fontforge\python\`
-   * **macOS / Linux:** `~/.config/fontforge/python/` (or `~/.FontForge/python/`)
-3. **Copy the Script:**
-   * Copy `opentype_feature_auditor_fontforge.py` into the `python` folder.
-4. **Restart FontForge:**
-   * Close and **restart FontForge** so it automatically registers the new menu item.
-
-#### 🛠 Usage
+#### 🛠️ Usage
 
 1. Open any font project in **FontForge**.
-2. In the font window top menu bar, go to **Tools → OpenType Feature Auditor**.
+2. In the font window top menu bar, go to **Tools > OpenType Feature Auditor**.
 3. Review the audit dialog (the report is also printed to FontForge's console/warnings output):
    * **CRITICAL ERRORS:** Missing glyphs, feature order conflicts, or unreachable ligatures.
    * **WARNINGS:** Unused classes, unused lookups, duplicate rules, or missing language declarations.
@@ -336,25 +283,6 @@ It automatically creates and manages per-glyph horizontal, vertical, italic/angl
 #### 📋 Requirements
 
 * FontForge built with **Python 3** support.
-
-#### 🚀 Installation
-
-Place the script file (e.g., `guidelines.py`) into your FontForge Python plugins directory:
-
-* **Linux / macOS:** 
-  ```text
-  ~/.config/fontforge/python/
-  ```
-* **Windows:** 
-  ```text
-  %APPDATA%\FontForge\python\
-  ```
-* **Windows (Portable):** 
-  ```text
-  <FontForge_Folder>\share\fontforge\python\
-  ```
-
-Restart FontForge after placing the file in the folder.
 
 #### 🛠️ Usage
 
@@ -417,25 +345,6 @@ It interpolates between two open master fonts (**Thin** `[0.0]` and **Black** `[
 * FontForge built with **Python 3** support.
 * Two compatible master fonts open simultaneously (matching `EM` size, contour count, and point order/count per contour).
 
-#### 🚀 Installation
-
-Place `generate_static_family.py` into your FontForge Python plugins directory:
-
-* **Linux / macOS:** 
-  ```text
-  ~/.config/fontforge/python/
-  ```
-* **Windows:** 
-  ```text
-  %APPDATA%\FontForge\python\
-  ```
-* **Windows (Portable):** 
-  ```text
-  <FontForge_Folder>\share\fontforge\python\
-  ```
-
-Restart FontForge after placing `generate_static_family.py` in the folder.
-
 #### 🛠️ Usage
 
 1. Open both your **Thin** master and your **Black** master in FontForge.
@@ -459,5 +368,3 @@ Restart FontForge after placing `generate_static_family.py` in the folder.
 * **Copyright (c) 2026 Stefan Peev**
 
 This project is licensed under the **MIT License**. See the header of `generate_static_family.py` for full license details.
-
----
