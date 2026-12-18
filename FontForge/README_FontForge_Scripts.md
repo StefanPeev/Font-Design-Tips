@@ -15,6 +15,8 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
    - [2. FontForge Layer Manager](#2-fontforge-layer-manager)
    - [3. Interpolate Style Linked Font Family](#3-interpolate-style-linked-font-family)
    - [4. OpenType Feature Auditor for FontForge](#4-opentype-feature-auditor-for-fontforge)
+   - [5. FontForge Guidelines](#5-fontforge-guidelines)   
+   - [6. FontForge Fit Curve](#6-fontforge-fit-curve)   
 4. [License & Disclaimer](#license--disclaimer)
 
 ---
@@ -27,6 +29,8 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
 | [**FontForge Layer Manager**](#2-fontforge-layer-manager) | `layer_manager.py` | A lightweight, GUI-driven Python plugin for **FontForge** that simplifies batch layer management across a single active glyph, a custom selection of glyphs, or an entire font project. | - |
 | [**Interpolate Style Linked Family**](#3-interpolate-style-linked-font-family) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
 | [**OpenType Feature Auditor for FontForge**](#4-opentype-feature-auditor-for-fontforge) | `interpolate_style_linked_family.py` | Interactive dialog with nudge buttons and keyboard shortcuts (`±1`, `±5`, `±20`) for real-time anchor tuning. | - |
+| [**FontForge Guidelines**](#5-fontforge-guidelines) | `guidelines.py` | A Python 3 plugin for modern **FontForge** that adds a dedicated **Guidelines** submenu under **Tools** in the Glyph editor window. | - |
+| [**FontForge Fit Curve**](#6-fontforge-fit-curve) | `fitcurve.py` | A Python 3 plugin for modern **FontForge** that adds a **Fit curve** tool under the **Tools** menu in the Glyph editor window. | - |
 
 ---
 
@@ -335,3 +339,128 @@ A native Python diagnostic and linting tool for **FontForge** that audits OpenTy
 #### 📄 License
 
 This project is licensed under the **MIT License** — see the script header or the `LICENSE` file for details.
+
+---
+
+### 5. FontForge Guidelines
+
+A Python 3 plugin for modern **FontForge** that adds a dedicated **Guidelines** submenu under **Tools** in the Glyph editor window. 
+
+Instead of cluttering your entire font with global guidelines, this script automatically creates a non-exporting background layer named `glyph.guides` and places precision guidelines **strictly inside the active glyph**.
+
+#### Features
+
+All commands are grouped under **Tools > Guidelines** inside the Glyph view:
+
+* **Horizontal guidelines** — Places horizontal guidelines across every selected node.
+* **Vertical guidelines** — Places vertical guidelines across every selected node.
+* **Hor/Vert guidelines** — Places both horizontal and vertical crosshairs at every selected node.
+* **Italic guidelines** — Places angled guidelines matching your font's **Italic Angle** (`Font Info > General`). If the font's italic angle is `0`, a prompt asks you to enter a custom slant angle in degrees.
+* **Hor/Italic guidelines** — Places both horizontal and italic-angled guidelines at every selected node.
+* **Guide through 2 points** — Draws an extended diagonal, horizontal, or vertical guideline passing directly through two selected nodes.
+* **Midpoint between 2 points...** — Calculates the exact `(X, Y)` halfway point between two selected nodes and lets you choose to draw a **Vertical**, **Horizontal**, or **Both** guideline.
+* **Contour center guide...** — Computes the bounding-box center of the selected contour(s) (accounting for Bézier curve extrema) and lets you draw a **Vertical**, **Horizontal**, or **Both** guideline.
+* **Delete last guide** — Undoes the most recently added guideline in the current glyph.
+* **Clear glyph guidelines** — Removes all guidelines from the current glyph only.
+* **Clear guidelines in ALL glyphs** — Clears the `glyph.guides` layer across every glyph in the active font.
+
+#### Installation
+
+1. Download or copy `guidelines.py` into your FontForge user Python plugins directory:
+   * **Linux / macOS:** `~/.config/fontforge/python/`
+   * **Windows:** `%APPDATA%\FontForge\python\`
+   * **Windows (Portable builds):** `<FontForge_Folder>\share\fontforge\python\`
+2. Restart **FontForge**.
+3. Open any glyph window, select one or more points, and open **Tools > Guidelines**.
+
+#### Usage Notes
+
+* **Layer Visibility:** Ensure the eye icon next to **`glyph.guides`** is toggled on in your Glyph window's **Layers** panel to view and snap points to your guidelines.
+* **Saving:** Save your project in FontForge's native **`.sfd`** format to preserve per-glyph guideline layers between sessions (exporting to `.otf` or `.ttf` automatically strips non-foreground layers).
+
+#### Credits & History
+
+* **Original Concept & v0.1 (2012):** Based on the original `guidelines.py` script created by **Daniele Capo** ([https://github.com](https://github.com/danielecapo/guidelines)), which introduced basic horizontal and vertical global node guides for FontForge (Python 2).
+* **Python 3 Rewrite & Extended Suite (2026):** Updated for Python 3 compatibility and expanded with per-glyph `glyph.guides` isolation, italic/angled guides, two-point vector guides, midpoint/contour-center calculation dialogs, and guide management tools by **Stefan Peev**.
+
+#### License. MIT License
+
+Copyright (c) 2026 Stefan Peev  
+Original work Copyright (c) 2012 Daniele Capo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+### 6. FontForge Fit Curve
+
+A Python 3 plugin for modern **FontForge** that adds a **Fit curve** tool under the **Tools** menu in the Glyph editor window.
+
+Inspired by the *Fit Curve* feature in Glyphs, this script adjusts the "squareness" or roundness (handle tension) of selected Cubic Bézier segments simultaneously without changing their tangent angles.
+
+#### How It Works
+
+Select two or more consecutive on-curve points along a Cubic Bézier curve and open **Tools > Fit curve**. Enter a percentage value to adjust the control handles along their existing tangent vectors toward their point of intersection:
+
+* **`0`** — Retracts both handles completely onto their on-curve nodes, flattening the curve into a straight line.
+* **`55`–`65`** — Typical range for smooth, circular/oval curves.
+* **`75`–`90`** — Increases handle tension for squarer, superellipse-like curves.
+* **`100`** — Extends both handles until they meet at their intersection point.
+* **`> 100`** — Pushes the handles past each other so they cross, creating a concave/looped curve.
+
+#### Limitations & Notes
+* **Cubic Curves Only:** Works on PostScript/CFF Cubic Bézier segments (two off-curve control points per segment). Quadratic TrueType curves and straight line segments are ignored.
+* **Non-Parallel Handles:** Because the script calculates the intersection of the two tangent handles, segments with parallel handles (such as symmetrical S-curves or 180° opposing handles) are skipped.
+
+#### Installation
+
+1. Copy `fitcurve.py` into your FontForge user Python plugins directory:
+   * **Linux / macOS:** `~/.config/fontforge/python/`
+   * **Windows:** `%APPDATA%\FontForge\python\`
+   * **Windows (Portable builds):** `<FontForge_Folder>\share\fontforge\python\`
+2. Restart **FontForge**.
+3. Open a glyph window, select at least two adjacent on-curve points, and run **Tools > Fit curve**.
+
+#### Credits & History
+
+* **Original Author & v0.1 (2012):** Created by **Daniele Capo** ([github.com/danielecapo/fitcurve-fontforge](https://github.com/danielecapo/fitcurve-fontforge)) for FontForge (Python 2).
+* **Python 3 Port (2026):** Updated for Python 3 compatibility in modern FontForge builds by **Stefan Peev**.
+
+#### License. MIT License
+
+Copyright (c) 2026 Stefan Peev  
+Original work Copyright (c) 2012 Daniele Capo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
