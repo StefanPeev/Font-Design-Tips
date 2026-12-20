@@ -15,19 +15,21 @@ A collection of Python automation scripts for **FontForge**, designed to streaml
    - [4. OpenType Feature Auditor for FontForge](#4-opentype-feature-auditor-for-fontforge)
    - [5. FontForge Guidelines](#5-fontforge-guidelines)
    - [6. Generate Static Family](#6-generate-static-family)
+   - [7. Transform to Exact Units](#7-transform-to-exact-units)
 
 ---
 
 ## Overview & Script Index
 
-| Script Name | File | Purpose | Scope |
-| :--- | :--- | :--- | :--- |
-| [**FontForge Simplepolator**](#1-fontforge-simplepolator) | `simplepolator.py` | A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. | - |
-| [**FontForge Layer Manager**](#2-fontforge-layer-manager) | `layer_manager.py` | A lightweight, GUI-driven Python plugin for **FontForge** that simplifies batch layer management across a single active glyph, a custom selection of glyphs, or an entire font project. | - |
-| [**FontForge Fit Curve**](#3-fontforge-fit-curve) | `fitcurve.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Fit curve** command to the **Tools** menu in the Glyph window. It adjusts the handle tension ("squareness" or roundness) of selected Cubic Bézier curve segments by a given percentage without altering their tangent angles. | - |
-| [**OpenType Feature Auditor for FontForge**](#4-opentype-feature-auditor-for-fontforge) | `opentype_feature_auditor_fontforge.py` | A native Python diagnostic and linting tool for **FontForge** that audits OpenType Feature (`.fea`) tables, scores code quality from `0` to `100`, detects common compilation or lookup ordering bugs, and suggests class optimizations using FontForge's built-in dialog interface. | - |
-| [**FontForge Guidelines**](#5-fontforge-guidelines) | `guidelines.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Guidelines** submenu to the **Tools** menu in the Glyph window. It automatically creates and manages per-glyph horizontal, vertical, italic/angled, two-point vector, midpoint, and contour-center guidelines on a dedicated, non-exporting background layer named `glyph.guides`. | - |
-| [**Generate Static Family**](#6-generate-static-family) | `generate_static_family.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Generate Static Family** command to the **Tools** menu in the Font window. | - |
+| Script Name | File | Purpose |
+| :--- | :--- | :--- |
+| [**FontForge Simplepolator**](#1-fontforge-simplepolator) | `simplepolator.py` | A FontForge plug-in to generate interpolated glyph instances ("children") between two compatible master characters directly from the **Tools** menu. |
+| [**FontForge Layer Manager**](#2-fontforge-layer-manager) | `layer_manager.py` | A lightweight, GUI-driven Python plugin for **FontForge** that simplifies batch layer management across a single active glyph, a custom selection of glyphs, or an entire font project. |
+| [**FontForge Fit Curve**](#3-fontforge-fit-curve) | `fitcurve.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Fit curve** command to the **Tools** menu in the Glyph window. It adjusts the handle tension ("squareness" or roundness) of selected Cubic Bézier curve segments by a given percentage without altering their tangent angles. |
+| [**OpenType Feature Auditor for FontForge**](#4-opentype-feature-auditor-for-fontforge) | `opentype_feature_auditor_fontforge.py` | A native Python diagnostic and linting tool for **FontForge** that audits OpenType Feature (`.fea`) tables, scores code quality from `0` to `100`, detects common compilation or lookup ordering bugs, and suggests class optimizations using FontForge's built-in dialog interface. |
+| [**FontForge Guidelines**](#5-fontforge-guidelines) | `guidelines.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Guidelines** submenu to the **Tools** menu in the Glyph window. It automatically creates and manages per-glyph horizontal, vertical, italic/angled, two-point vector, midpoint, and contour-center guidelines on a dedicated, non-exporting background layer named `glyph.guides`. |
+| [**Generate Static Family**](#6-generate-static-family) | `generate_static_family.py` | A Python 3 plugin for [FontForge](https://fontforge.org) that adds a **Generate Static Family** command to the **Tools** menu in the Font window. |
+| [**Transform to Exact Units**](#7-transform-to-exact-units) | `transform_to_exact_units.py` | A Python plugin for **FontForge** that allows you to resize contours and entire glyphs using **exact font units (em-units)** rather than percentages. It integrates directly into FontForge's `Tools` menu and features a step-by-step wizard with `< Back` and `Forward >` navigation. |
 
 ---
 
@@ -95,7 +97,9 @@ Inspired by the Simplepolator FontLab/RoboFont script by Pablo Impallari ([Simpl
 - **Copyright (c) 2012**, Michal Nowakowski (`miszka@limes.com.pl`)
 - **Copyright (c) 2026**, Stefan Peev (`localfonts.eu@gmail.com`)
 
-Licensed under the **BSD 3-Clause License**. See the header inside `simplepolator.py` for full license terms.
+Licensed under the **BSD 3-Clause License**. See the header inside `simplepolator.py` for full license terms. 
+ 
+#### 🎬 [Watch the Video](https://www.youtube.com/watch?v=QzUyu032LxM) 
 
 ---
 
@@ -368,3 +372,49 @@ It interpolates between two open master fonts (**Thin** `[0.0]` and **Black** `[
 * **Copyright (c) 2026 Stefan Peev**
 
 This project is licensed under the **MIT License**. See the header of `generate_static_family.py` for full license details.
+ 
+---
+
+### 7. Transform to Exact Units
+
+A Python plugin for **FontForge** that allows you to resize contours and entire glyphs using **exact font units (em-units)** rather than percentages. It integrates directly into FontForge's `Tools` menu and features a step-by-step wizard with `< Back` and `Forward >` navigation.
+
+#### ✨ Features
+
+* **Exact Unit Scaling:** Resize contours or glyphs to exact target dimensions in font units instead of calculating percentage ratios manually.
+* **Proportional & Non-Proportional Modes:** Lock the aspect ratio by specifying either Width or Height, or set both dimensions independently.
+* **Anchor Point Selection:** Scale from the **Center** of the selection, the **Bottom-Left** corner of the bounding box, or the font's **Baseline / Origin `(0, 0)`**.
+* **Advance Width (Spacing) Scaling:** Optionally scale the glyph's advance width proportionally alongside the contours to preserve sidebearing ratios.
+* **Single Contour or Batch Processing:** Works on selected points/contours inside the **Glyph View**, as well as multiple highlighted glyphs at once in the **Font View**.
+* **Interactive Wizard:** Step-by-step dialog prompts with `< Back` and `Forward >` buttons that remember your previous entries.
+
+#### 🛠️ Usage
+
+1. **Select your target:**
+   * **Glyph View:** Open a glyph and select the specific contour or points you want to resize (if nothing is selected, the entire glyph will be transformed).
+   * **Font View:** Highlight one or multiple glyphs in the main font grid.
+2. Open the top menu and navigate to **Tools > Transform to Exact Units...**
+3. Follow the 4-step wizard:
+   * **Step 1 — Transform Mode:** Choose **Proportional** (lock aspect ratio) or **Non-Proportional** (independent width and height).
+   * **Step 2 — Target Dimensions:** Enter your target width and/or height in font units. *(Clicking `Cancel` on a text input box returns you to the Step 2 menu).*
+   * **Step 3 — Anchor Point:** Choose **Center**, **Bottom-Left**, or **Origin (0,0)**.
+   * **Step 4 — Advance Width (Spacing):** Choose whether to scale the glyph's advance width proportionally or keep the existing spacing.
+
+*Tip: Empty glyphs (such as `space`) are automatically skipped during batch operations.*
+
+#### Undo Support
+
+All transformations preserve FontForge's undo stack. If you are unhappy with a result, press `Ctrl + Z` (`Cmd + Z` on macOS) to revert the changes.
+
+#### 📋 Requirements
+
+* FontForge with Python scripting support enabled (included by default in standard FontForge builds).
+
+#### 📄 License
+
+* **Copyright (c) 2026 Stefan Peev**
+
+This project is licensed under the **MIT License**. See the header of `transform_exact_units.py` for full license details.
+ 
+#### 🎬 [Watch the Video](https://www.youtube.com/watch?v=0r0Rr-v5J4Y)  
+ 
