@@ -1,24 +1,24 @@
-=== Romance Languages ===
-Aragonese: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ
-Asturian: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ
-Catalan: À à Ç ç È è É é Í í Ï ï Ò ò Ó ó Ú ú Ü ü
-Corsican: À à È è É é Ì ì Ò ò Ù ù
-French: À à Â â Æ æ Ç ç É é È è Ê ê Ë ë Î î Ï ï Ô ô Œ œ Ù ù Û û Ü ü Ÿ ÿ
-Friulian: À à Â â Ç ç È è Ê ê Ì ì Î î Ò ò Ô ô Ù ù Û û
-Galician: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ
-Italian: À à È è É é Ì ì Î î Ò ò Ó ó Ù ù
-Ladin: À à È è É é Ì ì Ò ò Ù ù
-Latin (Classical/Ecclesiastical): Ā ā Ē ē Ī ī Ō ō Ū ū Ȳ ȳ Æ æ Œ œ
-Moldovan: Ă ă Â â Î î Ș ș Ț ț
-Occitan: À à Á á Ç ç È è É é Í í Ï ï Ò ò Ó ó Ú ú Ü ü
-Portuguese: À à Á á Â â Ã ã Ç ç É é Ê ê Í í Ó ó Ô ô Õ õ Ú ú Ü ü
-Romanian: Ă ă Â â Î î Ș ș Ț ț
-Romansh: À à Ä ä È è É é Ê ê Ì ì Î î Ò ò Ö ö Ù ù Ü ü
-Sardinian: À à Ç ç È è É é Ì ì Ò ò Ó ó Ù ù
-Spanish: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ
-Walloon: Å å Â â Ç ç É é È è Ê ê Ë ë Î î Ô ô Û û
-
-=== Germanic Languages ===
+=== Romance Languages ===  
+Aragonese: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ  
+Asturian: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ  
+Catalan: À à Ç ç È è É é Í í Ï ï Ò ò Ó ó Ú ú Ü ü  
+Corsican: À à È è É é Ì ì Ò ò Ù ù  
+French: À à Â â Æ æ Ç ç É é È è Ê ê Ë ë Î î Ï ï Ô ô Œ œ Ù ù Û û Ü ü Ÿ ÿ  
+Friulian: À à Â â Ç ç È è Ê ê Ì ì Î î Ò ò Ô ô Ù ù Û û  
+Galician: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ  
+Italian: À à È è É é Ì ì Î î Ò ò Ó ó Ù ù  
+Ladin: À à È è É é Ì ì Ò ò Ù ù  
+Latin (Classical/Ecclesiastical): Ā ā Ē ē Ī ī Ō ō Ū ū Ȳ ȳ Æ æ Œ œ  
+Moldovan: Ă ă Â â Î î Ș ș Ț ț  
+Occitan: À à Á á Ç ç È è É é Í í Ï ï Ò ò Ó ó Ú ú Ü ü  
+Portuguese: À à Á á Â â Ã ã Ç ç É é Ê ê Í í Ó ó Ô ô Õ õ Ú ú Ü ü  
+Romanian: Ă ă Â â Î î Ș ș Ț ț  
+Romansh: À à Ä ä È è É é Ê ê Ì ì Î î Ò ò Ö ö Ù ù Ü ü  
+Sardinian: À à Ç ç È è É é Ì ì Ò ò Ó ó Ù ù  
+Spanish: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ  
+Walloon: Å å Â â Ç ç É é È è Ê ê Ë ë Î î Ô ô Û û  
+  
+=== Germanic Languages ===  
 Afrikaans: Á á É é È è Ê ê Ë ë Í í Î î Ï ï Ó ó Ô ô Ú ú Û û Ý ý
 Danish: Å å Æ æ Ø ø É é
 Dutch: É é Ë ë Ï ï Ó ó Ü ü
