@@ -160,8 +160,6 @@ In typesetting, the hook or tail is a diacritic mark attached to letters in many
   
   <details>
 <summary>Click me to open the list of Sources</summary>  
-  
-### Other sources  
    
 + **Adam Twardoch:** [Polish Diacritics – How to?](https://www.twardoch.com/download/polishhowto/)  
 + **Adam Twardoch:** [Polish Diacritics – How to? Kreska ukośna](https://www.twardoch.com/download/polishhowto/stroke.html)  
