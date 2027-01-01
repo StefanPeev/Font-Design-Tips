@@ -988,676 +988,676 @@ Nōvema Mōn bekkō Bekkō Mōnite
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
   
 === GLYPH ő (U+0151 | LATIN SMALL LETTER O WITH DOUBLE ACUTE | 300 words) ===  
-Szető ﬂérők Yúrnő lcsősé Lcserő Rítőké efenyőé ﬂőnyét Szeső Nyérőt Előkért zetőrö dőrül Svezetőé Intelőt Mehető stőrm őnéve Terős vitelő Netelőa Idősp érelői elepőr gelőkb melőző ődeld Yelőí letelő pelől Yűzők pelőe Erőmé ﬂődel Hőm Lőszﬁ Sterő öböltő őszene dekerő Kélől Ofőrü egőkész Flődék Árelőir Relőnye főstr dőspó ődalap őttés őreml ﬀőéte Pítőa Lzőso ínelőh Ázértő Lőszt főrék Emidő Fissző dzőbő redzőt őráke Lőszﬂ előnyt vatőr Eélőkész Flőtre ﬂőris télőké Csőszá Jkelő Redzőj Ndőre iérőt ogerő ﬀeleső Erődd főraj Fintetős áterő Dőrül ﬂegelőt Szülő dalőr előny rőgépés ntölő pintő árelői gelőc derelő órelő ezőel Ődőrr gőzel Szérőt ínélő Ndőrit Perői lőská Gelővá ﬂerdő telővé berősi Flatérő kassző édőrm Flérőn őőrsé Csőrz lődje kvőcsa ﬁdősod ldelővez Elérrő őanyá Közőe hősep épelő nőspe temérő Ptelő őtestő kelől őrévek Yesőbe parkő Gelősza Stőra szőlő Gelőker omerő Ődelő zélelő tőrjá Égetőt Údelő Ellenő Etérős Kertőr gőzsu Flőnyü Nőcső Jelelőá Emelő Getőrt őgyelv endértő őrsrá rekerő Lyérői alevői szelőf Rdezőp rősül llősi Fllősi dőirá ﬂőska tősrá Gelőkn ízértő egelőm enyelőn gelőkü zélős áderő ﬂőszárr Llőrei édertő Lemelős ﬀőszl ősárv nyidő intézőc előszé Őerőd rítőké nyűzőb kidőm Yestő gelőjű gelőkés Svezető Elésétő Emőrö halevő Flegelő gelőkén ndőrén gelőkk Étőrb Ékértő Rérők nelőny Tékelő Tőris ﬂérőj Yőszár lővig kertő Yűzőb mésző Celőő vősta Űzőrz Fitelőz isütőt Ffődra Intéző Gelőké Kelőo gelőkel Fizelő Remelő ölőrö sportő yzetérő ősisz Rvelőr Lődökr sőröl Anyértő őrizé ztőse tőrjel Rősír zetőri Ndőrér omerőb Zakelő zerőt ﬁntelő gelőtá főiga ﬁzelő serős Kvőcs őtermosz legelő rülőg dögölő Flőőrsé lőnyal Yerőig aderő Adőrel anyértő Ffőraj tőspi Dülős Artelő itőrl őrele Flatőr Kölőe Vesekétő asülő etőrp ősszá Ervelőké főrülé Ókérő ﬂőgye Legyelő Tűző Lérő léhező yőrül Netérő őzőel Velőkés őgépül legyelőr Ndőrév sszélő úkölő Tetelő zamatő Derdő bevező jenőre Flőszt Ezőrz Főig melőtt Zerő őket ﬁtelő emőrö Emülő ﬂmidő perelőké rtelő Gőzsö lepülőh özértő nyűzőr zőspe
-
+Szető ﬂérők Yúrnő lcsősé Lcserő Rítőké efenyőé ﬂőnyét Szeső Nyérőt Előkért zetőrö dőrül Svezetőé Intelőt Mehető stőrm őnéve Terős vitelő Netelőa Idősp érelői elepőr gelőkb melőző ődeld Yelőí letelő pelől Yűzők pelőe Erőmé ﬂődel Hőm Lőszﬁ Sterő öböltő őszene dekerő Kélől Ofőrü egőkész Flődék Árelőir Relőnye főstr dőspó ődalap őttés őreml ﬀőéte Pítőa Lzőso ínelőh Ázértő Lőszt főrék Emidő Fissző dzőbő redzőt őráke Lőszﬂ előnyt vatőr Eélőkész Flőtre ﬂőris télőké Csőszá Jkelő Redzőj Ndőre iérőt ogerő ﬀeleső Erődd főraj Fintetős áterő Dőrül ﬂegelőt Szülő dalőr előny rőgépés ntölő pintő árelői gelőc derelő órelő ezőel Ődőrr gőzel Szérőt ínélő Ndőrit Perői lőská Gelővá ﬂerdő telővé berősi Flatérő kassző édőrm Flérőn őőrsé Csőrz lődje kvőcsa ﬁdősod ldelővez Elérrő őanyá Közőe hősep épelő nőspe temérő Ptelő őtestő kelől őrévek Yesőbe parkő Gelősza Stőra szőlő Gelőker omerő Ődelő zélelő tőrjá Égetőt Údelő Ellenő Etérős Kertőr gőzsu Flőnyü Nőcső Jelelőá Emelő Getőrt őgyelv endértő őrsrá rekerő Lyérői alevői szelőf Rdezőp rősül llősi Fllősi dőirá ﬂőska tősrá Gelőkn ízértő egelőm enyelőn gelőkü zélős áderő ﬂőszárr Llőrei édertő Lemelős ﬀőszl ősárv nyidő intézőc előszé Őerőd rítőké nyűzőb kidőm Yestő gelőjű gelőkés Svezető Elésétő Emőrö halevő Flegelő gelőkén ndőrén gelőkk Étőrb Ékértő Rérők nelőny Tékelő Tőris ﬂérőj Yőszár lővig kertő Yűzőb mésző Celőő vősta Űzőrz Fitelőz isütőt Ffődra Intéző Gelőké Kelőo gelőkel Fizelő Remelő ölőrö sportő yzetérő ősisz Rvelőr Lődökr sőröl Anyértő őrizé ztőse tőrjel Rősír zetőri Ndőrér omerőb Zakelő zerőt ﬁntelő gelőtá főiga ﬁzelő serős Kvőcs őtermosz legelő rülőg dögölő Flőőrsé lőnyal Yerőig aderő Adőrel anyértő Ffőraj tőspi Dülős Artelő itőrl őrele Flatőr Kölőe Vesekétő asülő etőrp ősszá Ervelőké főrülé Ókérő ﬂőgye Legyelő Tűző Lérő léhező yőrül Netérő őzőel Velőkés őgépül legyelőr Ndőrév sszélő úkölő Tetelő zamatő Derdő bevező jenőre Flőszt Ezőrz Főig melőtt Zerő őket ﬁtelő emőrö Emülő ﬂmidő perelőké rtelő Gőzsö lepülőh özértő nyűzőr zőspe  
+  
 === GLYPH ơ (U+01A1 | LATIN SMALL LETTER O WITH HORN | 19 words) ===  
-ngươi mươi hơn Chơi Cơn Ngươi cơn Đơn chơi thương đơn Phương Mươi Hơn Nơi Thương nơi phương Chương
-
+ngươi mươi hơn Chơi Cơn Ngươi cơn Đơn chơi thương đơn Phương Mươi Hơn Nơi Thương nơi phương Chương  
+  
 === GLYPH ǒ (U+01D2 | LATIN SMALL LETTER O WITH CARON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǫ (U+01EB | LATIN SMALL LETTER O WITH OGONEK | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǭ (U+01ED | LATIN SMALL LETTER O WITH OGONEK AND MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȍ (U+020D | LATIN SMALL LETTER O WITH DOUBLE GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȏ (U+020F | LATIN SMALL LETTER O WITH INVERTED BREVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȫ (U+022B | LATIN SMALL LETTER O WITH DIAERESIS AND MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȭ (U+022D | LATIN SMALL LETTER O WITH TILDE AND MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȯ (U+022F | LATIN SMALL LETTER O WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȱ (U+0231 | LATIN SMALL LETTER O WITH DOT ABOVE AND MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṍ (U+1E4D | LATIN SMALL LETTER O WITH TILDE AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṏ (U+1E4F | LATIN SMALL LETTER O WITH TILDE AND DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṑ (U+1E51 | LATIN SMALL LETTER O WITH MACRON AND GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṓ (U+1E53 | LATIN SMALL LETTER O WITH MACRON AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ọ (U+1ECD | LATIN SMALL LETTER O WITH DOT BELOW | 68 words) ===  
-Ọgọ ngọt Tọt ẹdọ wọn Ṣùgbọ Àádọ trọng Orúkọ Ọgọsàn Mọn Àtìmọ Ngọt Tọọzdee ọkẹ àádọ Ọgọọst Sọndee Wọn Chọn àwọn yọrí trọi ọgọ ẹgbàájọ ọgbọ ìjọba Trọi ẹmọ ngọn gbọ ọmọ Sọn àtìmọ Gbọ Àárọ Ọjọ Ẹdọ Mọnde Ẹgbàájọ Dídarapọ Ngọn Trọng Ọgbọ Àwọn wọlé tọt Yọrí Ẹmọ Ọbásanjọ lọpọ ọdún Mọi Púpọ Lọpọ chọn orúkọ Satọdee Ìjọba ọgọsàn Ọmọ púpọ ṣùgbọ Agẹmọ mọi ọjọ Tọọ Wọlé
-
+Ọgọ ngọt Tọt ẹdọ wọn Ṣùgbọ Àádọ trọng Orúkọ Ọgọsàn Mọn Àtìmọ Ngọt Tọọzdee ọkẹ àádọ Ọgọọst Sọndee Wọn Chọn àwọn yọrí trọi ọgọ ẹgbàájọ ọgbọ ìjọba Trọi ẹmọ ngọn gbọ ọmọ Sọn àtìmọ Gbọ Àárọ Ọjọ Ẹdọ Mọnde Ẹgbàájọ Dídarapọ Ngọn Trọng Ọgbọ Àwọn wọlé tọt Yọrí Ẹmọ Ọbásanjọ lọpọ ọdún Mọi Púpọ Lọpọ chọn orúkọ Satọdee Ìjọba ọgọsàn Ọmọ púpọ ṣùgbọ Agẹmọ mọi ọjọ Tọọ Wọlé  
+  
 === GLYPH ỏ (U+1ECF | LATIN SMALL LETTER O WITH HOOK ABOVE | 12 words) ===  
-khỏi thỏm Thỏm Trỏng Nhỏ Phỏng hỏi Hỏi phỏng trỏng nhỏ Khỏi
-
+khỏi thỏm Thỏm Trỏng Nhỏ Phỏng hỏi Hỏi phỏng trỏng nhỏ Khỏi  
+  
 === GLYPH ố (U+1ED1 | LATIN SMALL LETTER O WITH CIRCUMFLEX AND ACUTE | 44 words) ===  
-bốn Cuốn phốc Tốt thốc sốt rốt Tối Chốc Tuốt Luốt đối Phốc Tốc thốt Đối vốn Muốn luốt Vốn cuốn tốc mốt phố mối giống chốc tuốt Mối Cuối Thốc Sốt muốn Bốn Rốt tốt tối Mốt Xuống xuống Thốt cuối Giống Phố
-
+bốn Cuốn phốc Tốt thốc sốt rốt Tối Chốc Tuốt Luốt đối Phốc Tốc thốt Đối vốn Muốn luốt Vốn cuốn tốc mốt phố mối giống chốc tuốt Mối Cuối Thốc Sốt muốn Bốn Rốt tốt tối Mốt Xuống xuống Thốt cuối Giống Phố  
+  
 === GLYPH ồ (U+1ED3 | LATIN SMALL LETTER O WITH CIRCUMFLEX AND GRAVE | 14 words) ===  
-tuồng gồm Đồng Rồi Tuồng ngồi rồi Ngồi đồng nguồn tuồn Gồm Nguồn Tuồn
-
+tuồng gồm Đồng Rồi Tuồng ngồi rồi Ngồi đồng nguồn tuồn Gồm Nguồn Tuồn  
+  
 === GLYPH ổ (U+1ED5 | LATIN SMALL LETTER O WITH CIRCUMFLEX AND HOOK ABOVE | 7 words) ===  
-Đổi ổng Tuổi buổi tuổi đổi Buổi
-
+Đổi ổng Tuổi buổi tuổi đổi Buổi  
+  
 === GLYPH ỗ (U+1ED7 | LATIN SMALL LETTER O WITH CIRCUMFLEX AND TILDE | 6 words) ===  
-Bỗng bỗng Mỗi nỗi mỗi Nỗi
-
+Bỗng bỗng Mỗi nỗi mỗi Nỗi  
+  
 === GLYPH ộ (U+1ED9 | LATIN SMALL LETTER O WITH CIRCUMFLEX AND DOT BELOW | 22 words) ===  
-tột sột Thuộc một ngộ hội Cuộc Nội Thộc Một thộc Bội tuột bội Tuột Tột nội Sột Hội Ngộ thuộc cuộc
-
+tột sột Thuộc một ngộ hội Cuộc Nội Thộc Một thộc Bội tuột bội Tuột Tột nội Sột Hội Ngộ thuộc cuộc  
+  
 === GLYPH ớ (U+1EDB | LATIN SMALL LETTER O WITH HORN AND ACUTE | 24 words) ===  
-Mới Sớm bước với Trước Chớ Bước Tới tới tướng dưới Tướng Dưới mới nước trước chớ lớn Lớn sớm Với nhớ Nhớ Nước
-
+Mới Sớm bước với Trước Chớ Bước Tới tới tướng dưới Tướng Dưới mới nước trước chớ lớn Lớn sớm Với nhớ Nhớ Nước  
+  
 === GLYPH ờ (U+1EDD | LATIN SMALL LETTER O WITH HORN AND GRAVE | 20 words) ===  
-Nhờ Người trời Mười Lời Thời giời Ngờ giờ Thường ngờ người Trời lời Giờ nhờ Giời thời thường mười
-
+Nhờ Người trời Mười Lời Thời giời Ngờ giờ Thường ngờ người Trời lời Giờ nhờ Giời thời thường mười  
+  
 === GLYPH ở (U+1EDF | LATIN SMALL LETTER O WITH HORN AND HOOK ABOVE | 6 words) ===  
-Trở bởi Hưởng trở Bởi hưởng
-
+Trở bởi Hưởng trở Bởi hưởng  
+  
 === GLYPH ỡ (U+1EE1 | LATIN SMALL LETTER O WITH HORN AND TILDE | 2 words) ===  
-Nhỡ nhỡ
-
+Nhỡ nhỡ  
+  
 === GLYPH ợ (U+1EE3 | LATIN SMALL LETTER O WITH HORN AND DOT BELOW | 14 words) ===  
 Vượt nhược Nhược được lượng Trợ Chợt trợ Hợp vượt hợp Được chợt Lượng
-
+  
 === GLYPH Ṕ (U+1E54 | LATIN CAPITAL LETTER P WITH ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṗ (U+1E56 | LATIN CAPITAL LETTER P WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṕ (U+1E55 | LATIN SMALL LETTER P WITH ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṗ (U+1E57 | LATIN SMALL LETTER P WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ŕ (U+0154 | LATIN CAPITAL LETTER R WITH ACUTE | 8 words) ===  
-PŔCHN SOBUŹĚŁAŚEŔ ŠKVŔKN ŠKVŔK TVŔDZ ČŔSTV NADŔ HŔSTK
-
+PŔCHN SOBUŹĚŁAŚEŔ ŠKVŔKN ŠKVŔK TVŔDZ ČŔSTV NADŔ HŔSTK  
+  
 === GLYPH Ŗ (U+0156 | LATIN CAPITAL LETTER R WITH CEDILLA | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ř (U+0158 | LATIN CAPITAL LETTER R WITH CARON | 62 words) ===  
-PŘES DŘEPN ŘESTÁ Řespo TŘICET TŘICEĆI LOSTŘ AOSTŘ Řekří ŘESKO TŘEĆA Řesta KŘÍD PŘEDE PŘI VYTVÁŘET Října Řeska PŘIČEMŽ TŘINÁCT ŘESTŘ EPROZŘ OPŘEJM OBŘEZ ŘESTA ŘEKŘÍ POŘÁD TÉMĚŘ ČTYŘI PŘEHLEDNĚ Ředob TŘO PATŘ TŘINAĆE OPŘEJ TŘEĆI TŘEĆE Řestá KTEŘÍ ATŘÍ TŘEHN PŘEZ PŘEDEVŠÍM SESTŘ JPŘÍZ STŘEJ TŘEBA ŘESTU Řesko TŘI PŘED ŘESKA PŘECE ONÁŘKA Řestř PATŘE ČTYŘICET ŘESPO ŘEDOB PŘEDSTAJENU NÁŘK Řestu
-
+PŘES DŘEPN ŘESTÁ Řespo TŘICET TŘICEĆI LOSTŘ AOSTŘ Řekří ŘESKO TŘEĆA Řesta KŘÍD PŘEDE PŘI VYTVÁŘET Října Řeska PŘIČEMŽ TŘINÁCT ŘESTŘ EPROZŘ OPŘEJM OBŘEZ ŘESTA ŘEKŘÍ POŘÁD TÉMĚŘ ČTYŘI PŘEHLEDNĚ Ředob TŘO PATŘ TŘINAĆE OPŘEJ TŘEĆI TŘEĆE Řestá KTEŘÍ ATŘÍ TŘEHN PŘEZ PŘEDEVŠÍM SESTŘ JPŘÍZ STŘEJ TŘEBA ŘESTU Řesko TŘI PŘED ŘESKA PŘECE ONÁŘKA Řestř PATŘE ČTYŘICET ŘESPO ŘEDOB PŘEDSTAJENU NÁŘK Řestu  
+  
 === GLYPH Ȑ (U+0210 | LATIN CAPITAL LETTER R WITH DOUBLE GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ȓ (U+0212 | LATIN CAPITAL LETTER R WITH INVERTED BREVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṙ (U+1E58 | LATIN CAPITAL LETTER R WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṛ (U+1E5A | LATIN CAPITAL LETTER R WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṝ (U+1E5C | LATIN CAPITAL LETTER R WITH DOT BELOW AND MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṟ (U+1E5E | LATIN CAPITAL LETTER R WITH LINE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ŕ (U+0155 | LATIN SMALL LETTER R WITH ACUTE | 16 words) ===  
-Škvŕkn škvŕkn Sobuźěłaśeŕ čŕstv Tvŕdz tvŕdz nadŕ sobuźěłaśeŕ Pŕchn Hŕstk Škvŕk Čŕstv hŕstk škvŕk pŕchn Nadŕ
-
+Škvŕkn škvŕkn Sobuźěłaśeŕ čŕstv Tvŕdz tvŕdz nadŕ sobuźěłaśeŕ Pŕchn Hŕstk Škvŕk Čŕstv hŕstk škvŕk pŕchn Nadŕ  
+  
 === GLYPH ŗ (U+0157 | LATIN SMALL LETTER R WITH CEDILLA | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ř (U+0159 | LATIN SMALL LETTER R WITH CARON | 109 words) ===  
-řekří Patře Rejstřík středa Obřez kříd Pořád Března předstajenu téměř Atří Třo třo opřej nářk přece třináct března Přičemž Středa ředob Předmluva řeska přes Kteří řesko Září Řekří vytvářet Třeće třeća Při řespo Opřej Přece přičemž Třiceći Řestř střej Kříd především Střej třeba řestř Patř Sestř kteří řestu při Třinaće třiceći řestá Jpříz Nářk Především řesta Příliš patře Předstajenu Přez Onářka aostř onářka Čtyři tři Příloha Třeći třinaće Eprozř před Třináct Třeća Čtyřicet třehn Dřepn Přede přez třicet opřejm Tři Přłoha atří Vytvářet září přehledně Lostř eprozř dřepn čtyřicet jpříz čtyři přede Aostř Téměř Před lostř patř října Třicet Třehn pořád třeće Třeba sestř obřez třeći Přehledně Přes Opřejm
-
+řekří Patře Rejstřík středa Obřez kříd Pořád Března předstajenu téměř Atří Třo třo opřej nářk přece třináct března Přičemž Středa ředob Předmluva řeska přes Kteří řesko Září Řekří vytvářet Třeće třeća Při řespo Opřej Přece přičemž Třiceći Řestř střej Kříd především Střej třeba řestř Patř Sestř kteří řestu při Třinaće třiceći řestá Jpříz Nářk Především řesta Příliš patře Předstajenu Přez Onářka aostř onářka Čtyři tři Příloha Třeći třinaće Eprozř před Třináct Třeća Čtyřicet třehn Dřepn Přede přez třicet opřejm Tři Přłoha atří Vytvářet září přehledně Lostř eprozř dřepn čtyřicet jpříz čtyři přede Aostř Téměř Před lostř patř října Třicet Třehn pořád třeće Třeba sestř obřez třeći Přehledně Přes Opřejm  
+  
 === GLYPH ȑ (U+0211 | LATIN SMALL LETTER R WITH DOUBLE GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȓ (U+0213 | LATIN SMALL LETTER R WITH INVERTED BREVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṙ (U+1E59 | LATIN SMALL LETTER R WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṛ (U+1E5B | LATIN SMALL LETTER R WITH DOT BELOW | 15 words) ===  
-akṛ Maṛṣ āiīuūṛṝḷḹeo Fuṛar Bṛayṛ Akṛ maṛṣ Āiīuūṛṝḷḹeo bṛayṛ Akṛas akṛas Nunembeṛ Tubeṛ Ctembeṛ Duǧembeṛ
-
+akṛ Maṛṣ āiīuūṛṝḷḹeo Fuṛar Bṛayṛ Akṛ maṛṣ Āiīuūṛṝḷḹeo bṛayṛ Akṛas akṛas Nunembeṛ Tubeṛ Ctembeṛ Duǧembeṛ  
+  
 === GLYPH ṝ (U+1E5D | LATIN SMALL LETTER R WITH DOT BELOW AND MACRON | 2 words) ===  
 Āiīuūṛṝḷḹeo āiīuūṛṝḷḹeo
-
+  
 === GLYPH ṟ (U+1E5F | LATIN SMALL LETTER R WITH LINE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ś (U+015A | LATIN CAPITAL LETTER S WITH ACUTE | 145 words) ===  
-Świeży UPOŚ NADŚRODZIE ZADOŚĆU PONAŚ PŚIWZEŁO OSIEMNAŚCIE SZEŚCI SZEŚC Ściana NAJOŚ PODŚRÓ ŹEWJEŚŹASET SZEŚCIO PĚŚ JAKICHŚ NIEOBŚ ODEŚ OŚMIOŚ PODEŚ NIEPOŚ NIEPRZEDŚ ŹEWJEŚ Śród NADŚRODZIEM SZCZEŚĆDZIESIĄT Środa NIEOŚ NADŚRO SPOŚ SOBUŹĚŁAŚEŔ DWIEŚCIE Świdnica ŚRÓD WIELOŚ ŚWIA SIEDEMNAŚCIE PRZYŚ ZAPUSTOWAŚ SZEŚĆS ŚRÓDR TŚI WŚRÓD NAPOŚ OŚMI OBEŚ SPOŻYŁEŚ Światło NADŚ DOŚĆ PŚINOSKOW NAJDOŚ Śnieg GDZIEŚ PODŚRÓD ZNIEŚ NIEPODŚ PŚIMJEŁ LĚŚE SZESNAŚCIE Ślub Światłow ŹEWJEŚO ZADOŚĆ TŚIŹASĆA DZIEWIĘCIOŚ SZEŚĆ Świa COŚ Świeca Święto PIĘCIOŚ SZEŚCIOŚ ŚWIATŁO CZTEROŚ PIETNAŚCIE OŚMIO JEŚLI TŚEŚE Śródr NAJODŚ NADŚRODZ NIEŚ PONADŚ ŹASEŚ TRZYDZIEŚCI NADEŚ PŚEWÓŹOWARCE Środek DZIEWIĘTNAŚCIE TŚEŚI PRZEDŚ DWADZIEŚCIA JAKIŚ SZEŚĆSET SZEŚĆSE Świętokrzyskie DZIESIĘCIOŚ ŹEWJEŚNASĆO PĚŚO TŚO TŚINASĆO SIEDMIOŚ OLŚN Śruba NADŚRODZI PYTAŚ WŁAŚNIE CZTERNAŚCIE Świat TRZYNAŚCIE CAŁOŚ Śmiech NAJŚ Śliwka JAKOŚ Śmierć PRZEŚ Śniadanie ROZŚ NIEODŚ ŹASEŚO ZAŚ ROZEŚ NIEWYŚ NAJOBŚ PĚŚŹASET NIEPRZEŚ NIEROZŚ PĚŚNASĆO DZIŚ NIEDOŚ PODŚ Ścinawa DWANAŚCIE Ślepota JEDENAŚCIE PŚECEJ Ślad KTOŚ ŚWIATŁOW CZTERDZIEŚCI TŚEŚA JAKAŚ KIMŚ
-
+Świeży UPOŚ NADŚRODZIE ZADOŚĆU PONAŚ PŚIWZEŁO OSIEMNAŚCIE SZEŚCI SZEŚC Ściana NAJOŚ PODŚRÓ ŹEWJEŚŹASET SZEŚCIO PĚŚ JAKICHŚ NIEOBŚ ODEŚ OŚMIOŚ PODEŚ NIEPOŚ NIEPRZEDŚ ŹEWJEŚ Śród NADŚRODZIEM SZCZEŚĆDZIESIĄT Środa NIEOŚ NADŚRO SPOŚ SOBUŹĚŁAŚEŔ DWIEŚCIE Świdnica ŚRÓD WIELOŚ ŚWIA SIEDEMNAŚCIE PRZYŚ ZAPUSTOWAŚ SZEŚĆS ŚRÓDR TŚI WŚRÓD NAPOŚ OŚMI OBEŚ SPOŻYŁEŚ Światło NADŚ DOŚĆ PŚINOSKOW NAJDOŚ Śnieg GDZIEŚ PODŚRÓD ZNIEŚ NIEPODŚ PŚIMJEŁ LĚŚE SZESNAŚCIE Ślub Światłow ŹEWJEŚO ZADOŚĆ TŚIŹASĆA DZIEWIĘCIOŚ SZEŚĆ Świa COŚ Świeca Święto PIĘCIOŚ SZEŚCIOŚ ŚWIATŁO CZTEROŚ PIETNAŚCIE OŚMIO JEŚLI TŚEŚE Śródr NAJODŚ NADŚRODZ NIEŚ PONADŚ ŹASEŚ TRZYDZIEŚCI NADEŚ PŚEWÓŹOWARCE Środek DZIEWIĘTNAŚCIE TŚEŚI PRZEDŚ DWADZIEŚCIA JAKIŚ SZEŚĆSET SZEŚĆSE Świętokrzyskie DZIESIĘCIOŚ ŹEWJEŚNASĆO PĚŚO TŚO TŚINASĆO SIEDMIOŚ OLŚN Śruba NADŚRODZI PYTAŚ WŁAŚNIE CZTERNAŚCIE Świat TRZYNAŚCIE CAŁOŚ Śmiech NAJŚ Śliwka JAKOŚ Śmierć PRZEŚ Śniadanie ROZŚ NIEODŚ ŹASEŚO ZAŚ ROZEŚ NIEWYŚ NAJOBŚ PĚŚŹASET NIEPRZEŚ NIEROZŚ PĚŚNASĆO DZIŚ NIEDOŚ PODŚ Ścinawa DWANAŚCIE Ślepota JEDENAŚCIE PŚECEJ Ślad KTOŚ ŚWIATŁOW CZTERDZIEŚCI TŚEŚA JAKAŚ KIMŚ  
+  
 === GLYPH Ŝ (U+015C | LATIN CAPITAL LETTER S WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ş (U+015E | LATIN CAPITAL LETTER S WITH CEDILLA | 152 words) ===  
-ŞUNUN BIRŞEYI ŞANZDEHEMÎN Şunların Şapka Şase HEŞTÊYEM OLMUŞDUR Şeker BEŞEKE QARŞI ŞEŞ ONBAŞI ŞIRKETI ŞÊST GƏLMIŞDI Şeyden BOŞUNA BAŞKANLIĞI BAŞKASI Şube Şêst Şazde BAŞKENTI Şoför ŞASE BEŞINCI Şêstem Şeşem Şunun ŞÖYLE BAŞKASINDA BŞTBP Şöyle ŞUBE ŞAYET ACEŞTI ÇAVUŞ BAŞKASINA DEĞIŞIKLIĞE BINBAŞI NIŞTE Şuracıkta BEŞ BAŞKENTIDIR Şişe HEŞT Şimdi HEŞTÊYEMÎN ŞANZDEHEM ŞEŞEM ŞEŞEMÎN Şanzdehemîn IŞTE ŞURACIK Ştiu YAXŞI Şti XWIŞKEKE ŞAPTE Şunları ŞUNLARI Şirketi BALKÊŞ ŞUNA ÇVŞ BAŞÇAVUŞ Şuracık ŞEY EDILMIŞDIR Şundan Şubat Şəkil Şənbə Şey BÇVŞ VOŞTRI ŞEYI Şehir Şunlar Şurası BAŞKASINDAN ŞEYDEN NAŞI ÇEŞITLI BIRŞEY ŞTIU ŞURA NOŞTRI Şunda Şeşemîn Şunu Şuncacık YETMIŞINCI AŞADAR ALTMIŞINCI ŞÊSTEMÎN Şeş BAŞKASINI EŞTI UÇUŞU Şuna ACEŞTIA ŞEYLER PÊŞBAZIYA Şanzdehem Şayet ŞUNDAN Şeyler ŞUNLARIN HƏMIŞƏ BAŞKA ŞÊSTEM ŞUNLAR PÊŞEROJÊ Şêstemîn HEŞTEM HOŞ REWŞA ŞURASI ŞTI ŞAZDE TOTUŞI Şeyi ŞUNDA ŞIMDI Şəkillərin DEŞI BŞK YERLƏŞDIRILMIŞ TIŞT ŞUNCACIK HEŞTÊ BAŞTABIP GEŞEDANA KEŞKE YETMIŞ Şapte Şura KARŞIN ŞUNU BAŞKASININ ŞURACIKTA ÜSTÇAVUŞ ALTMIŞ HEŞTEMÎN Şuňa MIRŞEY Şekil Şarkı Şemsiye ĂŞTIA
-
+ŞUNUN BIRŞEYI ŞANZDEHEMÎN Şunların Şapka Şase HEŞTÊYEM OLMUŞDUR Şeker BEŞEKE QARŞI ŞEŞ ONBAŞI ŞIRKETI ŞÊST GƏLMIŞDI Şeyden BOŞUNA BAŞKANLIĞI BAŞKASI Şube Şêst Şazde BAŞKENTI Şoför ŞASE BEŞINCI Şêstem Şeşem Şunun ŞÖYLE BAŞKASINDA BŞTBP Şöyle ŞUBE ŞAYET ACEŞTI ÇAVUŞ BAŞKASINA DEĞIŞIKLIĞE BINBAŞI NIŞTE Şuracıkta BEŞ BAŞKENTIDIR Şişe HEŞT Şimdi HEŞTÊYEMÎN ŞANZDEHEM ŞEŞEM ŞEŞEMÎN Şanzdehemîn IŞTE ŞURACIK Ştiu YAXŞI Şti XWIŞKEKE ŞAPTE Şunları ŞUNLARI Şirketi BALKÊŞ ŞUNA ÇVŞ BAŞÇAVUŞ Şuracık ŞEY EDILMIŞDIR Şundan Şubat Şəkil Şənbə Şey BÇVŞ VOŞTRI ŞEYI Şehir Şunlar Şurası BAŞKASINDAN ŞEYDEN NAŞI ÇEŞITLI BIRŞEY ŞTIU ŞURA NOŞTRI Şunda Şeşemîn Şunu Şuncacık YETMIŞINCI AŞADAR ALTMIŞINCI ŞÊSTEMÎN Şeş BAŞKASINI EŞTI UÇUŞU Şuna ACEŞTIA ŞEYLER PÊŞBAZIYA Şanzdehem Şayet ŞUNDAN Şeyler ŞUNLARIN HƏMIŞƏ BAŞKA ŞÊSTEM ŞUNLAR PÊŞEROJÊ Şêstemîn HEŞTEM HOŞ REWŞA ŞURASI ŞTI ŞAZDE TOTUŞI Şeyi ŞUNDA ŞIMDI Şəkillərin DEŞI BŞK YERLƏŞDIRILMIŞ TIŞT ŞUNCACIK HEŞTÊ BAŞTABIP GEŞEDANA KEŞKE YETMIŞ Şapte Şura KARŞIN ŞUNU BAŞKASININ ŞURACIKTA ÜSTÇAVUŞ ALTMIŞ HEŞTEMÎN Şuňa MIRŞEY Şekil Şarkı Şemsiye ĂŞTIA  
+  
 === GLYPH Š (U+0160 | LATIN CAPITAL LETTER S WITH CARON | 300 words) ===  
-APŠPA ŠESTDESETEMU Štvor ŠĚSTA TRISDEŠIMT DEŠIMTIMIS ŠIEDVI IEKŠPUS ŠEŠIASDEŠIMTIMI ŠITAJAI VIRŠUM Šitam ŠESTEMU ŠVEDSKO Štirnajstima Šeste TRISDEŠIMTOSE ŠESŤ ĪKŠĶĒ Šklbn SAŠM AŠTUONETUI PIEŠPR AVŠAK DEŠIMTYSE Šiųdviejų MEHIŠKO ŠITAIS APŠN AŠTUONIASDEŠIMTAIS ŠITIEDVI RUŠ Štiridesetima EKŠVĒ SEPTYNIASDEŠIMTU UGŠSTI NAZVYŠ ŠESTDESETEM MŪSIŠKIAM ŠEŠIASDEŠIMTYS ŠKRTN ŠITOKIAME AŠTUONIOLIKAI TRISDEŠIMTAI IEŠPR Šiems ILŠMĀ ĒKŠĶĒ ŅŠANA PENKIŠIMTIEMS TAVIŠKĮ ĀRŠŅO AŠTUONERIŲ SAŠT ŠEŠIOLIKTAM SAVIŠKIS EKŠĶI Šitokį ŠEŠIOLIKTOMS ŠGANS Šestimi GRŠ INŠP Šešiasdešimtiems ANGLEŠKI ŠTVERA Šiosiose ŠEŠETAI DEŠIMTA ŠEŠETUS KETURIASDEŠIMTIMIS PĀRŠP SAVIŠKIAM ŠIOKIO ŠEŠERI Šešioliktas DEŠIMTIMI ENKŠA Šitoks ŠEŠIS JŪSIŠKĖS Šiedviems TRISDEŠIMTĄ IŠVIS SEPTYNIASDEŠIMTAME IZŠV ŠEŠIEMS PENKIŠIMTUS AŠTUONIOLIKTA VIRŠ PENKIASDEŠIMTAS UZŠĶ PĀRŠĻ ATŠĻ ŠITIEDVIEM NOŠN AŠTUONETAS PENKIASDEŠIMTU AŠTUONIOSE ŠIOSE Štirideseto KETURIASDEŠIMTI ELPŠO Šestdeseto Štirideseti ŠIMTAI Šiokiu TRISDEŠIMTIMI ĀKŠĶU ŠESTDESETIH IEŠN ŠIOSIOSE ŠTVRŤR Šestdesete VAŠIM ŠIA URKŠĶO ŠDAMIES KAUKŠT EKSŠPR ŠIOSIOS NOŠM KETURIASDEŠIMTIMI AŠTUONIASDEŠIMTIS IZŠĶĪ TRISDEŠIMTYJE NAJAŠ MŪSIŠKĖMS ŠKVRČ SAŠP AŠTUONIASDEŠIMTI Šitokias AŠTUONIASDEŠIMTĄ RNAVŠ ŠTRNG DEŠIMTI Šitiesiems NAŠI ATŠĻI Šalj ŠTAI ŠITOKS TRISDEŠIMTAS Šdama ĀRŠĶI ŠTIRIH IKŠĶU Šįjį EKSŠŅ UNKŠĶI KETURIASDEŠIMTOSE AŠTUONIOLIKOJE AŠTUONIASDEŠIMTŲ ŠIAIS Šitom Šved ATŠM AŠTUONIASDEŠIMČIŲ AŠTUONIUOSE Ššana DEVYNIASDEŠIMTA EKŠGĀ ĒRBŠU KETURIASDEŠIMTYJE APŠŅU ŠEŠTAME ŠEŠTAM AŠTUONETU Šešetas ŠESTIMI Šestnajstemu VŠANĀS ŠITIEJI Šešiasdešimtyse Šěsćdźesat Šiedviejų ŠITOJOJE Šiedviem PIEŠN MANIŠKIAME IZŠĻ URGŠU VYŠŠ ŠVIC UZŠTA KETURIASDEŠIMTIES Štyridsať UGŠSTĀ SAVIŠKE Šiajame ŠESTI IŠBRŪ Šešetai Šiame UZŠT ŠKRAB PĀRŠV Šmrdk ŠTEV AŠTUONIOLIKTUOSE Šis DUŠIMTAS MŪSIŠKIAIS ŠIEDVIEJUOSE TRISDEŠIMČIA SEPTYNIASDEŠIMTA DVIDEŠIMTI ULGŠA PENKIASDEŠIMTI ŠĚSTY ŠESŤDESIAT AŠTUNTA Šešiasdešimčių ŠESTE AŠTUONIOLIKTOJE PRIEKŠ JOŠ BROŠ PIEŠĻ SEPTYNIASDEŠIMTIMS EKSŠL VISŠR DŠANĀS ILKŠO DEVYNIASDEŠIMTU ŠEŠIASDEŠIMTIES POŠTA TRISDEŠIMTOS ŠTYRI Štirinajst ŠEDESÁT Šituose UZŠĶI AŠTUONIASDEŠIMTIES AIZŠK ŠTUDO KETURIASDEŠIMTOJE ČŠANA TRISDEŠIMTOJE DEVYNIASDEŠIMTO VISŠĶ ĀRŠRO DEŠIMTOMIS ŠEŠIOLIKTA AKŠĶE UZŠĻ ĎALŠIEHO ŠTYRIDSAŤ DEŠIMTOS Šestdesetemu IRKŠO ŠEŠIASDEŠIMČIAI ATŠŅO Šimtų IEŠK Šešiasdešimtam SEPTYNIASDEŠIMTIMIS ŠEST ŠEŠTUOSE ĒRŠĻO ŠPLIECH Štala ŠESTNAJSTEGA Šestdeseti AŠTUONIOLIKTU ŠTWÓRTE ŠTEVIL FŠANĀS ŠIOKIAM ŠĚSĆDŹESAT ŠITOKIAM Šioms NEŠL ŠITAS DEVYNIASDEŠIMČIŲ KETURIASDEŠIMTAS Šitą ŠITOKIOMIS ENSŠĶI PENKIŠIMTŲ Šiedviejose EŠTÍH ŠTIRJE Šešioliktoje Šitais URKŠO VISŠN VISŠŅ Štirnajstim ŠVED ŠEŠIOLIKTOJE VAŠÍM UZŠĻA AĻĶŠPA NOŠŅ UKŠĶE CŠANA DEŠIMTĮ AŠTUONIASDEŠIMČIAI ATŠPR
-
+APŠPA ŠESTDESETEMU Štvor ŠĚSTA TRISDEŠIMT DEŠIMTIMIS ŠIEDVI IEKŠPUS ŠEŠIASDEŠIMTIMI ŠITAJAI VIRŠUM Šitam ŠESTEMU ŠVEDSKO Štirnajstima Šeste TRISDEŠIMTOSE ŠESŤ ĪKŠĶĒ Šklbn SAŠM AŠTUONETUI PIEŠPR AVŠAK DEŠIMTYSE Šiųdviejų MEHIŠKO ŠITAIS APŠN AŠTUONIASDEŠIMTAIS ŠITIEDVI RUŠ Štiridesetima EKŠVĒ SEPTYNIASDEŠIMTU UGŠSTI NAZVYŠ ŠESTDESETEM MŪSIŠKIAM ŠEŠIASDEŠIMTYS ŠKRTN ŠITOKIAME AŠTUONIOLIKAI TRISDEŠIMTAI IEŠPR Šiems ILŠMĀ ĒKŠĶĒ ŅŠANA PENKIŠIMTIEMS TAVIŠKĮ ĀRŠŅO AŠTUONERIŲ SAŠT ŠEŠIOLIKTAM SAVIŠKIS EKŠĶI Šitokį ŠEŠIOLIKTOMS ŠGANS Šestimi GRŠ INŠP Šešiasdešimtiems ANGLEŠKI ŠTVERA Šiosiose ŠEŠETAI DEŠIMTA ŠEŠETUS KETURIASDEŠIMTIMIS PĀRŠP SAVIŠKIAM ŠIOKIO ŠEŠERI Šešioliktas DEŠIMTIMI ENKŠA Šitoks ŠEŠIS JŪSIŠKĖS Šiedviems TRISDEŠIMTĄ IŠVIS SEPTYNIASDEŠIMTAME IZŠV ŠEŠIEMS PENKIŠIMTUS AŠTUONIOLIKTA VIRŠ PENKIASDEŠIMTAS UZŠĶ PĀRŠĻ ATŠĻ ŠITIEDVIEM NOŠN AŠTUONETAS PENKIASDEŠIMTU AŠTUONIOSE ŠIOSE Štirideseto KETURIASDEŠIMTI ELPŠO Šestdeseto Štirideseti ŠIMTAI Šiokiu TRISDEŠIMTIMI ĀKŠĶU ŠESTDESETIH IEŠN ŠIOSIOSE ŠTVRŤR Šestdesete VAŠIM ŠIA URKŠĶO ŠDAMIES KAUKŠT EKSŠPR ŠIOSIOS NOŠM KETURIASDEŠIMTIMI AŠTUONIASDEŠIMTIS IZŠĶĪ TRISDEŠIMTYJE NAJAŠ MŪSIŠKĖMS ŠKVRČ SAŠP AŠTUONIASDEŠIMTI Šitokias AŠTUONIASDEŠIMTĄ RNAVŠ ŠTRNG DEŠIMTI Šitiesiems NAŠI ATŠĻI Šalj ŠTAI ŠITOKS TRISDEŠIMTAS Šdama ĀRŠĶI ŠTIRIH IKŠĶU Šįjį EKSŠŅ UNKŠĶI KETURIASDEŠIMTOSE AŠTUONIOLIKOJE AŠTUONIASDEŠIMTŲ ŠIAIS Šitom Šved ATŠM AŠTUONIASDEŠIMČIŲ AŠTUONIUOSE Ššana DEVYNIASDEŠIMTA EKŠGĀ ĒRBŠU KETURIASDEŠIMTYJE APŠŅU ŠEŠTAME ŠEŠTAM AŠTUONETU Šešetas ŠESTIMI Šestnajstemu VŠANĀS ŠITIEJI Šešiasdešimtyse Šěsćdźesat Šiedviejų ŠITOJOJE Šiedviem PIEŠN MANIŠKIAME IZŠĻ URGŠU VYŠŠ ŠVIC UZŠTA KETURIASDEŠIMTIES Štyridsať UGŠSTĀ SAVIŠKE Šiajame ŠESTI IŠBRŪ Šešetai Šiame UZŠT ŠKRAB PĀRŠV Šmrdk ŠTEV AŠTUONIOLIKTUOSE Šis DUŠIMTAS MŪSIŠKIAIS ŠIEDVIEJUOSE TRISDEŠIMČIA SEPTYNIASDEŠIMTA DVIDEŠIMTI ULGŠA PENKIASDEŠIMTI ŠĚSTY ŠESŤDESIAT AŠTUNTA Šešiasdešimčių ŠESTE AŠTUONIOLIKTOJE PRIEKŠ JOŠ BROŠ PIEŠĻ SEPTYNIASDEŠIMTIMS EKSŠL VISŠR DŠANĀS ILKŠO DEVYNIASDEŠIMTU ŠEŠIASDEŠIMTIES POŠTA TRISDEŠIMTOS ŠTYRI Štirinajst ŠEDESÁT Šituose UZŠĶI AŠTUONIASDEŠIMTIES AIZŠK ŠTUDO KETURIASDEŠIMTOJE ČŠANA TRISDEŠIMTOJE DEVYNIASDEŠIMTO VISŠĶ ĀRŠRO DEŠIMTOMIS ŠEŠIOLIKTA AKŠĶE UZŠĻ ĎALŠIEHO ŠTYRIDSAŤ DEŠIMTOS Šestdesetemu IRKŠO ŠEŠIASDEŠIMČIAI ATŠŅO Šimtų IEŠK Šešiasdešimtam SEPTYNIASDEŠIMTIMIS ŠEST ŠEŠTUOSE ĒRŠĻO ŠPLIECH Štala ŠESTNAJSTEGA Šestdeseti AŠTUONIOLIKTU ŠTWÓRTE ŠTEVIL FŠANĀS ŠIOKIAM ŠĚSĆDŹESAT ŠITOKIAM Šioms NEŠL ŠITAS DEVYNIASDEŠIMČIŲ KETURIASDEŠIMTAS Šitą ŠITOKIOMIS ENSŠĶI PENKIŠIMTŲ Šiedviejose EŠTÍH ŠTIRJE Šešioliktoje Šitais URKŠO VISŠN VISŠŅ Štirnajstim ŠVED ŠEŠIOLIKTOJE VAŠÍM UZŠĻA AĻĶŠPA NOŠŅ UKŠĶE CŠANA DEŠIMTĮ AŠTUONIASDEŠIMČIAI ATŠPR  
+  
 === GLYPH Ș (U+0218 | LATIN CAPITAL LETTER S WITH COMMA BELOW | 66 words) ===  
-Șiret AȘADAR ȘAIZECEA ȘAISPREZECELEA Știu Șaptea ȘASELEA Șoarece ȘAPTE ȘAPTEA Știre Șaisprezece Șasea VOȘTRI ȘAPTEZECEA ȘASE ȘAPTESPREZECE ACELAȘI Șaptezeci ȘAIZECILEA ȘAISPREZECEA Șosea NIȘTE Șaptesprezecelea ȘAMD Șapte PLĂNUIEȘTE NOȘTRI Șaizecilea ȘAPTELEA ȘTIU PREȘEDINTELE PREȘ Șamd ȘAPTESPREZECEA Șaisprezecea ȘASEA Șaizecea Șină ȘAISPREZECE Șaptelea Șaselea Șaptesprezecea Șef Șaisprezecelea Șase ENȘPEMII DEȘI Șaptezecea ȘAPTESPREZECELEA ACEEAȘI Șarpe Șes ĂȘTIA Știință Școală Șaptezecilea Șaptesprezece ENȘPEMIA ORAȘ ȘAPTEZECILEA EȘTI TOTUȘI Șaizeci ȘAPTEZECI ȘAIZECI
-
+Șiret AȘADAR ȘAIZECEA ȘAISPREZECELEA Știu Șaptea ȘASELEA Șoarece ȘAPTE ȘAPTEA Știre Șaisprezece Șasea VOȘTRI ȘAPTEZECEA ȘASE ȘAPTESPREZECE ACELAȘI Șaptezeci ȘAIZECILEA ȘAISPREZECEA Șosea NIȘTE Șaptesprezecelea ȘAMD Șapte PLĂNUIEȘTE NOȘTRI Șaizecilea ȘAPTELEA ȘTIU PREȘEDINTELE PREȘ Șamd ȘAPTESPREZECEA Șaisprezecea ȘASEA Șaizecea Șină ȘAISPREZECE Șaptelea Șaselea Șaptesprezecea Șef Șaisprezecelea Șase ENȘPEMII DEȘI Șaptezecea ȘAPTESPREZECELEA ACEEAȘI Șarpe Șes ĂȘTIA Știință Școală Șaptezecilea Șaptesprezece ENȘPEMIA ORAȘ ȘAPTEZECILEA EȘTI TOTUȘI Șaizeci ȘAPTEZECI ȘAIZECI  
+  
 === GLYPH Ṡ (U+1E60 | LATIN CAPITAL LETTER S WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṣ (U+1E62 | LATIN CAPITAL LETTER S WITH DOT BELOW | 2 words) ===  
-Ṣùgbọ ṢÙGBỌ
-
+Ṣùgbọ ṢÙGBỌ  
+  
 === GLYPH Ṥ (U+1E64 | LATIN CAPITAL LETTER S WITH ACUTE AND DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṧ (U+1E66 | LATIN CAPITAL LETTER S WITH CARON AND DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṩ (U+1E68 | LATIN CAPITAL LETTER S WITH DOT BELOW AND DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ś (U+015B | LATIN SMALL LETTER S WITH ACUTE | 281 words) ===  
-Pśiłoga Dziś pěśźaset Czternaście szesnaście odeś Pśiwzeło Pěśo Najobś dwanaście ponadś obeś jakichś Niedoś pieśń Wieloś pytaś nieś zadośću Lěśe ślub sześci podś świeży pietnaście czternaście Ośmio Olśn rozś Prześ ślepota sobuźěłaśeŕ śniadanie jakoś Dziewiętnaście Jeść pierścień Dość Upoś Gdzieś tśeśe tśeśa Głośny ponaś głośny Obeś pěśnasćo światłow gęś Nieprzedś dziś tśeśi Pěśźaset Tśi nadśrodz Sześćs Ośmioś całoś siedemnaście Źewjeśźaset Ponaś Września Pěś Podś świat trzydzieści pśinoskow Prędkość ktoś niewyś Ośmi Gęś sześcioś pięcioś Tśeśa Jaśniejszy Sześć Dziewięcioś lěśe Tśiźasća Jakoś tśinasćo podeś nieoś Najś Cześć Pietnaście jakiś Zadośću prześ Nieodś Źewjeś Jakaś nadśrodzi jeśli święto Tśinasćo jeść nieprzedś niedoś pśecej Podśród źewjeśnasćo Szcześćdziesiąt sześcio Pśinoskow najobś Siedmioś Tśo Sześc dość dziewiętnaście Rozś Najdoś Podśró dwieście Sobuźěłaśeŕ pěś Jeśli niepodś Nieobś Jakichś Trzydzieści Najoś Najodś Zapustowaś zapustowaś Pięcioś Czterdzieści baśń Osiemnaście nadeś spoś Nieoś spożyłeś Jakiś Spoś nadśro pśimjeł Baśń dwadzieścia Nadśro Ktoś śnieg najś źewjeś ściana gdzieś Całoś Wśród olśn Pśewóźowarce Nieś nadśrodziem Spożyłeś środek Siedemnaście sześćse nieobś Nadeś Ponadś cześć Właśnie środa Źewjeśnasćo najoś łosoś przedś jakaś zadość Sześćset siedmioś źaseśo Nadśrodzie część Przedś nadśrodzie Niewyś świeca źaseś tśi przyś wieloś Niepoś Dwanaście Nadśrodzi Odeś Dwieście nadś pěśo czteroś dziesięcioś osiemnaście Trzynaście Źaseśo coś tśo tśiźasća trzynaście Dziesięcioś pśewóźowarce ośmioś Pierścień szcześćdziesiąt Tśeśi kimś nierozś znieś najodś śmierć świa podśró śruba Sześcio upoś najdoś czterdzieści śliwka Czteroś Zaś Nadś Znieś Sześćse ośmio Nierozś sześćs Jedenaście Napoś treści wśród śmiech niepoś nieprześ Pěśnasćo śródr nieodś Pieśń Wopśimjeśe Łosoś Podeś Przyś ośmi dziewięcioś śród Treści Dwadzieścia Szesnaście Źaseś prędkość źewjeśźaset sześc Kimś Pśimjeł sześćset Sześcioś pśiwzeło Zadość jedenaście ślad źewjeśo Tśeśe właśnie Sześci zaś Pytaś Pśecej Roześ września roześ Nadśrodz Coś Nadśrodziem napoś podśród jaśniejszy Nieprześ Źewjeśo Część światło sześć Niepodś
-
+Pśiłoga Dziś pěśźaset Czternaście szesnaście odeś Pśiwzeło Pěśo Najobś dwanaście ponadś obeś jakichś Niedoś pieśń Wieloś pytaś nieś zadośću Lěśe ślub sześci podś świeży pietnaście czternaście Ośmio Olśn rozś Prześ ślepota sobuźěłaśeŕ śniadanie jakoś Dziewiętnaście Jeść pierścień Dość Upoś Gdzieś tśeśe tśeśa Głośny ponaś głośny Obeś pěśnasćo światłow gęś Nieprzedś dziś tśeśi Pěśźaset Tśi nadśrodz Sześćs Ośmioś całoś siedemnaście Źewjeśźaset Ponaś Września Pěś Podś świat trzydzieści pśinoskow Prędkość ktoś niewyś Ośmi Gęś sześcioś pięcioś Tśeśa Jaśniejszy Sześć Dziewięcioś lěśe Tśiźasća Jakoś tśinasćo podeś nieoś Najś Cześć Pietnaście jakiś Zadośću prześ Nieodś Źewjeś Jakaś nadśrodzi jeśli święto Tśinasćo jeść nieprzedś niedoś pśecej Podśród źewjeśnasćo Szcześćdziesiąt sześcio Pśinoskow najobś Siedmioś Tśo Sześc dość dziewiętnaście Rozś Najdoś Podśró dwieście Sobuźěłaśeŕ pěś Jeśli niepodś Nieobś Jakichś Trzydzieści Najoś Najodś Zapustowaś zapustowaś Pięcioś Czterdzieści baśń Osiemnaście nadeś spoś Nieoś spożyłeś Jakiś Spoś nadśro pśimjeł Baśń dwadzieścia Nadśro Ktoś śnieg najś źewjeś ściana gdzieś Całoś Wśród olśn Pśewóźowarce Nieś nadśrodziem Spożyłeś środek Siedemnaście sześćse nieobś Nadeś Ponadś cześć Właśnie środa Źewjeśnasćo najoś łosoś przedś jakaś zadość Sześćset siedmioś źaseśo Nadśrodzie część Przedś nadśrodzie Niewyś świeca źaseś tśi przyś wieloś Niepoś Dwanaście Nadśrodzi Odeś Dwieście nadś pěśo czteroś dziesięcioś osiemnaście Trzynaście Źaseśo coś tśo tśiźasća trzynaście Dziesięcioś pśewóźowarce ośmioś Pierścień szcześćdziesiąt Tśeśi kimś nierozś znieś najodś śmierć świa podśró śruba Sześcio upoś najdoś czterdzieści śliwka Czteroś Zaś Nadś Znieś Sześćse ośmio Nierozś sześćs Jedenaście Napoś treści wśród śmiech niepoś nieprześ Pěśnasćo śródr nieodś Pieśń Wopśimjeśe Łosoś Podeś Przyś ośmi dziewięcioś śród Treści Dwadzieścia Szesnaście Źaseś prędkość źewjeśźaset sześc Kimś Pśimjeł sześćset Sześcioś pśiwzeło Zadość jedenaście ślad źewjeśo Tśeśe właśnie Sześci zaś Pytaś Pśecej Roześ września roześ Nadśrodz Coś Nadśrodziem napoś podśród jaśniejszy Nieprześ Źewjeśo Część światło sześć Niepodś  
+  
 === GLYPH ŝ (U+015D | LATIN SMALL LETTER S WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ş (U+015F | LATIN SMALL LETTER S WITH CEDILLA | 237 words) ===  
-aceşti Başkasını şazde şişe şunun şeşem ăştia Başçavuş yerləşdirilmiş bşk başkasına şunları şunda Nişte Dış şarkı Xiştekan taş Heşt Tişrînî pêşerojê yaxşı şunu şey deşi Peşgotin Diş çərşənbə Onbaşı Kış şuracıkta Şeş başka bçvş Tişt eşti şêstemîn keşke çvş başkanlığı Aşadar Çeşitli şöyle Eşti Pêşekî Şeşem Yaxşı Goşmaça Altmışıncı Baştabip başkası Karşın Şeşemîn başkasının Balkêş Başkasına Qarşı şti Başkenti şura kış ştiu şeker bştbp voştri Beşiktaş Baş başkasında Heştemîn şeyden geşedana Beşeke Bçvş çavuş Deşi naşi Çərşənbə Çavuş aşadar üstçavuş Aceşti gəlmişdi onbaşı Çeşmeler Akşam çeşit Başkanlığı Sözbaşy Olmuşdur axşamı şêst şunların İlişik heşt değişikliğe olmuşdur beşinci balkêş yetmiş şirketi Çeşme heştêyem mirşey baş şuncacık Taş Yetmiş hoş şanzdehemîn həmişə Beşî Aceştia Beş diş heştêyemîn uçuşu heştemîn Heştem yaş şundan noştri Ăştia şuňa Heştêyem Axşamı Xwişkeke Beşinci qarşı başkenti Kuş Değişikliğe şase Hoş Heştêyemîn şapka Başkasından şuna Bêşa Yetmişinci şoför şimdi Çvş Başkası şanzdehem altmış şuracık şêstem boşuna Yaş heştê şemsiye başçavuş şehir Binbaşı altmışıncı birşey Üstçavuş şurası çağdaş aceştia başkentidir başkasını Gəlmişdi kuş Birşeyi beş yeşil Çalışma Başkasında Altmış Paşîn Həmişə Başkentidir Pêşerojê şapte Başka Voştri şube akşam başkasından edilmişdir tişt Totuşi Naşi totuşi Heştê Yerləşdirilmiş pêşbaziya şeyi Perşembe Uçuşu rewşa xwişkeke şeşemîn Boşuna işte Başkasının şənbə Üçvş Mirşey karşın Çağdaş Pêşbaziya yetmişinci Geşedana çarşı şeş Bştbp Pêşîn Arş Xiştey Işık Keşke Şişe Edilmişdir ışık şayet heştem şunlar Çarşamba Paşko Birşey baştabip binbaşı Işte nişte beşeke şeyler birşeyi dış Çarşı Noştri Bşk Rewşa Çeşit çeşitli Yeşil
-
+aceşti Başkasını şazde şişe şunun şeşem ăştia Başçavuş yerləşdirilmiş bşk başkasına şunları şunda Nişte Dış şarkı Xiştekan taş Heşt Tişrînî pêşerojê yaxşı şunu şey deşi Peşgotin Diş çərşənbə Onbaşı Kış şuracıkta Şeş başka bçvş Tişt eşti şêstemîn keşke çvş başkanlığı Aşadar Çeşitli şöyle Eşti Pêşekî Şeşem Yaxşı Goşmaça Altmışıncı Baştabip başkası Karşın Şeşemîn başkasının Balkêş Başkasına Qarşı şti Başkenti şura kış ştiu şeker bştbp voştri Beşiktaş Baş başkasında Heştemîn şeyden geşedana Beşeke Bçvş çavuş Deşi naşi Çərşənbə Çavuş aşadar üstçavuş Aceşti gəlmişdi onbaşı Çeşmeler Akşam çeşit Başkanlığı Sözbaşy Olmuşdur axşamı şêst şunların İlişik heşt değişikliğe olmuşdur beşinci balkêş yetmiş şirketi Çeşme heştêyem mirşey baş şuncacık Taş Yetmiş hoş şanzdehemîn həmişə Beşî Aceştia Beş diş heştêyemîn uçuşu heştemîn Heştem yaş şundan noştri Ăştia şuňa Heştêyem Axşamı Xwişkeke Beşinci qarşı başkenti Kuş Değişikliğe şase Hoş Heştêyemîn şapka Başkasından şuna Bêşa Yetmişinci şoför şimdi Çvş Başkası şanzdehem altmış şuracık şêstem boşuna Yaş heştê şemsiye başçavuş şehir Binbaşı altmışıncı birşey Üstçavuş şurası çağdaş aceştia başkentidir başkasını Gəlmişdi kuş Birşeyi beş yeşil Çalışma Başkasında Altmış Paşîn Həmişə Başkentidir Pêşerojê şapte Başka Voştri şube akşam başkasından edilmişdir tişt Totuşi Naşi totuşi Heştê Yerləşdirilmiş pêşbaziya şeyi Perşembe Uçuşu rewşa xwişkeke şeşemîn Boşuna işte Başkasının şənbə Üçvş Mirşey karşın Çağdaş Pêşbaziya yetmişinci Geşedana çarşı şeş Bştbp Pêşîn Arş Xiştey Işık Keşke Şişe Edilmişdir ışık şayet heştem şunlar Çarşamba Paşko Birşey baştabip binbaşı Işte nişte beşeke şeyler birşeyi dış Çarşı Noştri Bşk Rewşa Çeşit çeşitli Yeşil  
+  
 === GLYPH š (U+0161 | LATIN SMALL LETTER S WITH CARON | 300 words) ===  
-Dešimtas aštuonioliktam Penkiasdešimto straš septyniasdešimtų Nešv penkišimtoms Ugšma Maniškiais štwórta Šešiasdešimtų Āršņo nešt Inšķi pāršļ apšķē šiųjų pošv iešņ dvidešimtose uzšl dvidešimtiems unkšķo Akšķi ērpšu Devyniasdešimtimi irkšo smršť Apšņo keturiasdešimtį Septyniasdešimt ģšanās jūsiškėmis uzšķi penkiasdešimtoms Atšta Ensšķi Slabš šešerius Všetka nešn šah devyniasdešimtomis dešimtis Došp Paukšt Taviškiais dvidešimtimis Izšķo ikšķē šešetui Sašm taviškėms Ulšņu dešimčiai Urbšu Obrašč Išbrū nešl Izšļi Keturiasdešimtu alkšu Kovše šitos Izšļā Maniškėmis aštunta mšanās Ekška Āršļi Kšgal šedesát našk Šeštas ņšanās šieji Ekšķē Apšpa Dvidešimtimi Ekšte Atšv obešć īdzši ekšla Aizšņ Izšpr aštuoniolikta Avšak bezšp Jūsiškiam sšana Šešiasdešimtai šiosiose števil trisdešimtys Aštuntai šěste Arkšu Aštuonetais umšzi neštetimi šiedu Atšķo štirimi Maniškio irpšu ukšķē šiokias Eksšļ Hrvaško keturiasdešimtai Razbašur mūsiškė šiokiose apšta būšu elpšo Akšķu atšv Devyniasdešimtose Další Aštuoniasdešimtiems Prišli taviškiuose Penkiasdešimtas šiokį pisarniško šešeriems aštuoneto Apšma uspeš Šešeriems Dušimtomis Subaš Trisdešimtą Taviškį štirnajstem Maniške dešimtims aštuoniasdešimt Jūsiškio penkišimtos augšpus jūsiškės Saviškiu Ūkšķi Atšķa Ilbšu Aštuoniasdešimtuose Saviške penkiasdešimto štiridesete nešp šiokiuose Devyniasdešimtą elpšu ilšmā dvidešimtus ugšte Ekšda Visšl Trisdešimtus Enkšu Apšķē Ugšde Našym Maniškiu saviškei Keturiasdešimtyse Aštuoniasdešimtį apšķe Jūsiškėmis ekšsē šestnajsti Uspeš Kaukšt dešimtimis Penkiasdešimtu ďalším Irgšu šestdesetemu Atšn trisdešimtų visšr Ukšķi keturiasdešimtos Jšanās vaš štyrceći Irpša iešl Āršķe Vyšš aštuntais aštuoniasdešimties penkiasdešimtoje Uzšļ pašv Aškri inšķi pāršn Uzšma atšķē šalj aštuonis nešteth Keturiasdešimtimis Ērpša Apšņa ekšķo īkšņa Poštov Visšk prišlo aštuoniasdešimtiems Mimoš uzšt uzšķo Nešļ šliap Umšvi Mšanās Šešioms Aštuonioliktas štirnajstemu Pašn Saviškis Šeštose šeštoje Aštuoniasdešimtais eksšv Ekšni Izšņo Ģšana pusdešimtos aštuoniasdešimtims šešetus šio keturiasdešimčia ďalšiu ālštā Penkišimtomis apšķi štyli žšana keturiasdešimtais Ākšķu Ērkšķi aļķšpa Prišla paukšt uzšmī mūsiškėms Keturiasdešimtas Septyniasdešimtas šešioliktiems dušimtais šeštu maniškiais āršķē dešimčia Septyniasdešimto Šešioliktu Penkiasdešimtimi Mūsiškių Ekšli arkša imšte šestnajstem aštuntiems dnešk Išvis Najaš nšana Penkiasdešimtyje nošl Penkiasdešimtoms pašt Šeštu Aštuonioliktą šešių Mošt iešt šiuos široko Šešta Visšpr Aršļa Aštuonioliktu Apšļi Keturiasdešimta ukšķa Apšķū iekš saviške iekšpus aštuoneriais pāršt atšm Aštuoneriuose
-
+Dešimtas aštuonioliktam Penkiasdešimto straš septyniasdešimtų Nešv penkišimtoms Ugšma Maniškiais štwórta Šešiasdešimtų Āršņo nešt Inšķi pāršļ apšķē šiųjų pošv iešņ dvidešimtose uzšl dvidešimtiems unkšķo Akšķi ērpšu Devyniasdešimtimi irkšo smršť Apšņo keturiasdešimtį Septyniasdešimt ģšanās jūsiškėmis uzšķi penkiasdešimtoms Atšta Ensšķi Slabš šešerius Všetka nešn šah devyniasdešimtomis dešimtis Došp Paukšt Taviškiais dvidešimtimis Izšķo ikšķē šešetui Sašm taviškėms Ulšņu dešimčiai Urbšu Obrašč Išbrū nešl Izšļi Keturiasdešimtu alkšu Kovše šitos Izšļā Maniškėmis aštunta mšanās Ekška Āršļi Kšgal šedesát našk Šeštas ņšanās šieji Ekšķē Apšpa Dvidešimtimi Ekšte Atšv obešć īdzši ekšla Aizšņ Izšpr aštuoniolikta Avšak bezšp Jūsiškiam sšana Šešiasdešimtai šiosiose števil trisdešimtys Aštuntai šěste Arkšu Aštuonetais umšzi neštetimi šiedu Atšķo štirimi Maniškio irpšu ukšķē šiokias Eksšļ Hrvaško keturiasdešimtai Razbašur mūsiškė šiokiose apšta būšu elpšo Akšķu atšv Devyniasdešimtose Další Aštuoniasdešimtiems Prišli taviškiuose Penkiasdešimtas šiokį pisarniško šešeriems aštuoneto Apšma uspeš Šešeriems Dušimtomis Subaš Trisdešimtą Taviškį štirnajstem Maniške dešimtims aštuoniasdešimt Jūsiškio penkišimtos augšpus jūsiškės Saviškiu Ūkšķi Atšķa Ilbšu Aštuoniasdešimtuose Saviške penkiasdešimto štiridesete nešp šiokiuose Devyniasdešimtą elpšu ilšmā dvidešimtus ugšte Ekšda Visšl Trisdešimtus Enkšu Apšķē Ugšde Našym Maniškiu saviškei Keturiasdešimtyse Aštuoniasdešimtį apšķe Jūsiškėmis ekšsē šestnajsti Uspeš Kaukšt dešimtimis Penkiasdešimtu ďalším Irgšu šestdesetemu Atšn trisdešimtų visšr Ukšķi keturiasdešimtos Jšanās vaš štyrceći Irpša iešl Āršķe Vyšš aštuntais aštuoniasdešimties penkiasdešimtoje Uzšļ pašv Aškri inšķi pāršn Uzšma atšķē šalj aštuonis nešteth Keturiasdešimtimis Ērpša Apšņa ekšķo īkšņa Poštov Visšk prišlo aštuoniasdešimtiems Mimoš uzšt uzšķo Nešļ šliap Umšvi Mšanās Šešioms Aštuonioliktas štirnajstemu Pašn Saviškis Šeštose šeštoje Aštuoniasdešimtais eksšv Ekšni Izšņo Ģšana pusdešimtos aštuoniasdešimtims šešetus šio keturiasdešimčia ďalšiu ālštā Penkišimtomis apšķi štyli žšana keturiasdešimtais Ākšķu Ērkšķi aļķšpa Prišla paukšt uzšmī mūsiškėms Keturiasdešimtas Septyniasdešimtas šešioliktiems dušimtais šeštu maniškiais āršķē dešimčia Septyniasdešimto Šešioliktu Penkiasdešimtimi Mūsiškių Ekšli arkša imšte šestnajstem aštuntiems dnešk Išvis Najaš nšana Penkiasdešimtyje nošl Penkiasdešimtoms pašt Šeštu Aštuonioliktą šešių Mošt iešt šiuos široko Šešta Visšpr Aršļa Aštuonioliktu Apšļi Keturiasdešimta ukšķa Apšķū iekš saviške iekšpus aštuoneriais pāršt atšm Aštuoneriuose  
+  
 === GLYPH ș (U+0219 | LATIN SMALL LETTER S WITH COMMA BELOW | 78 words) ===  
-Enșpemii Niște Voștri șaptelea șaisprezecelea Președintele voștri știre niște șiret pește șaptezeci ești știință liniște Roșu șapte același totuși șină enșpemii șaptea Noștri șaisprezece Greșeală școală așadar deși plănuiește șaizeci așa șase șasea președintele Același roșu Totuși știu aceeași preș noștri șaselea Ăștia șoarece șamd șaptesprezece oraș Așa Cămașă ușă șaptesprezecea Așadar Plănuiește mașină șaptezecilea șosea șaptesprezecelea șef șarpe Aceeași șaizecilea șes șaisprezecea Ușă Liniște șaptezecea Mașină Oraș Pește Enșpemia enșpemia cămașă Deși greșeală Ești ăștia Preș șaizecea
-
+Enșpemii Niște Voștri șaptelea șaisprezecelea Președintele voștri știre niște șiret pește șaptezeci ești știință liniște Roșu șapte același totuși șină enșpemii șaptea Noștri șaisprezece Greșeală școală așadar deși plănuiește șaizeci așa șase șasea președintele Același roșu Totuși știu aceeași preș noștri șaselea Ăștia șoarece șamd șaptesprezece oraș Așa Cămașă ușă șaptesprezecea Așadar Plănuiește mașină șaptezecilea șosea șaptesprezecelea șef șarpe Aceeași șaizecilea șes șaisprezecea Ușă Liniște șaptezecea Mașină Oraș Pește Enșpemia enșpemia cămașă Deși greșeală Ești ăștia Preș șaizecea  
+  
 === GLYPH ṡ (U+1E61 | LATIN SMALL LETTER S WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṣ (U+1E63 | LATIN SMALL LETTER S WITH DOT BELOW | 8 words) ===  
-Olúṣẹ laṭlaṣ Laṭlaṣ ṣùgbọ Oríṣìíríṣìí maṛṣ Oṣù Maṛṣ
-
+Olúṣẹ laṭlaṣ Laṭlaṣ ṣùgbọ Oríṣìíríṣìí maṛṣ Oṣù Maṛṣ  
+  
 === GLYPH ṥ (U+1E65 | LATIN SMALL LETTER S WITH ACUTE AND DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṧ (U+1E67 | LATIN SMALL LETTER S WITH CARON AND DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṩ (U+1E69 | LATIN SMALL LETTER S WITH DOT BELOW AND DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ţ (U+0162 | LATIN CAPITAL LETTER T WITH CEDILLA | 17 words) ===  
-FIŢI CÎŢI SUNTEŢI AVEŢI Ţie MULŢI GRAŢIE PUŢIN TOŢI PUŢINĂ ŢIE AŢI CÂŢI PUŢINA ÎŢI SÎNTEŢI MULŢUMESC
-
+FIŢI CÎŢI SUNTEŢI AVEŢI Ţie MULŢI GRAŢIE PUŢIN TOŢI PUŢINĂ ŢIE AŢI CÂŢI PUŢINA ÎŢI SÎNTEŢI MULŢUMESC  
+  
 === GLYPH Ť (U+0164 | LATIN CAPITAL LETTER T WITH CARON | 52 words) ===  
-ŠESTNÁSŤ SŤKRÁT PÄŤDESIAT CHUŤ ŠESŤDESIAT SEDEMNÁSŤ ŠESŤSTO PÄŤ SMRŠŤ DVADSAŤ ŠTVRŤS ŠTYRIDSAŤ NECHŤ OSEMNÁSŤ DEVÄŤDESIAT ŠTVRŤL TĽCŤ ŠTRNÁSŤ OKRESÁVAŤ DESAŤ TRIDSAŤ DEVÄTNÁSŤ ŠTVRŤR PÄŤSTO PREDRAŤ VZŤAŽ TRINÁSŤ MŠŤAN DEVÄŤSTO OSTAŤ KRESŤ JEDENÁSŤ ŠESŤ KLIAŤ MAŤ ŽLUŤOUČKÝ ŠŤAST MUSIEŤ DVANÁSŤ VZŤAH OKRESAŤ PLIESŤ ZVESŤ ŠTVRŤK KLÁSŤ ZODPOVEDNOSŤ MÔCŤ PÄŤIZBO PÄTNÁSŤ DEVÄŤ ŠTVRŤ BYŤ
-
+ŠESTNÁSŤ SŤKRÁT PÄŤDESIAT CHUŤ ŠESŤDESIAT SEDEMNÁSŤ ŠESŤSTO PÄŤ SMRŠŤ DVADSAŤ ŠTVRŤS ŠTYRIDSAŤ NECHŤ OSEMNÁSŤ DEVÄŤDESIAT ŠTVRŤL TĽCŤ ŠTRNÁSŤ OKRESÁVAŤ DESAŤ TRIDSAŤ DEVÄTNÁSŤ ŠTVRŤR PÄŤSTO PREDRAŤ VZŤAŽ TRINÁSŤ MŠŤAN DEVÄŤSTO OSTAŤ KRESŤ JEDENÁSŤ ŠESŤ KLIAŤ MAŤ ŽLUŤOUČKÝ ŠŤAST MUSIEŤ DVANÁSŤ VZŤAH OKRESAŤ PLIESŤ ZVESŤ ŠTVRŤK KLÁSŤ ZODPOVEDNOSŤ MÔCŤ PÄŤIZBO PÄTNÁSŤ DEVÄŤ ŠTVRŤ BYŤ  
+  
 === GLYPH Ț (U+021A | LATIN CAPITAL LETTER T WITH COMMA BELOW | 31 words) ===  
-Țesătură ÎȚI TOȚI ETANȚ FIȚI AȚI Țel OTAȚI ȚIE GRAȚIE Țintă INȚII BȚINE Țăran Țipăt Țânțar SÎNTEȚI Ție CÎȚI AVEȚI CÂȚI LARAȚI Țară VEȚI MULȚI ROBOȚILOR PECȚI Țeavă LARAȚ MULȚUMESC SUNTEȚI
-
+Țesătură ÎȚI TOȚI ETANȚ FIȚI AȚI Țel OTAȚI ȚIE GRAȚIE Țintă INȚII BȚINE Țăran Țipăt Țânțar SÎNTEȚI Ție CÎȚI AVEȚI CÂȚI LARAȚI Țară VEȚI MULȚI ROBOȚILOR PECȚI Țeavă LARAȚ MULȚUMESC SUNTEȚI  
+  
 === GLYPH Ṫ (U+1E6A | LATIN CAPITAL LETTER T WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṭ (U+1E6C | LATIN CAPITAL LETTER T WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṯ (U+1E6E | LATIN CAPITAL LETTER T WITH LINE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṱ (U+1E70 | LATIN CAPITAL LETTER T WITH CIRCUMFLEX BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ţ (U+0163 | LATIN SMALL LETTER T WITH CEDILLA | 33 words) ===  
-aveţi Demonstraţie Cîţi Puţin graţie mulţi sînteţi toţi fiţi Puţina Mulţi Îţi Mulţumesc puţină Graţie cîţi Toţi puţin câţi Sînteţi puţina Puţină mulţumesc îţi Fiţi Câţi sunteţi Aveţi aţi Prefaţă ţie Sunteţi Aţi
-
+aveţi Demonstraţie Cîţi Puţin graţie mulţi sînteţi toţi fiţi Puţina Mulţi Îţi Mulţumesc puţină Graţie cîţi Toţi puţin câţi Sînteţi puţina Puţină mulţumesc îţi Fiţi Câţi sunteţi Aveţi aţi Prefaţă ţie Sunteţi Aţi  
+  
 === GLYPH ť (U+0165 | LATIN SMALL LETTER T WITH CARON | 105 words) ===  
-ostať štvrťl Štvrť tľcť Chuť Devätnásť Štvrťs Žluťoučký okresávať žluťoučký Sedemnásť deväťdesiat Štvrťr Musieť Ostať Sťkrát Byť Môcť štvrťr Desať Štyridsať Dvanásť byť Trinásť dvadsať Okresávať päťsto šestnásť Kliať sťkrát devätnásť päť jedenásť šesťsto okresať Mšťan šesťdesiat tridsať pliesť Šesť Nechť Šesťsto Šťast pätnásť Tridsať Štvrťk Tľcť vzťah Štvrťl Dvadsať Štrnásť desať štrnásť Osemnásť zodpovednosť predrať päťdesiat Deväťdesiat Päťizbo Päť Šestnásť deväť deväťsto štvrťk chuť nechť musieť štvrť Deväť Jedenásť trinásť Päťsto Šesťdesiat kresť dvanásť Mať mať Predrať Päťdesiat štvrťs Zodpovednosť smršť vzťaž Smršť Časť Okresať šesť Deväťsto Klásť štyridsať Kresť klásť Pliesť Pätnásť Vzťah zvesť kliať Vzťaž môcť päťizbo osemnásť sedemnásť Zvesť šťast mšťan
-
+ostať štvrťl Štvrť tľcť Chuť Devätnásť Štvrťs Žluťoučký okresávať žluťoučký Sedemnásť deväťdesiat Štvrťr Musieť Ostať Sťkrát Byť Môcť štvrťr Desať Štyridsať Dvanásť byť Trinásť dvadsať Okresávať päťsto šestnásť Kliať sťkrát devätnásť päť jedenásť šesťsto okresať Mšťan šesťdesiat tridsať pliesť Šesť Nechť Šesťsto Šťast pätnásť Tridsať Štvrťk Tľcť vzťah Štvrťl Dvadsať Štrnásť desať štrnásť Osemnásť zodpovednosť predrať päťdesiat Deväťdesiat Päťizbo Päť Šestnásť deväť deväťsto štvrťk chuť nechť musieť štvrť Deväť Jedenásť trinásť Päťsto Šesťdesiat kresť dvanásť Mať mať Predrať Päťdesiat štvrťs Zodpovednosť smršť vzťaž Smršť Časť Okresať šesť Deväťsto Klásť štyridsať Kresť klásť Pliesť Pätnásť Vzťah zvesť kliať Vzťaž môcť päťizbo osemnásť sedemnásť Zvesť šťast mšťan  
+  
 === GLYPH ț (U+021B | LATIN SMALL LETTER T WITH COMMA BELOW | 81 words) ===  
-bține veți Frumusețe sînteți Sunteți Preț Toți inții marți Țânțar ție otați roboților Roboților Ați Sînteți câți soț îți toți Pecți Braț Etanț dimineață Veți Dimineață Vacanță țel mulți sunteți țară etanț Larați Bține Mulți Câți învățător ați speranță Otați Fiți Învățător țăran Soț braț țeavă grație pecți aveți Înălțime fiți cîți Aveți Față înălțime Grație Marți înțelegere Franței Înțelegere Mulțumesc laraț Speranță țesătură Laraț țintă larați Inții Viață preț față viață mulțumesc frumusețe vacanță Știință Îți Cîți țipăt țânțar știință
-
+bține veți Frumusețe sînteți Sunteți Preț Toți inții marți Țânțar ție otați roboților Roboților Ați Sînteți câți soț îți toți Pecți Braț Etanț dimineață Veți Dimineață Vacanță țel mulți sunteți țară etanț Larați Bține Mulți Câți învățător ați speranță Otați Fiți Învățător țăran Soț braț țeavă grație pecți aveți Înălțime fiți cîți Aveți Față înălțime Grație Marți înțelegere Franței Înțelegere Mulțumesc laraț Speranță țesătură Laraț țintă larați Inții Viață preț față viață mulțumesc frumusețe vacanță Știință Îți Cîți țipăt țânțar știință  
+  
 === GLYPH ṫ (U+1E6B | LATIN SMALL LETTER T WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṭ (U+1E6D | LATIN SMALL LETTER T WITH DOT BELOW | 5 words) ===  
-kgcjṭḍtdpb Kgcjṭḍtdpb Kṭuber laṭlaṣ Laṭlaṣ
-
+kgcjṭḍtdpb Kgcjṭḍtdpb Kṭuber laṭlaṣ Laṭlaṣ  
+  
 === GLYPH ṯ (U+1E6F | LATIN SMALL LETTER T WITH LINE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṱ (U+1E71 | LATIN SMALL LETTER T WITH CIRCUMFLEX BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẗ (U+1E97 | LATIN SMALL LETTER T WITH DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ù (U+00D9 | LATIN CAPITAL LETTER U WITH GRAVE | 47 words) ===  
-ṢÙGBỌ GHRÙTHAIN CÙNG AÁRÙN SGRÙDADH CHIÙIL CÙIL VÙNG PHÙ Ùrlar CIÙ PIÙ RÙN DHIÙ ÙINE AÁRÙNDÍLOGÓJÌ KÚNDÙN DÙNG FIÙ DHÙNAIDHEAN DHÙNADH SGRÙDAIDH ẸGBÀÁRÙN DHÙIN CIÙIL SCIÙ CIÙIRD CÙL DHIÙBH ÙRLAR ĐÙNG ꞬBÀÁRÙN ÙRLAIR STIÙIRIDH CÙIS FIÙS SÙIL CHÙN IÙIL LÙTH DÙINT THÙS Ùine DLÙTH RÙM RÙIN Ùrlair
-
+ṢÙGBỌ GHRÙTHAIN CÙNG AÁRÙN SGRÙDADH CHIÙIL CÙIL VÙNG PHÙ Ùrlar CIÙ PIÙ RÙN DHIÙ ÙINE AÁRÙNDÍLOGÓJÌ KÚNDÙN DÙNG FIÙ DHÙNAIDHEAN DHÙNADH SGRÙDAIDH ẸGBÀÁRÙN DHÙIN CIÙIL SCIÙ CIÙIRD CÙL DHIÙBH ÙRLAR ĐÙNG ꞬBÀÁRÙN ÙRLAIR STIÙIRIDH CÙIS FIÙS SÙIL CHÙN IÙIL LÙTH DÙINT THÙS Ùine DLÙTH RÙM RÙIN Ùrlair  
+  
 === GLYPH Ú (U+00DA | LATIN CAPITAL LETTER U WITH ACUTE | 300 words) ===  
-ÚRCIO Úrinﬀ ALÚRK DALAPÚ Úszó NYIFJÚ ÚLÉVA Úgyag ETÀDÍLÓGÚN ÚTOML ERTÚT AGYÚSZ ÁRÚTB Útoran TÚRA FLEKÚT HÁJÚS KEGYÚ Úszós ỌDÚN ÚRDIO Úcság ROKÚ Úfélév ÚBNIO YARCÚ Úcsiga Úldia SZÚTT Úlőrü ÁRÚTR ORÚTJ FJÚSZ Úlfal ÚSALA SKVÚC Úbnio SKÚSEN IDOMÚ Úzsal ÚTG FLSZÁRÚ ÚDÉRC HÚSZO LLÚTO Últid EGASZÚ Úváró ÚSVÉTE ÖZINÚ Úlind OLDALÚT JÚSZÓ Úsárú Úrtio HADÚS Últrá RÚDAR Úkáru ÚKÉSZ Ústami FLLÉKÚT LYÚTR ÚSKIN TONÚT ÁLÚTO ÍRÚTT Úlszt ÁRÚTS ÚTFÉLÉ DHÚSÁ ZÚTI GÚTIH ÚTORAS ÚTELÁ SÚCSÜ PFIÚÉ ÚRCIA ÚCSÓR Último ÚSÉTE ÚTOKM ÚSÁRV ONÚTO ÚLTIM ÚKELE ÚZÁRU Úlaja Úvárad Útrag Útéri NCSÚT ESÚRT Únfio Ústio Único ÚLIMÁ ALTÚT ÚGYIS NYIFJÚÉ TAJÚS RLÁSÚ DÚCSE Útokm AGYÚN ÚSUGA ÚCSAJ ÁSÚTO ÚSANN FLAKÚS ÚVÁRÓ Úváru LYÚTV ONÚTH ÚRINT ÚNDIO AHÉJÚT FORRÚ FLMÁNYÚ ÚDERA ÚLIVÁS ESÚRB RÚZSA ERÁRÚ DÚSZÓ PORTÚ YÉKÚR ÉSZÚRN OKÚSZ Úrint INÚ Úkalk TÁRÚJ AZÚRÉ LÚZAN LŐKORÚ OKÚTB YÚLEL MLÉKÚ SHÚSS Úcsirá Úgyér Útg ÓSÚRN GYÚRÉ ÚCSIPA TALÚR EGGYÚ Újabb ISÁGYÚT RÚZSAD SZÚTO ÉKÁRÚ Úratta DOKÚT Úlita GÚTIKO Úvárosz NYÚTL GYÚTI ÚSSZÍ YÚLAR ÓZÁRÚ DÚCSO ZÉKÚR Útinf ÚSZOSZ ZÚRÉT ILÁRÚ Úrali Úcsigaz Úranya Úcsim GÚTI IFJÚKÉ NHÚSS CSALAPÚ ÚGY SÚCSKÁ Útosz SÚTEN AGYÚA KAŽDÚ Únicamente ÚRÉNE ÉSSZÚ TRÚAR TARCÚ ÚRÓSP ÚJRA CÚIG ONÚTB ESÚRÉ ÚLSZT ÚSÉTR ÁNÚTT Útiles FLEVOLÚ ÚEGÉSZ LYODÚ Úðugl Úszold Úlyátl ÚJÉVE ÚCSÉRD HÚSZÍ Údele Últérte ATOMÚ ECSÚSZÓ NYÚRO LLÉKÚ Úrigény ÚLYAL NYÚRN ÉNYÚJ RÚDAL DÚTON ÚRFÉLÉ Úakas DÉRÚT LÓFIÚ SÚCSAL NYIFJÚB ORÚTN DÁSZÚ ÓROKÚ GFIÚKÉ FLŐKORÚ DÁLYÚ Údyéh ÚTIAKH RÁRÚT Úsabl ÚDIÓZ Ússzé DÚRAL YÚTON Útore ÚLÁTV ÚTORÁ ÚJABB ÚRAUR ÚRIGÉNY Úszosz Ússzak OKÚTN ACSÚR ÖNNYÚ PRAVNÚ Úlizgato ÚRSIO ÚTÉRZ ABÚSÁ DÚRÓ Últimas GÚTIS Úcsakt TÚROT ÚMIAL ÚLTID ÚSSZÚ NÁSZÚ SZAJÚ Ústi ÁNÚTO PALAGÚ LASZÚT ÚTOLA ÖRZSÚ ORÁRÚ ÚLCIO ÓFÚR ÚSTA ÚGRIA JÚL BÚSZÁ ÚCSIM TÚLIST TYÚKA VICSÚ ÚCSIL ELÁRÚ YÚKEV ÚKÜLŐ KÚNDÙN SÚCSI Úlinv ÚCSEB NYIFJÚT Úngia ZKULTÚR ÚNYAN DOKÚTO EREKÚ Újas ÓLÁBÚT Údada MBERÚ NYÚTI
-
+ÚRCIO Úrinﬀ ALÚRK DALAPÚ Úszó NYIFJÚ ÚLÉVA Úgyag ETÀDÍLÓGÚN ÚTOML ERTÚT AGYÚSZ ÁRÚTB Útoran TÚRA FLEKÚT HÁJÚS KEGYÚ Úszós ỌDÚN ÚRDIO Úcság ROKÚ Úfélév ÚBNIO YARCÚ Úcsiga Úldia SZÚTT Úlőrü ÁRÚTR ORÚTJ FJÚSZ Úlfal ÚSALA SKVÚC Úbnio SKÚSEN IDOMÚ Úzsal ÚTG FLSZÁRÚ ÚDÉRC HÚSZO LLÚTO Últid EGASZÚ Úváró ÚSVÉTE ÖZINÚ Úlind OLDALÚT JÚSZÓ Úsárú Úrtio HADÚS Últrá RÚDAR Úkáru ÚKÉSZ Ústami FLLÉKÚT LYÚTR ÚSKIN TONÚT ÁLÚTO ÍRÚTT Úlszt ÁRÚTS ÚTFÉLÉ DHÚSÁ ZÚTI GÚTIH ÚTORAS ÚTELÁ SÚCSÜ PFIÚÉ ÚRCIA ÚCSÓR Último ÚSÉTE ÚTOKM ÚSÁRV ONÚTO ÚLTIM ÚKELE ÚZÁRU Úlaja Úvárad Útrag Útéri NCSÚT ESÚRT Únfio Ústio Único ÚLIMÁ ALTÚT ÚGYIS NYIFJÚÉ TAJÚS RLÁSÚ DÚCSE Útokm AGYÚN ÚSUGA ÚCSAJ ÁSÚTO ÚSANN FLAKÚS ÚVÁRÓ Úváru LYÚTV ONÚTH ÚRINT ÚNDIO AHÉJÚT FORRÚ FLMÁNYÚ ÚDERA ÚLIVÁS ESÚRB RÚZSA ERÁRÚ DÚSZÓ PORTÚ YÉKÚR ÉSZÚRN OKÚSZ Úrint INÚ Úkalk TÁRÚJ AZÚRÉ LÚZAN LŐKORÚ OKÚTB YÚLEL MLÉKÚ SHÚSS Úcsirá Úgyér Útg ÓSÚRN GYÚRÉ ÚCSIPA TALÚR EGGYÚ Újabb ISÁGYÚT RÚZSAD SZÚTO ÉKÁRÚ Úratta DOKÚT Úlita GÚTIKO Úvárosz NYÚTL GYÚTI ÚSSZÍ YÚLAR ÓZÁRÚ DÚCSO ZÉKÚR Útinf ÚSZOSZ ZÚRÉT ILÁRÚ Úrali Úcsigaz Úranya Úcsim GÚTI IFJÚKÉ NHÚSS CSALAPÚ ÚGY SÚCSKÁ Útosz SÚTEN AGYÚA KAŽDÚ Únicamente ÚRÉNE ÉSSZÚ TRÚAR TARCÚ ÚRÓSP ÚJRA CÚIG ONÚTB ESÚRÉ ÚLSZT ÚSÉTR ÁNÚTT Útiles FLEVOLÚ ÚEGÉSZ LYODÚ Úðugl Úszold Úlyátl ÚJÉVE ÚCSÉRD HÚSZÍ Údele Últérte ATOMÚ ECSÚSZÓ NYÚRO LLÉKÚ Úrigény ÚLYAL NYÚRN ÉNYÚJ RÚDAL DÚTON ÚRFÉLÉ Úakas DÉRÚT LÓFIÚ SÚCSAL NYIFJÚB ORÚTN DÁSZÚ ÓROKÚ GFIÚKÉ FLŐKORÚ DÁLYÚ Údyéh ÚTIAKH RÁRÚT Úsabl ÚDIÓZ Ússzé DÚRAL YÚTON Útore ÚLÁTV ÚTORÁ ÚJABB ÚRAUR ÚRIGÉNY Úszosz Ússzak OKÚTN ACSÚR ÖNNYÚ PRAVNÚ Úlizgato ÚRSIO ÚTÉRZ ABÚSÁ DÚRÓ Últimas GÚTIS Úcsakt TÚROT ÚMIAL ÚLTID ÚSSZÚ NÁSZÚ SZAJÚ Ústi ÁNÚTO PALAGÚ LASZÚT ÚTOLA ÖRZSÚ ORÁRÚ ÚLCIO ÓFÚR ÚSTA ÚGRIA JÚL BÚSZÁ ÚCSIM TÚLIST TYÚKA VICSÚ ÚCSIL ELÁRÚ YÚKEV ÚKÜLŐ KÚNDÙN SÚCSI Úlinv ÚCSEB NYIFJÚT Úngia ZKULTÚR ÚNYAN DOKÚTO EREKÚ Újas ÓLÁBÚT Údada MBERÚ NYÚTI  
+  
 === GLYPH Û (U+00DB | LATIN CAPITAL LETTER U WITH CIRCUMFLEX | 21 words) ===  
-NÛÇEYEKE MOÛTS AOÛT AFFÛT HÛN TUNEBÛNÊ PLÛ GOÛTE BRÛLE SÛRETÉ COÛTS HEMÛ VOÛTE MÛRIER Ûse BÛN MOÛT COÛT PIRTÛKÊN AFFÛTS BROÛT
-
+NÛÇEYEKE MOÛTS AOÛT AFFÛT HÛN TUNEBÛNÊ PLÛ GOÛTE BRÛLE SÛRETÉ COÛTS HEMÛ VOÛTE MÛRIER Ûse BÛN MOÛT COÛT PIRTÛKÊN AFFÛTS BROÛT  
+  
 === GLYPH Ü (U+00DC | LATIN CAPITAL LETTER U WITH DIAERESIS | 300 words) ===  
-CENTSTÜCK LEVEZÜ FORSCHUNGSLÜCKE HÜBSCHCHEN KNÜPPELBRÜCKE HEREINGEFÜHRTE ÜBERDACH ÜLÉRN STEINBRÜCKE RENAISSANCEFÜRST SZÜL Üzemérté HERAUFDÜRFEN STÜRME MARKTEINFÜHRUNGS Üszür EINKRÜMME FAXANSCHLÜSSE BÜRGE FÜNFECK MÉNYÜLÉ ÜZEMEG HERÜBERSCHIEBEN NÄHERRÜCKE HERANSTÜRMEND LÜGNERANTINOMIE SÜPPESSZ LÜCKENLOS PRÜFFLUG AUSFÜHRUNGS KSÉGÜ PFLÜCKAPFEL MIKROFONANSCHLÜSSE ÜLETOR HINEINZUFÜHREN ASÜST HERANFÜHRENDE TABLETTENSÜCHTIG BRÜNFTE ZÜNFTLER ANTRÜG ZLETÜ Übergangscharakter SYSTEMÜBERGREIFENDE SÜDEUROPÄISCHE FREMDÜBERNAHME FLÜLTÉI RÜCKENMARKERWEICHUNGS FFÜLÉJ GRISÜT Ületérü VERUNGLÜCKENDE EINBRÜCHE PRÜFASSISTENT MÜNZWÄSCHEREI ZITRUSFRÜCHTE HEREINGEFÜHRTER MATERIALERMÜDUNGS HÜHNER EPÁTÜ BRÜCKENKRAN RELEMÜK GRUNDSTÜCKSAUFKAUF ERSATZSTÜCKE ÁZSÜV Üzletn SZÜLD ÜZEMA REPERTOIRESTÜCKE NACHDRÜCKE TEXTEINFÜGUNGS HINÜBERLENKT SÜDRAUM BOCKSPRÜNGE HINEINMÜNDET HEREINGESCHLÜPFTER Übereinandergelegte EISENBAHNUNGLÜCKSFALL PLATTFORMÜBERGREIFEND EGÜGY KOMPETENZÜBERTRAGUNG ŐÍVÜKB VITRINENTÜR FABRIKGRUNDSTÜCK VERTRAGSLÜCKE HERÜBERFAHREN KLEMMANSCHLÜSSE HINÜBERWERFEN AUFRÜCKUNG Überbrückender BÜROIMMOBILIE HERAUSGEFÜHRTER RUNDFUNKANKÜNDIGUNG MÜHLEN SAUGHÜTCHEN Üstős ZÜGYÉ VERUNGLÜCKTE KOMPETENZANSPRÜCHE BISSABDRÜCKE URAUFGEFÜHRTE ONATÜ RÜCKENMARKKANAL HASELNÜSSE LÜCKENLOSESTE ERÜLE FLETÜLÉ ZÜGYÉS STREBÜBERWACHUNGS BRÜCKE Ühér GETÉRÜ SÜLLY HINÜBERGERETTET Übergeblendet PALÄSTINENSERFÜHRUNG ASÍZÜ STREIKANKÜNDIGUNG USSZÜL Ülüli PARFÜM EINGANGSTÜRE SZTÜR OPERAUFFÜHRUNG SCHLAPPHÜTE SÜDAUSTRALIENS BRÜCKENBAUS Üteme DÜSTRE HERANZÜCHTENDER BEDRÜCKUNG SIGNALGERÜST HAUSHALTSLÜCKE STOFFSTÜCK DÜRFEN DÜNGEMITTELFABRIK FORTÜ FLUGZEUGUNGLÜCKSFÄLLE NACHDRÜCKEN MONITORANSCHLÜSSE RVÜLT Überdachungs HIRNANHANGSDRÜSE GRUNDSTÜCKSERLÖSE BEGLÜCKER FÜLLUNGS KRÜCKENLÄNGE EXTREMISTENFÜHRUNGS FARBÜBERTRAGUNG GÖRDÜ LÜLÉS Üchsc NÜCHTERNHEITS Überoptimistischer ÜDVID KAPUTTDRÜCKE BRÜCKENKOPF SCHLÜSSELSZENEN IMPFLÜCKE RÜCKENMUSKELN FÜNFTES ZÜLŐSE BÜSCHELABHOLUNG KÜSTENEBENE HERUMSTÜMPERTEST ÜBUNGS OSNABRÜCKER PRÜFRÄDER Überbrückungs MITSPRACHEANSPRÜCHE STAHLSTÜCKE Überprüfen MOSAIKSTÜCK EINZUHÜLLEN ÜVEGA ÜBERINTERPRETATION HINÜBERWATEN FUSSRÜCKENREFLEX ÁRATÜ ÜBERWACHUNGSFUNKTION ÜLÉRS Übung EINFÜHRUNGS GRUNDSTÜCKSENTWICKLUNG AÜZEM Ügyéjé FÜLLHORN MOLEKÜLMODELLE HERAUSSTÜRMEND TEREPÜLÉ ABTROCKENTÜCHER GGYÉRÜ Überspannungs HINÜBERZURETTENDE RÜCKRUFAKTIONEN ORDINARYÜS RÉSZÜL SENSORANSCHLÜSSE SÜDITALIEN HERANHÜPFE GEFÜHLSSPANNUNGS HINÜBERSCHLEICHEN WÜHLE HINEINDÜRFEN BRÜCKENHOF ERINNERUNGSSTÜCK HINEINMÜNDETEN LÜCKENTEXT IMMOBILIENEIGENTÜMER ATTITÜDE SCHMÜCKENDE HERANSTÜRMTE ASBESTANZÜGE SÜDWESTAFRIKA ÜHELFF Ügyé ATELKÜ BUSANKÜNFTE HINÜBERSTRÖMTEST DESKÜ RÜCKENFREIER RÜCKENSCHWIMMER OLÉRÜ RÜSTUNGSAUFWAND DRÜCKEBERGERISCH INDUSTRIEMÜHLE MAGENDRÜCKEN RÜCKENBESTATTUNG BRATHÜHNER STAATSPERÜCKE STIMMÜBERTRAGUNG BESTÜCKEN LALTÜ LÉKÜLT GEKÜSSTER SCHÜTZENSTEUERUNG ZIMMERTÜRE BRÜCKENPROJEKT FLÜLNI FUNKTIONSVERBGEFÜGE Überwinden Überzug KENDERÜ BÜCKE RÜCKENOPERATION KÜHLBLECHE FETTDRÜCKE GEMÜSEHANDLUNG ÜSSTER VERDRÜCKE GLÜHELEKTRISCHE HERUMFÜHRTEN Übersteuerungs LAWINENUNGLÜCK Übriglasse FÜGGESS FFÜGGE BEGLÜCKE ÜBERWÜRFE HERUNTERDRÜCKEN KÜCHENUTENSIL MOSELBRÜCKE QUERBRÜCKE ŐELEMÜ HINUNTERGESTÜRZT GLÜCKWUNSCHANSPRACHE RADIALÜBERTRAGUNGS HINÜBERWATEND HINÜBERWATEST SÜDAUSTRALISCH RÜCKSTEUERUNGS KRICKETAUSRÜSTUNGS HERAUSSTÜRMENDE HERABSTÜRZENDER LÜLTES TOWERBRÜCKE HEREINSTÜRMEN KRIMINALSTÜCKE Üstölő Übernahmeofferte MISTRALEINFLÜSSE BÜCKEND LÜSTERNSTE ÉSZÜ DEBÜTALBEN HINABSTÜRZTEN KHAKIFRÜCHTE DIONÜ LIEBLINGSSTÜCKEN ELÖLÜN FLACHDRÜCKENDER BEGRÜSSE FAMILIENERBSTÜCKE RÜGYN ZUSAMMENDRÜCKT AUSKÜNFTE YEGÜG SCHÜLERFREIZEITZENTREN ÜMK Überlebenschance
-
+CENTSTÜCK LEVEZÜ FORSCHUNGSLÜCKE HÜBSCHCHEN KNÜPPELBRÜCKE HEREINGEFÜHRTE ÜBERDACH ÜLÉRN STEINBRÜCKE RENAISSANCEFÜRST SZÜL Üzemérté HERAUFDÜRFEN STÜRME MARKTEINFÜHRUNGS Üszür EINKRÜMME FAXANSCHLÜSSE BÜRGE FÜNFECK MÉNYÜLÉ ÜZEMEG HERÜBERSCHIEBEN NÄHERRÜCKE HERANSTÜRMEND LÜGNERANTINOMIE SÜPPESSZ LÜCKENLOS PRÜFFLUG AUSFÜHRUNGS KSÉGÜ PFLÜCKAPFEL MIKROFONANSCHLÜSSE ÜLETOR HINEINZUFÜHREN ASÜST HERANFÜHRENDE TABLETTENSÜCHTIG BRÜNFTE ZÜNFTLER ANTRÜG ZLETÜ Übergangscharakter SYSTEMÜBERGREIFENDE SÜDEUROPÄISCHE FREMDÜBERNAHME FLÜLTÉI RÜCKENMARKERWEICHUNGS FFÜLÉJ GRISÜT Ületérü VERUNGLÜCKENDE EINBRÜCHE PRÜFASSISTENT MÜNZWÄSCHEREI ZITRUSFRÜCHTE HEREINGEFÜHRTER MATERIALERMÜDUNGS HÜHNER EPÁTÜ BRÜCKENKRAN RELEMÜK GRUNDSTÜCKSAUFKAUF ERSATZSTÜCKE ÁZSÜV Üzletn SZÜLD ÜZEMA REPERTOIRESTÜCKE NACHDRÜCKE TEXTEINFÜGUNGS HINÜBERLENKT SÜDRAUM BOCKSPRÜNGE HINEINMÜNDET HEREINGESCHLÜPFTER Übereinandergelegte EISENBAHNUNGLÜCKSFALL PLATTFORMÜBERGREIFEND EGÜGY KOMPETENZÜBERTRAGUNG ŐÍVÜKB VITRINENTÜR FABRIKGRUNDSTÜCK VERTRAGSLÜCKE HERÜBERFAHREN KLEMMANSCHLÜSSE HINÜBERWERFEN AUFRÜCKUNG Überbrückender BÜROIMMOBILIE HERAUSGEFÜHRTER RUNDFUNKANKÜNDIGUNG MÜHLEN SAUGHÜTCHEN Üstős ZÜGYÉ VERUNGLÜCKTE KOMPETENZANSPRÜCHE BISSABDRÜCKE URAUFGEFÜHRTE ONATÜ RÜCKENMARKKANAL HASELNÜSSE LÜCKENLOSESTE ERÜLE FLETÜLÉ ZÜGYÉS STREBÜBERWACHUNGS BRÜCKE Ühér GETÉRÜ SÜLLY HINÜBERGERETTET Übergeblendet PALÄSTINENSERFÜHRUNG ASÍZÜ STREIKANKÜNDIGUNG USSZÜL Ülüli PARFÜM EINGANGSTÜRE SZTÜR OPERAUFFÜHRUNG SCHLAPPHÜTE SÜDAUSTRALIENS BRÜCKENBAUS Üteme DÜSTRE HERANZÜCHTENDER BEDRÜCKUNG SIGNALGERÜST HAUSHALTSLÜCKE STOFFSTÜCK DÜRFEN DÜNGEMITTELFABRIK FORTÜ FLUGZEUGUNGLÜCKSFÄLLE NACHDRÜCKEN MONITORANSCHLÜSSE RVÜLT Überdachungs HIRNANHANGSDRÜSE GRUNDSTÜCKSERLÖSE BEGLÜCKER FÜLLUNGS KRÜCKENLÄNGE EXTREMISTENFÜHRUNGS FARBÜBERTRAGUNG GÖRDÜ LÜLÉS Üchsc NÜCHTERNHEITS Überoptimistischer ÜDVID KAPUTTDRÜCKE BRÜCKENKOPF SCHLÜSSELSZENEN IMPFLÜCKE RÜCKENMUSKELN FÜNFTES ZÜLŐSE BÜSCHELABHOLUNG KÜSTENEBENE HERUMSTÜMPERTEST ÜBUNGS OSNABRÜCKER PRÜFRÄDER Überbrückungs MITSPRACHEANSPRÜCHE STAHLSTÜCKE Überprüfen MOSAIKSTÜCK EINZUHÜLLEN ÜVEGA ÜBERINTERPRETATION HINÜBERWATEN FUSSRÜCKENREFLEX ÁRATÜ ÜBERWACHUNGSFUNKTION ÜLÉRS Übung EINFÜHRUNGS GRUNDSTÜCKSENTWICKLUNG AÜZEM Ügyéjé FÜLLHORN MOLEKÜLMODELLE HERAUSSTÜRMEND TEREPÜLÉ ABTROCKENTÜCHER GGYÉRÜ Überspannungs HINÜBERZURETTENDE RÜCKRUFAKTIONEN ORDINARYÜS RÉSZÜL SENSORANSCHLÜSSE SÜDITALIEN HERANHÜPFE GEFÜHLSSPANNUNGS HINÜBERSCHLEICHEN WÜHLE HINEINDÜRFEN BRÜCKENHOF ERINNERUNGSSTÜCK HINEINMÜNDETEN LÜCKENTEXT IMMOBILIENEIGENTÜMER ATTITÜDE SCHMÜCKENDE HERANSTÜRMTE ASBESTANZÜGE SÜDWESTAFRIKA ÜHELFF Ügyé ATELKÜ BUSANKÜNFTE HINÜBERSTRÖMTEST DESKÜ RÜCKENFREIER RÜCKENSCHWIMMER OLÉRÜ RÜSTUNGSAUFWAND DRÜCKEBERGERISCH INDUSTRIEMÜHLE MAGENDRÜCKEN RÜCKENBESTATTUNG BRATHÜHNER STAATSPERÜCKE STIMMÜBERTRAGUNG BESTÜCKEN LALTÜ LÉKÜLT GEKÜSSTER SCHÜTZENSTEUERUNG ZIMMERTÜRE BRÜCKENPROJEKT FLÜLNI FUNKTIONSVERBGEFÜGE Überwinden Überzug KENDERÜ BÜCKE RÜCKENOPERATION KÜHLBLECHE FETTDRÜCKE GEMÜSEHANDLUNG ÜSSTER VERDRÜCKE GLÜHELEKTRISCHE HERUMFÜHRTEN Übersteuerungs LAWINENUNGLÜCK Übriglasse FÜGGESS FFÜGGE BEGLÜCKE ÜBERWÜRFE HERUNTERDRÜCKEN KÜCHENUTENSIL MOSELBRÜCKE QUERBRÜCKE ŐELEMÜ HINUNTERGESTÜRZT GLÜCKWUNSCHANSPRACHE RADIALÜBERTRAGUNGS HINÜBERWATEND HINÜBERWATEST SÜDAUSTRALISCH RÜCKSTEUERUNGS KRICKETAUSRÜSTUNGS HERAUSSTÜRMENDE HERABSTÜRZENDER LÜLTES TOWERBRÜCKE HEREINSTÜRMEN KRIMINALSTÜCKE Üstölő Übernahmeofferte MISTRALEINFLÜSSE BÜCKEND LÜSTERNSTE ÉSZÜ DEBÜTALBEN HINABSTÜRZTEN KHAKIFRÜCHTE DIONÜ LIEBLINGSSTÜCKEN ELÖLÜN FLACHDRÜCKENDER BEGRÜSSE FAMILIENERBSTÜCKE RÜGYN ZUSAMMENDRÜCKT AUSKÜNFTE YEGÜG SCHÜLERFREIZEITZENTREN ÜMK Überlebenschance  
+  
 === GLYPH Ũ (U+0168 | LATIN CAPITAL LETTER U WITH TILDE | 3 words) ===  
-Ũmwe CŨNG CHŨN
-
+Ũmwe CŨNG CHŨN  
+  
 === GLYPH Ū (U+016A | LATIN CAPITAL LETTER U WITH MACRON | 300 words) ===  
-ŪPSTĀ ANKRŪ ANDŽŪ KĻŪSTI IJSTŪ APKĻŪ MŪSIŠKIUOSE Ūrstu OGĻRŪ JŪSIŠKIAME ŪRSTI DUTŪKSTANTĄ ŪGSTI Ūpstī Ūrsko JŪSIŠKIAI TŪKSTANČIAIS ŪPSTI JŪSIŠKEI URSKRŪ TŪLOS ĀRSPRŪ UNSPŪ EŽSKRŪ TŪKSTANTAI TŪKSTANTOSE BŪSIET OSKRŪ ŪPSTĪ ULTSPŪ JŪS IZSPRŪ GALBŪT TŪLŲ IZGRŪ ŪKSNĀ TŪKSTANTOMIS TŪKSTANČIUI TŪKSTANČIU DUTŪKSTANTA ATSKŪ JŪSIŠKĖMS MŪS ECSTŪ MŪSIŠKIAI TŪLA Ūpsto EĻKRŪ MŪSIŠKIAMS ŪRSKO DUTŪKSTANTO APPLŪ IZSKRŪ UZKĻŪ ETRTŪ Ūgsna ŪGKRI Ūtsmē ATSKRŪ ĪSSTŪ ŪRSTU ETRSTŪ JŪSIŠKĘ ARBMŪ UMŠBRŪ UZPLŪ JŪSIŠKĖS UZSPRŪ ETRJŪ IZSTŪ DUTŪKSTANTOSE ŪPSTA IŠBRŪ ATBRŪ ŪGSTO TŪKSTANČIO ATSTŪ JŪSIŠKIS KĻŪSTAM Ūpsti Ūstni TŪLAIS Ūksli Ūtsga Ūvpro ŪTSGA Ūksni Ūgsti Ūpstā ERTRŪ APGRŪ MŪSIŠKEI TŪLAM JŪSIŠKIŲ ŪKSTA MŪSIŠKĖMS DUTŪKSTANTUS BŪSI KĻŪS IKSTŪ PĀRŪ ĀVGRŪ TŪKSTANTU ATTRŪ ĀRGLŪ ŪVBRI Ūksne Ūvgri INKTŪ KĻŪŠU ANBRŪ TŪKSTANČIŲ Ūrsta ARGBŪ TŪLIEMS UZGLŪ ŪRSTO UZGRŪ BŪTENT KĻŪSTAT ESPRŪ ŽŪTBŪT INSSŪ KĻŪST JŪSIŠKIAMS APGLŪ ŪKSNA TŪLO AŠPLŪ ŪKSLI ĀRSKRŪ Ūkstu UZSKŪ ŪTSMĒ TŪLOMIS JŪSIŠKĖJE DUTŪKSTANTU TŪKSTANTI JŪSIŠKIU ĪDZJŪ ĀRSTŪ TŪKSTANTAME BEZŪ ŪGSNA UDZSTŪ Ūpsta IZBRŪ BŪSIM MŪSIŠKĖS ŪKSLĀ OSPRŪ ĪNKRŪ ĀRGRŪ TŪKSTANTAIS MŪSIŠKĖJE Ūmtve ŪKSTE ALKJŪ ESKRŪ DUTŪKSTANTIEMS ATPLŪ ŪRSTA TŪLUOSE Ūgstu BŪS UZBRŪ ATKĻŪ UMKRŪ TŪLAI KĻŪSI MŪSIŠKIAME ŪSTNI ŪKSNE Ūkšķu ŪGSTU MŪSIŠKIAIS TŪLOMS APSKŪ MŪSIŠKES OŅPLŪ TŪKSTANTYJE MŪSIŠKĖSE ATGLŪ ŪPSTO ENSKRŪ UNKTŪ ATSPRŪ TŪKSTANČIUS EŅKRŪ ADSKRŪ MŪSIŠKĖMIS TŪKSTANTUS ISSTŪ ELDPŪ IZŠĶŪ ĒRTSSŪ UZSKRŪ MŪSIŠKIO TŪKSTANTĮ ŪKSNI MŪSIŠKE ATGRŪ IZPLŪ MŪSŲ TŪKSTANTĄ ULPTŪ ATŠĶŪ JŪSIŠKĖ Ūgsta TŪKSTANČIAMS TŪKSTANTA DUTŪKSTANTUOSE ISGRŪ KĻŪSIET ŪGSTA ŪKŠĶU IZKĻŪ TŪKSTANTO OKSKRŪ ALNRŪ DUTŪKSTANTAM DUTŪKSTANTAS TŪLĄ ATDRŪ ŪRSTĒ ĀRBRŪ IPFRŪ Ūgkri IZGLŪ ĀTKRŪ ISNSTŪ ĀRSKŪ TŪKSTANTAM JŪSIŠKĮ JŪSIŠKIO TURBŪT UZŠĶŪ JŪSŲ DUTŪKSTANTAI ŪMTVE EKSŪ TŪKSTANČIAI TŪKSTANTOS MŪSIŠKIŲ ASPRŪ JŪSIŠKIUOSE ĀRPLŪ Ūvbri TŪLAS Ūrstē TŪLI TŪKSTANČIUOSE DUTŪKSTANTAME IZSKŪ ŪPSTU MŪSIŠKIU KĻŪT KĻŪSTU KĻŪSIM BŪT ŪVGRI APSKRŪ ĀRTRŪ TŪKSTANTOJE MŪSIŠKIUS JŪSIŠKĖSE Ūgsto EDKĻŪ JŪSIŠKE DUTŪKSTANTOJE Ūksti TŪKSTANTIEMS APSTŪ ĀRKĻŪ IŅKRŪ ĀRŠĶŪ Ūkste ĀRDRŪ IZTRŪ TŪLOSE MŪSIŠKĖ Ūksto APTRŪ TŪLU DUTŪKSTANTOS DUTŪKSTANTAIS ASKRŪ IMTTŪ DUTŪKSTANTŲ DUTŪKSTANTOMS DUTŪKSTANTI TŪLOJE ŪKSTU ŪKŠĶI Ūpstu APSPRŪ MŪSIŠKĮ NEBŪT Ūkšķi Ūksta
-
+ŪPSTĀ ANKRŪ ANDŽŪ KĻŪSTI IJSTŪ APKĻŪ MŪSIŠKIUOSE Ūrstu OGĻRŪ JŪSIŠKIAME ŪRSTI DUTŪKSTANTĄ ŪGSTI Ūpstī Ūrsko JŪSIŠKIAI TŪKSTANČIAIS ŪPSTI JŪSIŠKEI URSKRŪ TŪLOS ĀRSPRŪ UNSPŪ EŽSKRŪ TŪKSTANTAI TŪKSTANTOSE BŪSIET OSKRŪ ŪPSTĪ ULTSPŪ JŪS IZSPRŪ GALBŪT TŪLŲ IZGRŪ ŪKSNĀ TŪKSTANTOMIS TŪKSTANČIUI TŪKSTANČIU DUTŪKSTANTA ATSKŪ JŪSIŠKĖMS MŪS ECSTŪ MŪSIŠKIAI TŪLA Ūpsto EĻKRŪ MŪSIŠKIAMS ŪRSKO DUTŪKSTANTO APPLŪ IZSKRŪ UZKĻŪ ETRTŪ Ūgsna ŪGKRI Ūtsmē ATSKRŪ ĪSSTŪ ŪRSTU ETRSTŪ JŪSIŠKĘ ARBMŪ UMŠBRŪ UZPLŪ JŪSIŠKĖS UZSPRŪ ETRJŪ IZSTŪ DUTŪKSTANTOSE ŪPSTA IŠBRŪ ATBRŪ ŪGSTO TŪKSTANČIO ATSTŪ JŪSIŠKIS KĻŪSTAM Ūpsti Ūstni TŪLAIS Ūksli Ūtsga Ūvpro ŪTSGA Ūksni Ūgsti Ūpstā ERTRŪ APGRŪ MŪSIŠKEI TŪLAM JŪSIŠKIŲ ŪKSTA MŪSIŠKĖMS DUTŪKSTANTUS BŪSI KĻŪS IKSTŪ PĀRŪ ĀVGRŪ TŪKSTANTU ATTRŪ ĀRGLŪ ŪVBRI Ūksne Ūvgri INKTŪ KĻŪŠU ANBRŪ TŪKSTANČIŲ Ūrsta ARGBŪ TŪLIEMS UZGLŪ ŪRSTO UZGRŪ BŪTENT KĻŪSTAT ESPRŪ ŽŪTBŪT INSSŪ KĻŪST JŪSIŠKIAMS APGLŪ ŪKSNA TŪLO AŠPLŪ ŪKSLI ĀRSKRŪ Ūkstu UZSKŪ ŪTSMĒ TŪLOMIS JŪSIŠKĖJE DUTŪKSTANTU TŪKSTANTI JŪSIŠKIU ĪDZJŪ ĀRSTŪ TŪKSTANTAME BEZŪ ŪGSNA UDZSTŪ Ūpsta IZBRŪ BŪSIM MŪSIŠKĖS ŪKSLĀ OSPRŪ ĪNKRŪ ĀRGRŪ TŪKSTANTAIS MŪSIŠKĖJE Ūmtve ŪKSTE ALKJŪ ESKRŪ DUTŪKSTANTIEMS ATPLŪ ŪRSTA TŪLUOSE Ūgstu BŪS UZBRŪ ATKĻŪ UMKRŪ TŪLAI KĻŪSI MŪSIŠKIAME ŪSTNI ŪKSNE Ūkšķu ŪGSTU MŪSIŠKIAIS TŪLOMS APSKŪ MŪSIŠKES OŅPLŪ TŪKSTANTYJE MŪSIŠKĖSE ATGLŪ ŪPSTO ENSKRŪ UNKTŪ ATSPRŪ TŪKSTANČIUS EŅKRŪ ADSKRŪ MŪSIŠKĖMIS TŪKSTANTUS ISSTŪ ELDPŪ IZŠĶŪ ĒRTSSŪ UZSKRŪ MŪSIŠKIO TŪKSTANTĮ ŪKSNI MŪSIŠKE ATGRŪ IZPLŪ MŪSŲ TŪKSTANTĄ ULPTŪ ATŠĶŪ JŪSIŠKĖ Ūgsta TŪKSTANČIAMS TŪKSTANTA DUTŪKSTANTUOSE ISGRŪ KĻŪSIET ŪGSTA ŪKŠĶU IZKĻŪ TŪKSTANTO OKSKRŪ ALNRŪ DUTŪKSTANTAM DUTŪKSTANTAS TŪLĄ ATDRŪ ŪRSTĒ ĀRBRŪ IPFRŪ Ūgkri IZGLŪ ĀTKRŪ ISNSTŪ ĀRSKŪ TŪKSTANTAM JŪSIŠKĮ JŪSIŠKIO TURBŪT UZŠĶŪ JŪSŲ DUTŪKSTANTAI ŪMTVE EKSŪ TŪKSTANČIAI TŪKSTANTOS MŪSIŠKIŲ ASPRŪ JŪSIŠKIUOSE ĀRPLŪ Ūvbri TŪLAS Ūrstē TŪLI TŪKSTANČIUOSE DUTŪKSTANTAME IZSKŪ ŪPSTU MŪSIŠKIU KĻŪT KĻŪSTU KĻŪSIM BŪT ŪVGRI APSKRŪ ĀRTRŪ TŪKSTANTOJE MŪSIŠKIUS JŪSIŠKĖSE Ūgsto EDKĻŪ JŪSIŠKE DUTŪKSTANTOJE Ūksti TŪKSTANTIEMS APSTŪ ĀRKĻŪ IŅKRŪ ĀRŠĶŪ Ūkste ĀRDRŪ IZTRŪ TŪLOSE MŪSIŠKĖ Ūksto APTRŪ TŪLU DUTŪKSTANTOS DUTŪKSTANTAIS ASKRŪ IMTTŪ DUTŪKSTANTŲ DUTŪKSTANTOMS DUTŪKSTANTI TŪLOJE ŪKSTU ŪKŠĶI Ūpstu APSPRŪ MŪSIŠKĮ NEBŪT Ūkšķi Ūksta  
+  
 === GLYPH Ŭ (U+016C | LATIN CAPITAL LETTER U WITH BREVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ů (U+016E | LATIN CAPITAL LETTER U WITH RING ABOVE | 14 words) ===  
-MŮŽE VŮBEC ŮSTÁN RŮSTA Ůstán SVŮJ KVŮLI ŮJMOVÝ MŮJ KŮŇ OSTRŮ TVŮJ PŮJDEŠ Ůjmový
-
+MŮŽE VŮBEC ŮSTÁN RŮSTA Ůstán SVŮJ KVŮLI ŮJMOVÝ MŮJ KŮŇ OSTRŮ TVŮJ PŮJDEŠ Ůjmový  
+  
 === GLYPH Ű (U+0170 | LATIN CAPITAL LETTER U WITH DOUBLE ACUTE | 300 words) ===  
-ŰZETEL GYESTŰ ŰNEST TŰCSAP ŰZIGÉ Űfoga YŰRÉ STŰRT ŰSZERELE FFŰSZERE ŰZŐRÖ ŰRÉSSZER Űvészö ŰZÖLDE Űzökö Űzőrö FÁTMŰ KELTŰ NYŰZŐ FFŰSZEREL GELTŰ TŰLEÜ Űéneké NYŰR RSSZERŰV NYŰZŐR YŰZŐN Űcsas Űénekb Űéneke LLATŰ BBERŰ MŰSZ ŰRÖSS Űszerü ŰVÉSZER TŰZÉ Űvésze DELVŰT Űziga ZŰRIZ Űholdada TŰZSE IMŰTR Űzőrz Űvészer SZELTŰ Űzisk Űzsáv Űsége KELVŰ TŰZSEB FŰSZERE ÉRDEKŰ TŰEKÉT ŰZŐRE ŰEKÉRE ŰVÉSZÚ YŰRÉN NTÉLŰ ÉSZSŰ Űvésza ŰVÉSZI ŰZIST Űrésza Űsort REJŰT ŰCSAS Űnele Űsín Űréssz Űsorá TŰZŐR NYŰRH NYŰZŐV Űnelt ÉKŰRB ŰRÉSZÍ ŰZŐRZ FLEGYŰ NYŰZŐB GELŐJŰ Űzőrn ŰZETE ŰRÉSZÁ Űnelr Űszerep BŰNEM RTÍVŰ Űvészú Űkrep ŐMŰÉH Űregy Űbérel SZÍVŰ YŰZŐV Űzsuga REDETŰ Űénekr ÜSTŰZ MŰVESS ŰZSUGA TETŰZ Űrészo NYŰRB ÉLESZŰ TÁTTŰ GYELVŰ ÖCSŰR FISZŰRÖDN Űholdad CETŰ ŰNEML Űzőr Űzárb ŰZÜNN NYŰRI Űzest TŰZÁT REJŰE MŰTŐKÉ KETŰD ŰZŐRT DELEMŰ TŰCSA NYŰZŐN ÜZEMŰ ZŰRLA KÖRVŰ DELVŰN BBÉLŰ CIATŰ ZÉLETŰ ÓTŰZS ÉZERŰ FFŰSZE ŰSOROSZ ŰRÉSZO Űzigaz VŐIDEJŰ JÁRMŰKÁ MŰVEZ NATŰZ Űzöldel ÉNÉKŰ TŰZIS ŰZÁRJ ŰCSAPÁ Űrészí Űrésszer TŰRÉSS ÉLETŰZ BŰNES ŰFAJE ŰÉNEKE YŰZŐH ÓSZŰK ŰSAJTÓ ŰRÉSZ TŰZÁRA ARELŰ LYESZŰ ŐTŰFÉ RETŰD KŰRŐS TŐSŰ Űrita ŰSORAL Űzese ŰRIGA ŰZÁTU SZEMŰ Űsors Űszerepé Űszerele ÁTSZŰ ŰFOGA UTÓTŰ ŰROSTA TÉRDEKŰ ŰSZERÜ ŰBÉRE NYŰRT CETŰZ ELŐFŰ Űzesé ŰVÉSZO ŐTŰFÉL ŰSORT ATESZŰ ESSZERŰ Űrint PELVŰ PORTŰ ŰSTRO DÁSZŰ ŰZŐRS FLÁTTŰ FŰSZEREL Űzérté ŰVÉSZEL ŰNELI JEGYŰRŰ Űzérz NYŰZÉ NYÉVŰ Űszere FISZŰRÖ REJŰR ÁSSZŰ LSZEGŰ Űsorosz TŰEKÉ JÁRMŰ ŰZÉRZ ŰRIST MBERESZŰ TŰZÉRT NESZŰ ŰZŐRK ÓSZŰRT Űniga ENYELVŰ ŰGÖLŐ ŰTÉSS Űzetel ŰVÉSZ Űnér ISSZŰ RŰSORS ŰZESÉ ŰNELK DIÓSZŰ ŰZIGA ATELŰ Űvész ŰSORÁ NYŰZŐÉ ŰZSER YESTŰ ŰREGY RSSZERŰB RESZŰE ŰZÁRB FŰZÖLT ŰNESE ŰRTRA ŰRINT FLATŰZŐ ŰANYA ARATŰR NMŰÉN Űsajtó SESZŰ ŰRÉSZA ZIÓSZŰ Űzőrk YŰZŐT Űzátu FŰSZE GYELEMŰ SZŰRÖDN Űvészó Űvészo ŰSZEREL ZTŰRI IASZERŰ ŰNELŐ ŰHOLDA ŰZISZ ŰÉNEKEST Űcsapág ZEREJŰ ŰNÉRTE Űrosta Űtrágá NYŰRÖ Űzigé ÉSSZŰ ÓSZEGŰ ÓSZŰRŐ Űrtra ŰANYAGOC Űzőrm TŰZENE GTŰZŐ OMERŰ Űsoro Űzist ELŐMŰ LATŰZ DELVŰE APMŰT FFÁTMŰ SORMŰT ŰSORAN OMETŰ Űzőrei ŰCSAPÁG AGYŰ
-
+ŰZETEL GYESTŰ ŰNEST TŰCSAP ŰZIGÉ Űfoga YŰRÉ STŰRT ŰSZERELE FFŰSZERE ŰZŐRÖ ŰRÉSSZER Űvészö ŰZÖLDE Űzökö Űzőrö FÁTMŰ KELTŰ NYŰZŐ FFŰSZEREL GELTŰ TŰLEÜ Űéneké NYŰR RSSZERŰV NYŰZŐR YŰZŐN Űcsas Űénekb Űéneke LLATŰ BBERŰ MŰSZ ŰRÖSS Űszerü ŰVÉSZER TŰZÉ Űvésze DELVŰT Űziga ZŰRIZ Űholdada TŰZSE IMŰTR Űzőrz Űvészer SZELTŰ Űzisk Űzsáv Űsége KELVŰ TŰZSEB FŰSZERE ÉRDEKŰ TŰEKÉT ŰZŐRE ŰEKÉRE ŰVÉSZÚ YŰRÉN NTÉLŰ ÉSZSŰ Űvésza ŰVÉSZI ŰZIST Űrésza Űsort REJŰT ŰCSAS Űnele Űsín Űréssz Űsorá TŰZŐR NYŰRH NYŰZŐV Űnelt ÉKŰRB ŰRÉSZÍ ŰZŐRZ FLEGYŰ NYŰZŐB GELŐJŰ Űzőrn ŰZETE ŰRÉSZÁ Űnelr Űszerep BŰNEM RTÍVŰ Űvészú Űkrep ŐMŰÉH Űregy Űbérel SZÍVŰ YŰZŐV Űzsuga REDETŰ Űénekr ÜSTŰZ MŰVESS ŰZSUGA TETŰZ Űrészo NYŰRB ÉLESZŰ TÁTTŰ GYELVŰ ÖCSŰR FISZŰRÖDN Űholdad CETŰ ŰNEML Űzőr Űzárb ŰZÜNN NYŰRI Űzest TŰZÁT REJŰE MŰTŐKÉ KETŰD ŰZŐRT DELEMŰ TŰCSA NYŰZŐN ÜZEMŰ ZŰRLA KÖRVŰ DELVŰN BBÉLŰ CIATŰ ZÉLETŰ ÓTŰZS ÉZERŰ FFŰSZE ŰSOROSZ ŰRÉSZO Űzigaz VŐIDEJŰ JÁRMŰKÁ MŰVEZ NATŰZ Űzöldel ÉNÉKŰ TŰZIS ŰZÁRJ ŰCSAPÁ Űrészí Űrésszer TŰRÉSS ÉLETŰZ BŰNES ŰFAJE ŰÉNEKE YŰZŐH ÓSZŰK ŰSAJTÓ ŰRÉSZ TŰZÁRA ARELŰ LYESZŰ ŐTŰFÉ RETŰD KŰRŐS TŐSŰ Űrita ŰSORAL Űzese ŰRIGA ŰZÁTU SZEMŰ Űsors Űszerepé Űszerele ÁTSZŰ ŰFOGA UTÓTŰ ŰROSTA TÉRDEKŰ ŰSZERÜ ŰBÉRE NYŰRT CETŰZ ELŐFŰ Űzesé ŰVÉSZO ŐTŰFÉL ŰSORT ATESZŰ ESSZERŰ Űrint PELVŰ PORTŰ ŰSTRO DÁSZŰ ŰZŐRS FLÁTTŰ FŰSZEREL Űzérté ŰVÉSZEL ŰNELI JEGYŰRŰ Űzérz NYŰZÉ NYÉVŰ Űszere FISZŰRÖ REJŰR ÁSSZŰ LSZEGŰ Űsorosz TŰEKÉ JÁRMŰ ŰZÉRZ ŰRIST MBERESZŰ TŰZÉRT NESZŰ ŰZŐRK ÓSZŰRT Űniga ENYELVŰ ŰGÖLŐ ŰTÉSS Űzetel ŰVÉSZ Űnér ISSZŰ RŰSORS ŰZESÉ ŰNELK DIÓSZŰ ŰZIGA ATELŰ Űvész ŰSORÁ NYŰZŐÉ ŰZSER YESTŰ ŰREGY RSSZERŰB RESZŰE ŰZÁRB FŰZÖLT ŰNESE ŰRTRA ŰRINT FLATŰZŐ ŰANYA ARATŰR NMŰÉN Űsajtó SESZŰ ŰRÉSZA ZIÓSZŰ Űzőrk YŰZŐT Űzátu FŰSZE GYELEMŰ SZŰRÖDN Űvészó Űvészo ŰSZEREL ZTŰRI IASZERŰ ŰNELŐ ŰHOLDA ŰZISZ ŰÉNEKEST Űcsapág ZEREJŰ ŰNÉRTE Űrosta Űtrágá NYŰRÖ Űzigé ÉSSZŰ ÓSZEGŰ ÓSZŰRŐ Űrtra ŰANYAGOC Űzőrm TŰZENE GTŰZŐ OMERŰ Űsoro Űzist ELŐMŰ LATŰZ DELVŰE APMŰT FFÁTMŰ SORMŰT ŰSORAN OMETŰ Űzőrei ŰCSAPÁG AGYŰ  
+  
 === GLYPH Ų (U+0172 | LATIN CAPITAL LETTER U WITH OGONEK | 132 words) ===  
-TAVŲJŲ SEPTYNERIŲ TIEDVIEJŲ TREJETŲ SEPTYNIASDEŠIMTŲ NIEKATRŲ ŠITŲJŲ PUSPENKTŲ TAVŲ PENKIOLIKTŲ DUŠIMTŲ KITOKIŲ MANŲJŲ KAŽKURIŲ KETURIASDEŠIMTŲ BILIJONŲ ŠIMTŲ KETURIOLIKTŲ ŠEŠERIŲ PUSANTRŲ DUTŪKSTANTŲ ŠITŲ PENKETŲ TREJŲ KITŲ TRIJŲ JUDVIEJŲ SEPTYNIOLIKTŲ PUSSEPTINTŲ ŠEŠIASDEŠIMTŲ AŠTUONIŲ AŠTUONETŲ SEPTYNIASDEŠIMČIŲ SEPTINTŲ MUDVIEJŲ ANŲJŲ SAVŲ ABEJŲ KETVIRTŲ AŠTUONIASDEŠIMČIŲ DEŠIMČIŲ PUSŠEŠTŲ TŪKSTANTŲ KETURIŲ MILIJONŲ ANTROKIŲ PUSDEVINTŲ DVIDEŠIMTŲ PENKIŲ TRILIJONŲ PUSTREČIŲ DEVYNIASDEŠIMČIŲ PAČIŲ PENKIASDEŠIMČIŲ SAVŲJŲ TRYLIKTŲ KETVERTŲ JŲDVIEJŲ TRISDEŠIMČIŲ JOKIŲ SAVIŠKIŲ AŠTUONIOLIKTŲ KELINTŲJŲ TAVIŠKIŲ ABIEJŲ AŠTUNTŲ TŲJŲ DEVYNIOLIKTŲ KATRŲ ŠEŠTŲ ŠITOKIŲ PENKIŠIMTŲ ŠEŠIASDEŠIMČIŲ AŠTUONIASDEŠIMTŲ DVYLIKTŲ KETVERIŲ TREČIŲ MŪSŲ TRISDEŠIMTŲ KETURIASDEŠIMČIŲ MANIŠKIŲ SEPTYNIŲ ŠIŲJŲ TAMSTŲ PENKTŲ TŪKSTANČIŲ ŠIŲDVIEJŲ DEVYNERIŲ JŪSIŠKIŲ DVEJOKIŲ ŠIEDVIEJŲ ŠEŠETŲ TŲDVIEJŲ DVIEJŲ ANOKIŲ DEVINTŲ AŠTUONERIŲ MANŲ DEŠIMTŲ PUSKETVIRTŲ ANŲDVIEJŲ ŠITŲDVIEJŲ PUSDEŠIMTŲ DVEJŲ PENKERIŲ PENKIASDEŠIMTŲ JŲJŲ KELERIŲ VIENUOLIKTŲ KAŽKOKIŲ ŠEŠIŲ KURIŲ MILIJARDŲ ANTRŲ SKAITVARDŽIŲ KELIŲ ŠIOKIŲ JŪSŲ TŪLŲ DEVYNIASDEŠIMTŲ DVEJETŲ DVIDEŠIMČIŲ TOKIŲ PIRMŲ ANŲ PIRMŲJŲ ŠEŠIOLIKTŲ MŪSIŠKIŲ KOKIŲ ŠIŲ DEVYNIŲ KIEKVIENŲ
-
+TAVŲJŲ SEPTYNERIŲ TIEDVIEJŲ TREJETŲ SEPTYNIASDEŠIMTŲ NIEKATRŲ ŠITŲJŲ PUSPENKTŲ TAVŲ PENKIOLIKTŲ DUŠIMTŲ KITOKIŲ MANŲJŲ KAŽKURIŲ KETURIASDEŠIMTŲ BILIJONŲ ŠIMTŲ KETURIOLIKTŲ ŠEŠERIŲ PUSANTRŲ DUTŪKSTANTŲ ŠITŲ PENKETŲ TREJŲ KITŲ TRIJŲ JUDVIEJŲ SEPTYNIOLIKTŲ PUSSEPTINTŲ ŠEŠIASDEŠIMTŲ AŠTUONIŲ AŠTUONETŲ SEPTYNIASDEŠIMČIŲ SEPTINTŲ MUDVIEJŲ ANŲJŲ SAVŲ ABEJŲ KETVIRTŲ AŠTUONIASDEŠIMČIŲ DEŠIMČIŲ PUSŠEŠTŲ TŪKSTANTŲ KETURIŲ MILIJONŲ ANTROKIŲ PUSDEVINTŲ DVIDEŠIMTŲ PENKIŲ TRILIJONŲ PUSTREČIŲ DEVYNIASDEŠIMČIŲ PAČIŲ PENKIASDEŠIMČIŲ SAVŲJŲ TRYLIKTŲ KETVERTŲ JŲDVIEJŲ TRISDEŠIMČIŲ JOKIŲ SAVIŠKIŲ AŠTUONIOLIKTŲ KELINTŲJŲ TAVIŠKIŲ ABIEJŲ AŠTUNTŲ TŲJŲ DEVYNIOLIKTŲ KATRŲ ŠEŠTŲ ŠITOKIŲ PENKIŠIMTŲ ŠEŠIASDEŠIMČIŲ AŠTUONIASDEŠIMTŲ DVYLIKTŲ KETVERIŲ TREČIŲ MŪSŲ TRISDEŠIMTŲ KETURIASDEŠIMČIŲ MANIŠKIŲ SEPTYNIŲ ŠIŲJŲ TAMSTŲ PENKTŲ TŪKSTANČIŲ ŠIŲDVIEJŲ DEVYNERIŲ JŪSIŠKIŲ DVEJOKIŲ ŠIEDVIEJŲ ŠEŠETŲ TŲDVIEJŲ DVIEJŲ ANOKIŲ DEVINTŲ AŠTUONERIŲ MANŲ DEŠIMTŲ PUSKETVIRTŲ ANŲDVIEJŲ ŠITŲDVIEJŲ PUSDEŠIMTŲ DVEJŲ PENKERIŲ PENKIASDEŠIMTŲ JŲJŲ KELERIŲ VIENUOLIKTŲ KAŽKOKIŲ ŠEŠIŲ KURIŲ MILIJARDŲ ANTRŲ SKAITVARDŽIŲ KELIŲ ŠIOKIŲ JŪSŲ TŪLŲ DEVYNIASDEŠIMTŲ DVEJETŲ DVIDEŠIMČIŲ TOKIŲ PIRMŲ ANŲ PIRMŲJŲ ŠEŠIOLIKTŲ MŪSIŠKIŲ KOKIŲ ŠIŲ DEVYNIŲ KIEKVIENŲ  
+  
 === GLYPH Ư (U+01AF | LATIN CAPITAL LETTER U WITH HORN | 24 words) ===  
-HƯỞNG ĐƯỢC THƯƠNG LƯỢNG NGƯƠI NHƯNG TƯỚNG MƯỜI BƯỚC DƯỚI TRƯỚC THƯỜNG PHƯƠNG NGƯỜI DƯNG ĐƯA VƯỢT NƯỚC CHƯA CHƯNG NHƯỢC MƯƠI XƯA NHƯ
-
+HƯỞNG ĐƯỢC THƯƠNG LƯỢNG NGƯƠI NHƯNG TƯỚNG MƯỜI BƯỚC DƯỚI TRƯỚC THƯỜNG PHƯƠNG NGƯỜI DƯNG ĐƯA VƯỢT NƯỚC CHƯA CHƯNG NHƯỢC MƯƠI XƯA NHƯ  
+  
 === GLYPH Ǔ (U+01D3 | LATIN CAPITAL LETTER U WITH CARON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ǖ (U+01D5 | LATIN CAPITAL LETTER U WITH DIAERESIS AND MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ǘ (U+01D7 | LATIN CAPITAL LETTER U WITH DIAERESIS AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ǚ (U+01D9 | LATIN CAPITAL LETTER U WITH DIAERESIS AND CARON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ǜ (U+01DB | LATIN CAPITAL LETTER U WITH DIAERESIS AND GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ȕ (U+0214 | LATIN CAPITAL LETTER U WITH DOUBLE GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ȗ (U+0216 | LATIN CAPITAL LETTER U WITH INVERTED BREVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṳ (U+1E72 | LATIN CAPITAL LETTER U WITH DIAERESIS BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṵ (U+1E74 | LATIN CAPITAL LETTER U WITH TILDE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṷ (U+1E76 | LATIN CAPITAL LETTER U WITH CIRCUMFLEX BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṹ (U+1E78 | LATIN CAPITAL LETTER U WITH TILDE AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṻ (U+1E7A | LATIN CAPITAL LETTER U WITH MACRON AND DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ụ (U+1EE4 | LATIN CAPITAL LETTER U WITH DOT BELOW | 8 words) ===  
-Ụtụtụ DỤNG PHỤT CHỤC CỤC VỤT TỤC THỤC
-
+Ụtụtụ DỤNG PHỤT CHỤC CỤC VỤT TỤC THỤC  
+  
 === GLYPH Ủ (U+1EE6 | LATIN CAPITAL LETTER U WITH HOOK ABOVE | 2 words) ===  
-CỦA CHỦN
-
+CỦA CHỦN  
+  
 === GLYPH Ứ (U+1EE8 | LATIN CAPITAL LETTER U WITH HORN AND ACUTE | 10 words) ===  
-TỨC BỨC NỨC RỨA MỨC CHỨ PHỨT SỨC THỨ TRỨNG
-
+TỨC BỨC NỨC RỨA MỨC CHỨ PHỨT SỨC THỨ TRỨNG  
+  
 === GLYPH Ừ (U+1EEA | LATIN CAPITAL LETTER U WITH HORN AND GRAVE | 5 words) ===  
-VỪA CHỪ TRỪ CHỪNG TỪNG
-
+VỪA CHỪ TRỪ CHỪNG TỪNG  
+  
 === GLYPH Ử (U+1EEC | LATIN CAPITAL LETTER U WITH HORN AND HOOK ABOVE | 4 words) ===  
-THỬA CỬA XỬA THỬ
-
+THỬA CỬA XỬA THỬ  
+  
 === GLYPH Ữ (U+1EEE | LATIN CAPITAL LETTER U WITH HORN AND TILDE | 4 words) ===  
-NHỮNG NỮA GIỮ GIỮA
-
+NHỮNG NỮA GIỮ GIỮA  
+  
 === GLYPH Ự (U+1EF0 | LATIN CAPITAL LETTER U WITH HORN AND DOT BELOW | 6 words) ===  
-LỰC THỰC MỰC TRỰC CỰC TỰU
-
+LỰC THỰC MỰC TRỰC CỰC TỰU  
+  
 === GLYPH ù (U+00F9 | LATIN SMALL LETTER U WITH GRAVE | 119 words) ===  
-àdùmbə Cùil Ndangù Sgrùdadh cùis Chùn Àbùbì Vùng ciùird Stiùiridh Più Dhiùbh Aárùndílogójì Taolennoù dhùnaidhean kúndùn dhùin ẹgbàárùn nùm Chiùil ciù Dùmlo ciùil Nzùghò Aárùn Daveennoù Ẹgbàárùn aárùn Fiù Lùnastal aárùndílogójì Yorùbá sùil Fiùs stiùiridh chùn rùn ɡbàárùn Rùn Ngubùe sgrùdadh thùs Dhùin Ghàdzughù Kabàlàshìpù Lungùdi Lùshìkà dùng iùil dlùth Dùng Dielloù Sciù Lùth Ciùil sgrùdaidh nzùghò vùng Dùbhlachd sciù cùl Rùm đùng Figurennoù Kúndùn Thùs Cùis Àdùmbə più Dlùth chiùil Sùil Iùil Ɡbàárùn Lùishi Ṣùgbọ Ghrùthain Dùint dhùnadh fiùs Nùm Cùng Sgrùdaidh ghàdzughù Rùin ṣùgbọ ùine ghrùthain lùth dùint Ciù dhiù Màtùmb rùm phù àbùbì Cùl ùrlar Zùʔ Dhùnaidhean Ciùird fiù zùʔ ùrlair Lùm dhiùbh Phù Oṣù cùng Mùuyà lùm Đùng cùil Dhiù Dhùnadh taolennoù dùmlo Lumùngùlù rùin
-
+àdùmbə Cùil Ndangù Sgrùdadh cùis Chùn Àbùbì Vùng ciùird Stiùiridh Più Dhiùbh Aárùndílogójì Taolennoù dhùnaidhean kúndùn dhùin ẹgbàárùn nùm Chiùil ciù Dùmlo ciùil Nzùghò Aárùn Daveennoù Ẹgbàárùn aárùn Fiù Lùnastal aárùndílogójì Yorùbá sùil Fiùs stiùiridh chùn rùn ɡbàárùn Rùn Ngubùe sgrùdadh thùs Dhùin Ghàdzughù Kabàlàshìpù Lungùdi Lùshìkà dùng iùil dlùth Dùng Dielloù Sciù Lùth Ciùil sgrùdaidh nzùghò vùng Dùbhlachd sciù cùl Rùm đùng Figurennoù Kúndùn Thùs Cùis Àdùmbə più Dlùth chiùil Sùil Iùil Ɡbàárùn Lùishi Ṣùgbọ Ghrùthain Dùint dhùnadh fiùs Nùm Cùng Sgrùdaidh ghàdzughù Rùin ṣùgbọ ùine ghrùthain lùth dùint Ciù dhiù Màtùmb rùm phù àbùbì Cùl ùrlar Zùʔ Dhùnaidhean Ciùird fiù zùʔ ùrlair Lùm dhiùbh Phù Oṣù cùng Mùuyà lùm Đùng cùil Dhiù Dhùnadh taolennoù dùmlo Lumùngùlù rùin  
+  
 === GLYPH ú (U+00FA | LATIN SMALL LETTER U WITH ACUTE | 300 words) ===  
-ndúsz úkáru Húskj esúrt Húszü ústia úkete úrdia Flatárú Múltol július Lőkorút dárú Árútt okútj hegyú Nyútm Flaszút ndorú úrári dúrac úring Pletú Alúrr Struktú Badús shúsá dúró Álútr ifjúké súcsem Ekútv Chú ásúsz ahéjút rillú ófúrn útinﬀ narcú dúrún csússzé Ndokú Onárú Rúde ﬂyodú pfúꞋú Stúr lyúr Xusút okútr Iaszú Erútr Vnútroš Áságú Iságyú szúrr túra Lyúth Csútn Nvonalú Ézsúr tárúé intút túl zútiv egárú ústi Június úcsiga Adalú ahéjú Sorúto Zaktú Terút Alúri úsárú Ávúsz Gútig Alúr Ninfú Árátú akúrr gyúti Lúka Thúng Szútv Árútb Senyú úsáld esúrr Júna poistnú átúri qúem úlsztá húszí úgyanny úszév Orútr úcsab húgya yúrél úgyis tárúj rútle ﬂőkorú Lyújs Zúrét bágyú dérút Súton alúrh ﬂúté esúr últimos Àrún Kútfél trúar dorút Rillú táramú Ifjút poloú Triúr Pﬁúké Zerút sﬁúét fúl ọdún rályús Nyúsz laszú úsarc Orﬁúér Agútt tajús úkoro ŋgisú úkéré alágú ínnyú óhúss szútn apárú úcseb Súcsi árúrﬀ úszes Nyúté lálút Túszö Elárú Ktnú Ffújtal ősúr Súcsal ztúrr wadilúɡba Ázsúto úquia rsúto Húgye Lóﬁúké hadúrt korúto Nyújd súszó ﬂlúto Fltúri árúth Esztú llékút úrria Vészúr dalakú gyárú Árúrf kerút Borfiúké Agyún onútt úhrio átúrr úakas alazú Bbúgás súcská apátú Levolú agyúa Strúh Flyútr naonúr átúr Dályú lóﬁúké Kutúan Húszab Erútl Fiúsz Árúsz alútj Orúton alúth úkülő Hússzoro Ásúto Gústa vnútros Bélú Onúto úrábr Özinú últis Jdúkö Mituú úcsala Pfiúké Incsú Ekúr údéte Fújtal ákúto nejakú ntúran alútt Omlábú úcsári orúton úkéte vjáratú úkéss úderec Sarkú útérz Nárút Óágyú úndia Átúrr Gútina nyújd Olúṣẹ parcú portúr Millú útiná vakút Fifjúké Borﬁúké Hadúr úcsosz Alábúj úlany mokús millú Iszkú útind nyútn tyúkü Rsúr forrú phú Vjáratú onúth Wasútȟuŋ Átúrb nyúté pátúrt úsuga elárú ztúrk cadascú Ékárú Alomú úlszt ússia Gyúti agyúsz rúszó aktú Fllúto útokm Yúszt Ffjúsz Sútüz Sárú Kútos úcsúss kilúð Lyútv útipa húszó llúto Nakútn gyújs álútn nárút Jdúköz okúti ﬀorrú
-
+ndúsz úkáru Húskj esúrt Húszü ústia úkete úrdia Flatárú Múltol július Lőkorút dárú Árútt okútj hegyú Nyútm Flaszút ndorú úrári dúrac úring Pletú Alúrr Struktú Badús shúsá dúró Álútr ifjúké súcsem Ekútv Chú ásúsz ahéjút rillú ófúrn útinﬀ narcú dúrún csússzé Ndokú Onárú Rúde ﬂyodú pfúꞋú Stúr lyúr Xusút okútr Iaszú Erútr Vnútroš Áságú Iságyú szúrr túra Lyúth Csútn Nvonalú Ézsúr tárúé intút túl zútiv egárú ústi Június úcsiga Adalú ahéjú Sorúto Zaktú Terút Alúri úsárú Ávúsz Gútig Alúr Ninfú Árátú akúrr gyúti Lúka Thúng Szútv Árútb Senyú úsáld esúrr Júna poistnú átúri qúem úlsztá húszí úgyanny úszév Orútr úcsab húgya yúrél úgyis tárúj rútle ﬂőkorú Lyújs Zúrét bágyú dérút Súton alúrh ﬂúté esúr últimos Àrún Kútfél trúar dorút Rillú táramú Ifjút poloú Triúr Pﬁúké Zerút sﬁúét fúl ọdún rályús Nyúsz laszú úsarc Orﬁúér Agútt tajús úkoro ŋgisú úkéré alágú ínnyú óhúss szútn apárú úcseb Súcsi árúrﬀ úszes Nyúté lálút Túszö Elárú Ktnú Ffújtal ősúr Súcsal ztúrr wadilúɡba Ázsúto úquia rsúto Húgye Lóﬁúké hadúrt korúto Nyújd súszó ﬂlúto Fltúri árúth Esztú llékút úrria Vészúr dalakú gyárú Árúrf kerút Borfiúké Agyún onútt úhrio átúrr úakas alazú Bbúgás súcská apátú Levolú agyúa Strúh Flyútr naonúr átúr Dályú lóﬁúké Kutúan Húszab Erútl Fiúsz Árúsz alútj Orúton alúth úkülő Hússzoro Ásúto Gústa vnútros Bélú Onúto úrábr Özinú últis Jdúkö Mituú úcsala Pfiúké Incsú Ekúr údéte Fújtal ákúto nejakú ntúran alútt Omlábú úcsári orúton úkéte vjáratú úkéss úderec Sarkú útérz Nárút Óágyú úndia Átúrr Gútina nyújd Olúṣẹ parcú portúr Millú útiná vakút Fifjúké Borﬁúké Hadúr úcsosz Alábúj úlany mokús millú Iszkú útind nyútn tyúkü Rsúr forrú phú Vjáratú onúth Wasútȟuŋ Átúrb nyúté pátúrt úsuga elárú ztúrk cadascú Ékárú Alomú úlszt ússia Gyúti agyúsz rúszó aktú Fllúto útokm Yúszt Ffjúsz Sútüz Sárú Kútos úcsúss kilúð Lyútv útipa húszó llúto Nakútn gyújs álútn nárút Jdúköz okúti ﬀorrú  
+  
 === GLYPH û (U+00FB | LATIN SMALL LETTER U WITH CIRCUMFLEX | 54 words) ===  
-Taraǀkhuumûǁkhâb Moût Broût nûçeyeke Lavoûte mûrier hûn Mûrier Joûtes brûle août Eylûl moûts Hemû broût Kanûnî sûreté Goûte Rûpelê Pirtûkên Rûnûs Moûts Coûts goûte coût Nûçeyeke pirtûkên Mûrs coûts hemû Dûhem Affûts Aoǁkhuumûǁkhâb affût bûn ûse moût Voûte tunebûnê Bûn Coût ǂNûǁnâiseb Affût plû Hûn Août Tunebûnê affûts Plû Brûle voûte Brûlé Temmûz Sûreté
-
+Taraǀkhuumûǁkhâb Moût Broût nûçeyeke Lavoûte mûrier hûn Mûrier Joûtes brûle août Eylûl moûts Hemû broût Kanûnî sûreté Goûte Rûpelê Pirtûkên Rûnûs Moûts Coûts goûte coût Nûçeyeke pirtûkên Mûrs coûts hemû Dûhem Affûts Aoǁkhuumûǁkhâb affût bûn ûse moût Voûte tunebûnê Bûn Coût ǂNûǁnâiseb Affût plû Hûn Août Tunebûnê affûts Plû Brûle voûte Brûlé Temmûz Sûreté  
+  
 === GLYPH ü (U+00FC | LATIN SMALL LETTER U WITH DIAERESIS | 300 words) ===  
-Herausschütteln Reküd Südrumänisch spannbetonbrücke Sútüz Parfümerie Bestückt Schlüsselinformation überaßen nüchterne überwachungsstation Frühstücksende prozessabbrüche hinübergebracht überkonfessioneller Münzwäscherei mikrowellenschüssel Gewürzpaprika Trübere rüben Szakü Fürstenenteignung schnür Küche ökült hinübersein hinüberreiten olatü Jbűnü Paradestück Ényüz grenzausschüsse untrüglichkeits Ózatü Dunstabzüge Fünfzig flachdrücken frühjahrstauwasser ﬂőrül jüdische Csökrü bügelsohle stücke Nügyei Rückenerkrankung Iképü bürstensäume rattanstühle unglücksorte systemprüfung életü Festaufzüge rückbildung övetül schiffsentwürfe Résüt herausschüttelnder ékérü alternativübersetzung Ficsüt Knüppelbrücke drückerkolonne Menüfunktionen naszüg gasspürhund Würgreflex aiszkhülossza menschenunwürdigkeit rázsü Glücks Inselbrücke Produkteinführungs Ffaltüz Szürkés ﬂültéi Jjelül Frühromantik felestü Glücksspielgerät rückruf rundrücken uraufgeführte flüsterparole latrinensprüche brückenbaus üzemi geldrückforderungs Fantasiestück politbüro hereinschlüpfe fünf derülte Herumgedrückte zünfte brückengeländer skihüttenhit badtür Grisü bürgerausschuss Ansatzstücke aktionärsschützer Zerstückelte plastikentwürfe észüz Bürgeraktion spüllappen bocksprünge Knüppeldick Gründung bürozentrum Vorübergehst messzü Liebhaberstücke rüstungsausgaben untrügliche kontrollschlüsse Präpositionalgefüge erdrückende informationslücke Nüstr türannossza hinaufführe rückenpanzer bedrückung mésztü lülné damenschlüpfer Ffülev bustür dülle hineinmündete Südwestenglische Schweinskopfsülze Lidentzündungs muskelermüdung normerfüllung rückender studienabbrüche türeingang Püschen lőnyü élérü viktualienbrüder kulissenentwürfe paschaallüren prüfimpfstoffe teighülle Gürtelflechte ﬂacsü adressenbüro atült Hinausführen Mbängü eisentür vasüt Rührselig rrásü Einrückung Glasstücke stückezuteilung Stürbt krüstchen debütantin Südwesteuropäische pflückersuche glühelektrisch fünfcentstücke Fallbrücke Hinüberdürfen Mietrückstands geräterückseite Ffürkéssz rückerstattung beweisstück Isztü stimmübertragung Rückmeldefunktion késüt Herabstürzender erstübersetzung spracheigentümlichkeit filetstück Fußrückenarterie flüssig Südstaatenoffizier Prüfassistent gyüve Nullunterdrückung hinüberspielen üliga Bestückungsvariante Terminabschlüsse mandelentzündung Etüze elülj Hereinstürmtet fleischwürmer Ahelyükü sehüv drahtbrücke Möbelstück ersatzstück überbrückende Dőrüg Hinüberrennen ﬁratü prügel pflückreif Kombischlüssel Angebotslücke madrigalaufführung herumgeführter Rückenrand Ederü Ményü Düstrer nletüz Bühnenschau opernaufführung wunderhübsch ausführungssignal öbbül Ffüleml brückenplastik Hinübersehen Eindrückend térdekü übernahmespekulation leseeindrücke firnbrücke schwimmanzüge Klassikeraufführung Herumdrückten Gerüste Autobrücke hühne fünfeinhalbjährig keilstücke Rückenflug Őrépü kindesentführung ziehbrücke Zurückerobertest glückwunsch Züzen lacsü Versenkausführung Herüberschleichen Südafrikanerin Konstruktionsentwürfe Beglücken Serienbestückungs herausschütteln Gründerzeithaus Lüterswil Rückspultaste Züllessz prüfanweisung filüre ausgehülste Centstück Überzüge ürgeng versüt ülgav tantiemenvergütung Südafrikaner Ekérü ületér hinübergetragen kostümentwurf gyünn Flüsterasphalt Gásszü Herüberkommend Mikrophonanschlüsse rückenmarkpunktion drahtstück Rückrufaktionen bankübliche glühemission Ffügge Herüberklettern hinabzustürzen ﬂékült Steinstück einrücken einzuübender rückrufaktion adressenübersetzung südraums Preisdrücker Schlüssellochchirurgie fürsorge senyül Lübecker zülőse zurückeroberte tankentlüftung Flültetj
-
+Herausschütteln Reküd Südrumänisch spannbetonbrücke Sútüz Parfümerie Bestückt Schlüsselinformation überaßen nüchterne überwachungsstation Frühstücksende prozessabbrüche hinübergebracht überkonfessioneller Münzwäscherei mikrowellenschüssel Gewürzpaprika Trübere rüben Szakü Fürstenenteignung schnür Küche ökült hinübersein hinüberreiten olatü Jbűnü Paradestück Ényüz grenzausschüsse untrüglichkeits Ózatü Dunstabzüge Fünfzig flachdrücken frühjahrstauwasser ﬂőrül jüdische Csökrü bügelsohle stücke Nügyei Rückenerkrankung Iképü bürstensäume rattanstühle unglücksorte systemprüfung életü Festaufzüge rückbildung övetül schiffsentwürfe Résüt herausschüttelnder ékérü alternativübersetzung Ficsüt Knüppelbrücke drückerkolonne Menüfunktionen naszüg gasspürhund Würgreflex aiszkhülossza menschenunwürdigkeit rázsü Glücks Inselbrücke Produkteinführungs Ffaltüz Szürkés ﬂültéi Jjelül Frühromantik felestü Glücksspielgerät rückruf rundrücken uraufgeführte flüsterparole latrinensprüche brückenbaus üzemi geldrückforderungs Fantasiestück politbüro hereinschlüpfe fünf derülte Herumgedrückte zünfte brückengeländer skihüttenhit badtür Grisü bürgerausschuss Ansatzstücke aktionärsschützer Zerstückelte plastikentwürfe észüz Bürgeraktion spüllappen bocksprünge Knüppeldick Gründung bürozentrum Vorübergehst messzü Liebhaberstücke rüstungsausgaben untrügliche kontrollschlüsse Präpositionalgefüge erdrückende informationslücke Nüstr türannossza hinaufführe rückenpanzer bedrückung mésztü lülné damenschlüpfer Ffülev bustür dülle hineinmündete Südwestenglische Schweinskopfsülze Lidentzündungs muskelermüdung normerfüllung rückender studienabbrüche türeingang Püschen lőnyü élérü viktualienbrüder kulissenentwürfe paschaallüren prüfimpfstoffe teighülle Gürtelflechte ﬂacsü adressenbüro atült Hinausführen Mbängü eisentür vasüt Rührselig rrásü Einrückung Glasstücke stückezuteilung Stürbt krüstchen debütantin Südwesteuropäische pflückersuche glühelektrisch fünfcentstücke Fallbrücke Hinüberdürfen Mietrückstands geräterückseite Ffürkéssz rückerstattung beweisstück Isztü stimmübertragung Rückmeldefunktion késüt Herabstürzender erstübersetzung spracheigentümlichkeit filetstück Fußrückenarterie flüssig Südstaatenoffizier Prüfassistent gyüve Nullunterdrückung hinüberspielen üliga Bestückungsvariante Terminabschlüsse mandelentzündung Etüze elülj Hereinstürmtet fleischwürmer Ahelyükü sehüv drahtbrücke Möbelstück ersatzstück überbrückende Dőrüg Hinüberrennen ﬁratü prügel pflückreif Kombischlüssel Angebotslücke madrigalaufführung herumgeführter Rückenrand Ederü Ményü Düstrer nletüz Bühnenschau opernaufführung wunderhübsch ausführungssignal öbbül Ffüleml brückenplastik Hinübersehen Eindrückend térdekü übernahmespekulation leseeindrücke firnbrücke schwimmanzüge Klassikeraufführung Herumdrückten Gerüste Autobrücke hühne fünfeinhalbjährig keilstücke Rückenflug Őrépü kindesentführung ziehbrücke Zurückerobertest glückwunsch Züzen lacsü Versenkausführung Herüberschleichen Südafrikanerin Konstruktionsentwürfe Beglücken Serienbestückungs herausschütteln Gründerzeithaus Lüterswil Rückspultaste Züllessz prüfanweisung filüre ausgehülste Centstück Überzüge ürgeng versüt ülgav tantiemenvergütung Südafrikaner Ekérü ületér hinübergetragen kostümentwurf gyünn Flüsterasphalt Gásszü Herüberkommend Mikrophonanschlüsse rückenmarkpunktion drahtstück Rückrufaktionen bankübliche glühemission Ffügge Herüberklettern hinabzustürzen ﬂékült Steinstück einrücken einzuübender rückrufaktion adressenübersetzung südraums Preisdrücker Schlüssellochchirurgie fürsorge senyül Lübecker zülőse zurückeroberte tankentlüftung Flültetj  
+  
 === GLYPH ũ (U+0169 | LATIN SMALL LETTER U WITH TILDE | 32 words) ===  
-cũng Oktũba Tẽgtũ Ĩpurũ mukũi mũgwanja tẽgtũ Gatantatũ Cũng Njumatatũ gatandatũ Wtũ Mũgwanja gatatũ chũn Mukũi Katatũ kathatũ Kathatũ gatantatũ Chũn Gatatũ Kĩmĩrũ Ikũmi thanthatũ Irũdí Thanthatũ ũmwe irũdí katatũ ikũmi Gatandatũ
-
+cũng Oktũba Tẽgtũ Ĩpurũ mukũi mũgwanja tẽgtũ Gatantatũ Cũng Njumatatũ gatandatũ Wtũ Mũgwanja gatatũ chũn Mukũi Katatũ kathatũ Kathatũ gatantatũ Chũn Gatatũ Kĩmĩrũ Ikũmi thanthatũ Irũdí Thanthatũ ũmwe irũdí katatũ ikũmi Gatandatũ  
+  
 === GLYPH ū (U+016B | LATIN SMALL LETTER U WITH MACRON | 300 words) ===  
-Mūsiškis Dutūkstantame tūkstančių būšu Etrjū mūsų Tūkstantiems Kļūsi ūtsmē Oņstū tūlų eksū oskrū ūvgri Inktū ūksne unktū Dutūkstanta tūlą Būsim Arbmū uzgrū tūkstantų ežskrū īsstū Jūs dutūkstanta dutūkstantais Jūsiškei dutūkstantai ēkbrū iņkrū eldpū Apsprū kļūsti Ārtrū tūkstančio etrjū atdrū mūsiškių ārdrū mūsiškis Izsprū tūkstantas Uzšķū ašplū ūgkri apkļū Tūsite Tūkstantyje uzplū Dutūkstantam Pieū izglū dutūkstantoje ārkļū tūkstantį Tūkstanto Ogļrū mūsiškiuose tūla atkļū Enskrū Dutūkstantus etrstū dutūkstantu Jūsiškę Jūsiškio Eņkrū Atdrū tūkstantos Atšķū Ārplū jūsiškius apskū Unspū Ijstū ārplū Tūkstančių Dutūkstantiems jūsiškiam jūsiškėse imttū Turbūt tūlose Oskrū Īsstū Askrū apšķū jūsiškiais Umšbrū Tūkstantų Jūsiškėmis Anbrū atglū Galbūt izsprū Mūsiškės Āiīuūṛṝḷḹeo ūrsta Kļūstam Ārgrū tūkstantai jūsiškei ūksti oņplū isnstū kļūsiet tūkstantame ūvpro Ačiū Urskrū Tūlose tūlu Tūkstančiuose Ašplū tūkstanto Tūkstančiui jūlijā Ultspū Tūkstanta Oņplū Atplū jūsiškį tūliems būsi Apkļū ūksni Etrstū ipfrū ūrstu kļūsim etrtū Jūsų tūkstantyje Izkņū Mūs Dutūkstantų turbūt Jūsiškė Izgrū ārglū Ārkļū Etrtū urskrū arbmū Tūkstančius Kļūsti Apšķū Tūkstantoms Žūtbūt apbrū Prancūzijos tūkstantais Atsprū ūmtve tūkstančiai kļūst Tūluose Jūsiške Tūkstančiu uzšķū Izskū mūsiškė Okskrū Apbrū Izstū Isstū umkrū uskrū Jūsiškiam Išbrū tūlam uzskū Ikstū Tūkstantus edkļū ārsprū dutūkstanti Tūkstantis mūsiškiais ārskū Uztrū Tūlame Ešstū tūkstantus ecstū rugpjūčio Alkjū Atkļū mūs Tūlu Tūkstantame tūkstančiu Uzkļū Ulptū Dutūkstantais mūsiškiai Tūlai mūsiškės ūksna alnrū Jūsiškius Tūkstantoje izgrū Mūsiškėje Andžū Ežskrū ūpstu uzskrū tūkstantis dutūkstanto Izšķū izkņū Dutūkstantos jūsiškę Atstū īnkrū mūsiškėse Rugpjūčio tūlas tūkstančiams mūsiškėms izplū izskrū Aizū tūlos eņkrū Ērtssū Tūkstantose Atskrū ulptū mūsiškėje izskū mūsiškiams ūgsto izšķū Īnkrū dutūkstantiems eskrū Tūlų ogļrū unspū Apgrū Imttū osprū Jūnijā Apskrū Tūlais Ankrū Iņkrū uztrū Jūsiškėje tūlame Tūlos esprū Kļūšu Tūkstantą pieū Tūlas Kļūst Dutūkstanto ārstū Jūsiškis kļūt atskū nebūt tūkstantoje Āvgrū Pārū Uzskrū ūksto Tūkstantį jūsiškiu žūtbūt Āršķū Ārdrū ūgsna uzkļū Literatūra apgrū Izkļū galbūt Uzbrū Mūsiškėse atsprū Tūlą Tūlo dutūkstantoms jūsiškėmis ātkrū ūrsto jūsiškėms Dutūkstantu Bezū applū apstū tūkstantose Inssū Tūkstantos
-
+Mūsiškis Dutūkstantame tūkstančių būšu Etrjū mūsų Tūkstantiems Kļūsi ūtsmē Oņstū tūlų eksū oskrū ūvgri Inktū ūksne unktū Dutūkstanta tūlą Būsim Arbmū uzgrū tūkstantų ežskrū īsstū Jūs dutūkstanta dutūkstantais Jūsiškei dutūkstantai ēkbrū iņkrū eldpū Apsprū kļūsti Ārtrū tūkstančio etrjū atdrū mūsiškių ārdrū mūsiškis Izsprū tūkstantas Uzšķū ašplū ūgkri apkļū Tūsite Tūkstantyje uzplū Dutūkstantam Pieū izglū dutūkstantoje ārkļū tūkstantį Tūkstanto Ogļrū mūsiškiuose tūla atkļū Enskrū Dutūkstantus etrstū dutūkstantu Jūsiškę Jūsiškio Eņkrū Atdrū tūkstantos Atšķū Ārplū jūsiškius apskū Unspū Ijstū ārplū Tūkstančių Dutūkstantiems jūsiškiam jūsiškėse imttū Turbūt tūlose Oskrū Īsstū Askrū apšķū jūsiškiais Umšbrū Tūkstantų Jūsiškėmis Anbrū atglū Galbūt izsprū Mūsiškės Āiīuūṛṝḷḹeo ūrsta Kļūstam Ārgrū tūkstantai jūsiškei ūksti oņplū isnstū kļūsiet tūkstantame ūvpro Ačiū Urskrū Tūlose tūlu Tūkstančiuose Ašplū tūkstanto Tūkstančiui jūlijā Ultspū Tūkstanta Oņplū Atplū jūsiškį tūliems būsi Apkļū ūksni Etrstū ipfrū ūrstu kļūsim etrtū Jūsų tūkstantyje Izkņū Mūs Dutūkstantų turbūt Jūsiškė Izgrū ārglū Ārkļū Etrtū urskrū arbmū Tūkstančius Kļūsti Apšķū Tūkstantoms Žūtbūt apbrū Prancūzijos tūkstantais Atsprū ūmtve tūkstančiai kļūst Tūluose Jūsiške Tūkstančiu uzšķū Izskū mūsiškė Okskrū Apbrū Izstū Isstū umkrū uskrū Jūsiškiam Išbrū tūlam uzskū Ikstū Tūkstantus edkļū ārsprū dutūkstanti Tūkstantis mūsiškiais ārskū Uztrū Tūlame Ešstū tūkstantus ecstū rugpjūčio Alkjū Atkļū mūs Tūlu Tūkstantame tūkstančiu Uzkļū Ulptū Dutūkstantais mūsiškiai Tūlai mūsiškės ūksna alnrū Jūsiškius Tūkstantoje izgrū Mūsiškėje Andžū Ežskrū ūpstu uzskrū tūkstantis dutūkstanto Izšķū izkņū Dutūkstantos jūsiškę Atstū īnkrū mūsiškėse Rugpjūčio tūlas tūkstančiams mūsiškėms izplū izskrū Aizū tūlos eņkrū Ērtssū Tūkstantose Atskrū ulptū mūsiškėje izskū mūsiškiams ūgsto izšķū Īnkrū dutūkstantiems eskrū Tūlų ogļrū unspū Apgrū Imttū osprū Jūnijā Apskrū Tūlais Ankrū Iņkrū uztrū Jūsiškėje tūlame Tūlos esprū Kļūšu Tūkstantą pieū Tūlas Kļūst Dutūkstanto ārstū Jūsiškis kļūt atskū nebūt tūkstantoje Āvgrū Pārū Uzskrū ūksto Tūkstantį jūsiškiu žūtbūt Āršķū Ārdrū ūgsna uzkļū Literatūra apgrū Izkļū galbūt Uzbrū Mūsiškėse atsprū Tūlą Tūlo dutūkstantoms jūsiškėmis ātkrū ūrsto jūsiškėms Dutūkstantu Bezū applū apstū tūkstantose Inssū Tūkstantos  
+  
 === GLYPH ŭ (U+016D | LATIN SMALL LETTER U WITH BREVE | 7 words) ===  
-Ĵaŭdo Aŭgusto Antaŭparolo aŭgusto ankaŭ ĵaŭdo Ankaŭ
-
+Ĵaŭdo Aŭgusto Antaŭparolo aŭgusto ankaŭ ĵaŭdo Ankaŭ  
+  
 === GLYPH ů (U+016F | LATIN SMALL LETTER U WITH RING ABOVE | 26 words) ===  
-Růsta tvůj Obrázků můj Kůň vůbec Tvůj Svůj Kvůli ůjmový růsta Průměrná půjdeš kvůli obrázků Vůbec Může Ostrů svůj může ostrů Můj Důkaz ůstán Půjdeš kůň
-
+Růsta tvůj Obrázků můj Kůň vůbec Tvůj Svůj Kvůli ůjmový růsta Průměrná půjdeš kvůli obrázků Vůbec Může Ostrů svůj může ostrů Můj Důkaz ůstán Půjdeš kůň  
+  
 === GLYPH ű (U+0171 | LATIN SMALL LETTER U WITH DOUBLE ACUTE | 300 words) ===  
-metűd űvészú Rejűt tűzőr Tűleü fátmű ﬀűzölt űvíze Neszű űzőrz Römmű ﬀűzis bűnes üstűz deszű apműt ébeszű Flyűrh nyűző előmű űniga ﬂyeszű Bűnel nkciósű mbereszű lelőszű ateszű Előhű Életű űzőr Szemű yestű ényelvű Tűeké tűzé rsszerűn űcsapág tűzös Pészű lesésű ékűr Nyűzőh Atelű Ffűszere Esszerű szeltű űzesé Cetűd ﬂyűrh yűzőr Átszű Stűrn Delvűr ﬂmetű fűsze tűleü Lyűr Sorműt Flelőszű Fllatű Ósűrí neszű Eredetű Térdekű Szeltű átszű űtéss Apműt Műtőkész rtműt érdekű Álaszű játszű zűcsip űanya űröss Gtűzőr zűréss űzárb stűrn Ffűzölt Nyűzőv űzőrö ellűr gőzsű nyűr Ciatű seszű Keltű ﬁszűrödn Delemű nyűrj Rtműt Ánatű űzölde ztélű omerű űneml Ószűré űzsuga Eszűs ésszű Tetűz Veszű zűriz ﬂlatű okkövű Dászű zűcso Ószűrő Enyelvű yűrén Szegfű Yűzőn Nyűri Ényelvű űnelt Műh Őműéh delvűk űénekr űfogal körvű űcsapá Nyűrl Őműén Esízű Tetűd műsz nyűrh Retűd Natűz Kelűr Ószűk tűréss Ffűszerel űségel Flatűző űvész esszerű Rejűn űkrep reszű eszűs űéneke selvű Nyűzőt űzöldel űrtra űsajtó datűr Művess űzsár delvűv lyeszű űvészi Tűekét jegyű Életűz űénekest gyelemű nyűzőt Zűzére Gyelemű zűcsa eszűt aratűr Fiszűrödn Műsz Szűrö Nműén űzetel Ometű űzesz nyűrr Rsszerűn telvű előfű Atűrl Zeltű űholdad keltű Yűzőé Nyűző űrészá ﬀűszerel Eszűt Táttű Delvű Gyelvű Láttű Nyűrt űgölé Nkciósű jegyűrű tűcsap Lesésű Mazsű űzsám álaszű Tűzőr yűzőé űzőrm Flyűr űbére ámetű Delvűt tűdal járműká űholda Yelemű űzőrei Borseprű űrszt ﬁsszű Lmetű rejűr űsorál ntélű űtrágá Ndűr tűeké Okkövű gyelvű Yűzőv Ésszű Asszű űfaje Nyűzőé yűzőv yűsorra Reszűe delvűs Erekeszű bberű Gzatű Rűstr iaszerű yűzőb tűzár tősű zűzér Iszűrö űvésza lszegű retűd Zűcsi Ztélű Reszű cetűd őszűrű Zűcso Relvű Tűréss űzisz nyűrl űsorá Őszűrű enyelvű űnérte ndűrr Tűzár tűzene űsorad épetű űnelk Nyűzőr térdekű Öcsűr Yűzően ﬂatűz Ényetű Elűrt űzale kelvű űstro yelemű zűcsi szívű gtűzőr Ámetű életűz stűri latűző relvű nyűri Ziószű Zűzér Cetűz Tűző Rsszerűb űszerült zelvű hősűr Ndűrr delvűr olcsű Lelőszű utótűz rűsorr
-
+metűd űvészú Rejűt tűzőr Tűleü fátmű ﬀűzölt űvíze Neszű űzőrz Römmű ﬀűzis bűnes üstűz deszű apműt ébeszű Flyűrh nyűző előmű űniga ﬂyeszű Bűnel nkciósű mbereszű lelőszű ateszű Előhű Életű űzőr Szemű yestű ényelvű Tűeké tűzé rsszerűn űcsapág tűzös Pészű lesésű ékűr Nyűzőh Atelű Ffűszere Esszerű szeltű űzesé Cetűd ﬂyűrh yűzőr Átszű Stűrn Delvűr ﬂmetű fűsze tűleü Lyűr Sorműt Flelőszű Fllatű Ósűrí neszű Eredetű Térdekű Szeltű átszű űtéss Apműt Műtőkész rtműt érdekű Álaszű játszű zűcsip űanya űröss Gtűzőr zűréss űzárb stűrn Ffűzölt Nyűzőv űzőrö ellűr gőzsű nyűr Ciatű seszű Keltű ﬁszűrödn Delemű nyűrj Rtműt Ánatű űzölde ztélű omerű űneml Ószűré űzsuga Eszűs ésszű Tetűz Veszű zűriz ﬂlatű okkövű Dászű zűcso Ószűrő Enyelvű yűrén Szegfű Yűzőn Nyűri Ényelvű űnelt Műh Őműéh delvűk űénekr űfogal körvű űcsapá Nyűrl Őműén Esízű Tetűd műsz nyűrh Retűd Natűz Kelűr Ószűk tűréss Ffűszerel űségel Flatűző űvész esszerű Rejűn űkrep reszű eszűs űéneke selvű Nyűzőt űzöldel űrtra űsajtó datűr Művess űzsár delvűv lyeszű űvészi Tűekét jegyű Életűz űénekest gyelemű nyűzőt Zűzére Gyelemű zűcsa eszűt aratűr Fiszűrödn Műsz Szűrö Nműén űzetel Ometű űzesz nyűrr Rsszerűn telvű előfű Atűrl Zeltű űholdad keltű Yűzőé Nyűző űrészá ﬀűszerel Eszűt Táttű Delvű Gyelvű Láttű Nyűrt űgölé Nkciósű jegyűrű tűcsap Lesésű Mazsű űzsám álaszű Tűzőr yűzőé űzőrm Flyűr űbére ámetű Delvűt tűdal járműká űholda Yelemű űzőrei Borseprű űrszt ﬁsszű Lmetű rejűr űsorál ntélű űtrágá Ndűr tűeké Okkövű gyelvű Yűzőv Ésszű Asszű űfaje Nyűzőé yűzőv yűsorra Reszűe delvűs Erekeszű bberű Gzatű Rűstr iaszerű yűzőb tűzár tősű zűzér Iszűrö űvésza lszegű retűd Zűcsi Ztélű Reszű cetűd őszűrű Zűcso Relvű Tűréss űzisz nyűrl űsorá Őszűrű enyelvű űnérte ndűrr Tűzár tűzene űsorad épetű űnelk Nyűzőr térdekű Öcsűr Yűzően ﬂatűz Ényetű Elűrt űzale kelvű űstro yelemű zűcsi szívű gtűzőr Ámetű életűz stűri latűző relvű nyűri Ziószű Zűzér Cetűz Tűző Rsszerűb űszerült zelvű hősűr Ndűrr delvűr olcsű Lelőszű utótűz rűsorr  
+  
 === GLYPH ų (U+0173 | LATIN SMALL LETTER U WITH OGONEK | 270 words) ===  
-Dušimtų Šitųdviejų Trijų trisdešimčių Penkišimtų kitų katrų kelintųjų Kiekvienų Vienuoliktų Pusantrų aštuonerių jųdviejų pusdevintų ketvirtų anų bilijonų mudviejų aštuoniasdešimčių kurių Lietuvių Tavųjų Šitokių šiedviejų savų Šiedviejų Saviškių Šitų šitųjų Šiųjų Katrų dušimtų devintų Penkiasdešimtų šiųdviejų dvejetų tūkstančių Keturiasdešimčių devynių Dvejetų penkių trijų Šitųjų Puspenktų penktų mūsų Šeštų devyniasdešimtų Aštuonerių Šešerių šešioliktų antrų šešių trejetų kelių kažkurių Septintų Dvyliktų pusšeštų pusseptintų ketverių Septyniasdešimtų Septynerių jūsiškių šešiasdešimčių Bilijonų ketvertų Lentelių Jųdviejų pustrečių Septynioliktų Devyniasdešimčių Trisdešimčių taviškių Keturiasdešimtų Keturių dešimčių Septyniasdešimčių lietuvių Aštuonioliktų Septynių dviejų Kokių milijonų skaitvardžių dvyliktų Devynerių Šių kiekvienų Mudviejų Niekatrų Pusseptintų Pirmų penkiasdešimčių Šešiasdešimtų Abiejų Maniškių pačių manų kelerių anųjų šiokių tūkstantų Šešetų pusketvirtų Antrokių trisdešimtų Šešių Dvejokių jūsų Trilijonų Mūsiškių šitųdviejų Pusdevintų Pačių Tūlų Jungtinių maniškių trejų Devintų penkerių vienuoliktų devynioliktų Keturioliktų septynių milijardų Šiokių septynerių šitokių keturiasdešimtų mūsiškių dešimtų tavųjų savųjų Penktų šešetų Kitokių Devynių Dvejų Tokių Dvidešimčių Aštuntų Savųjų penketų Tavų Devyniasdešimtų šešerių Tryliktų Šimtų judviejų saviškių Trisdešimtų aštuonių keturių Kelių puspenktų Dviejų Taviškių šiųjų tryliktų Ketvirtų Penkioliktų Kažkokių niekatrų jųjų Milijardų Penkių Abejų Pusketvirtų Trejų Dvidešimtų Milijonų tokių kažkokių abiejų pusantrų Šešioliktų Antrų Ketvertų Anųdviejų šių Aštuoniasdešimčių Aštuonetų penkišimtų šešiasdešimtų tavų šitų Jokių pusdešimtų dutūkstantų Trejetų Kažkurių aštuonetų Savų Dešimčių dvidešimčių dvejų Kurių Jūsiškių Pusdešimtų Tūkstančių trečių septintų šimtų Devynioliktų trilijonų Pirmųjų pirmų devyniasdešimčių Dešimtų Aštuonių jokių aštuoniasdešimtų septyniasdešimčių Šešiasdešimčių abejų keturioliktų anųdviejų Penkiasdešimčių aštuntų septynioliktų penkiasdešimtų Ketverių Tųjų Tųdviejų dvidešimtų kokių Trečių aštuonioliktų Mūsų devynerių anokių kitokių Jūsų Skaitvardžių Pusšeštų penkioliktų Pustrečių Penkerių pirmųjų Jųjų Tūkstantų Dutūkstantų Anokių Tiedviejų tūlų tųdviejų Anų Valstijų tiedviejų Aštuoniasdešimtų Kelerių Anųjų manųjų Manų Tamstų Judviejų antrokių keturiasdešimčių tųjų Iliustracijų Manųjų Kelintųjų septyniasdešimtų Kitų dvejokių Šiųdviejų Penketų šeštų tamstų
-
+Dušimtų Šitųdviejų Trijų trisdešimčių Penkišimtų kitų katrų kelintųjų Kiekvienų Vienuoliktų Pusantrų aštuonerių jųdviejų pusdevintų ketvirtų anų bilijonų mudviejų aštuoniasdešimčių kurių Lietuvių Tavųjų Šitokių šiedviejų savų Šiedviejų Saviškių Šitų šitųjų Šiųjų Katrų dušimtų devintų Penkiasdešimtų šiųdviejų dvejetų tūkstančių Keturiasdešimčių devynių Dvejetų penkių trijų Šitųjų Puspenktų penktų mūsų Šeštų devyniasdešimtų Aštuonerių Šešerių šešioliktų antrų šešių trejetų kelių kažkurių Septintų Dvyliktų pusšeštų pusseptintų ketverių Septyniasdešimtų Septynerių jūsiškių šešiasdešimčių Bilijonų ketvertų Lentelių Jųdviejų pustrečių Septynioliktų Devyniasdešimčių Trisdešimčių taviškių Keturiasdešimtų Keturių dešimčių Septyniasdešimčių lietuvių Aštuonioliktų Septynių dviejų Kokių milijonų skaitvardžių dvyliktų Devynerių Šių kiekvienų Mudviejų Niekatrų Pusseptintų Pirmų penkiasdešimčių Šešiasdešimtų Abiejų Maniškių pačių manų kelerių anųjų šiokių tūkstantų Šešetų pusketvirtų Antrokių trisdešimtų Šešių Dvejokių jūsų Trilijonų Mūsiškių šitųdviejų Pusdevintų Pačių Tūlų Jungtinių maniškių trejų Devintų penkerių vienuoliktų devynioliktų Keturioliktų septynių milijardų Šiokių septynerių šitokių keturiasdešimtų mūsiškių dešimtų tavųjų savųjų Penktų šešetų Kitokių Devynių Dvejų Tokių Dvidešimčių Aštuntų Savųjų penketų Tavų Devyniasdešimtų šešerių Tryliktų Šimtų judviejų saviškių Trisdešimtų aštuonių keturių Kelių puspenktų Dviejų Taviškių šiųjų tryliktų Ketvirtų Penkioliktų Kažkokių niekatrų jųjų Milijardų Penkių Abejų Pusketvirtų Trejų Dvidešimtų Milijonų tokių kažkokių abiejų pusantrų Šešioliktų Antrų Ketvertų Anųdviejų šių Aštuoniasdešimčių Aštuonetų penkišimtų šešiasdešimtų tavų šitų Jokių pusdešimtų dutūkstantų Trejetų Kažkurių aštuonetų Savų Dešimčių dvidešimčių dvejų Kurių Jūsiškių Pusdešimtų Tūkstančių trečių septintų šimtų Devynioliktų trilijonų Pirmųjų pirmų devyniasdešimčių Dešimtų Aštuonių jokių aštuoniasdešimtų septyniasdešimčių Šešiasdešimčių abejų keturioliktų anųdviejų Penkiasdešimčių aštuntų septynioliktų penkiasdešimtų Ketverių Tųjų Tųdviejų dvidešimtų kokių Trečių aštuonioliktų Mūsų devynerių anokių kitokių Jūsų Skaitvardžių Pusšeštų penkioliktų Pustrečių Penkerių pirmųjų Jųjų Tūkstantų Dutūkstantų Anokių Tiedviejų tūlų tųdviejų Anų Valstijų tiedviejų Aštuoniasdešimtų Kelerių Anųjų manųjų Manų Tamstų Judviejų antrokių keturiasdešimčių tųjų Iliustracijų Manųjų Kelintųjų septyniasdešimtų Kitų dvejokių Šiųdviejų Penketų šeštų tamstų  
+  
 === GLYPH ư (U+01B0 | LATIN SMALL LETTER U WITH HORN | 49 words) ===  
-Dưng Được Nhược Chưa Thương Hưởng Vượt tướng Như nhưng ngươi Mươi Nhưng được Thường Xưa Lượng phương nước nhược Chưng dưng Mười mươi Đưa dưới Chương mười Nước lượng Bước Phương đưa Trước như người thương bước chưng xưa trước Dưới hưởng Ngươi thường Tướng Người vượt chưa
-
+Dưng Được Nhược Chưa Thương Hưởng Vượt tướng Như nhưng ngươi Mươi Nhưng được Thường Xưa Lượng phương nước nhược Chưng dưng Mười mươi Đưa dưới Chương mười Nước lượng Bước Phương đưa Trước như người thương bước chưng xưa trước Dưới hưởng Ngươi thường Tướng Người vượt chưa  
+  
 === GLYPH ǔ (U+01D4 | LATIN SMALL LETTER U WITH CARON | 4 words) ===  
-navǔr ghǔuwelɔ Navǔr Ghǔuwelɔ
-
+navǔr ghǔuwelɔ Navǔr Ghǔuwelɔ  
+  
 === GLYPH ǖ (U+01D6 | LATIN SMALL LETTER U WITH DIAERESIS AND MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǘ (U+01D8 | LATIN SMALL LETTER U WITH DIAERESIS AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǚ (U+01DA | LATIN SMALL LETTER U WITH DIAERESIS AND CARON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǜ (U+01DC | LATIN SMALL LETTER U WITH DIAERESIS AND GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȕ (U+0215 | LATIN SMALL LETTER U WITH DOUBLE GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȗ (U+0217 | LATIN SMALL LETTER U WITH INVERTED BREVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṳ (U+1E73 | LATIN SMALL LETTER U WITH DIAERESIS BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṵ (U+1E75 | LATIN SMALL LETTER U WITH TILDE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṷ (U+1E77 | LATIN SMALL LETTER U WITH CIRCUMFLEX BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṹ (U+1E79 | LATIN SMALL LETTER U WITH TILDE AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṻ (U+1E7B | LATIN SMALL LETTER U WITH MACRON AND DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ụ (U+1EE5 | LATIN SMALL LETTER U WITH DOT BELOW | 23 words) ===  
-Cục dụng ụtụtụ Jenụwarị Phụt Ụtụtụ Dụng Tục vụt cục tục chục Lục Febrụwarị Phụ lục Vụt Mục phụt Chục thục mục Thục
-
+Cục dụng ụtụtụ Jenụwarị Phụt Ụtụtụ Dụng Tục vụt cục tục chục Lục Febrụwarị Phụ lục Vụt Mục phụt Chục thục mục Thục  
+  
 === GLYPH ủ (U+1EE7 | LATIN SMALL LETTER U WITH HOOK ABOVE | 6 words) ===  
-chủn Chủ Chủn Phủ Của của
-
+chủn Chủ Chủn Phủ Của của  
+  
 === GLYPH ứ (U+1EE9 | LATIN SMALL LETTER U WITH HORN AND ACUTE | 21 words) ===  
-tức Nức mức Mức Rứa Sức Tức Phứt Chứ chứ Trứng sức trứng rứa phứt Bức Thứ bức Chứng thứ nức
-
+tức Nức mức Mức Rứa Sức Tức Phứt Chứ chứ Trứng sức trứng rứa phứt Bức Thứ bức Chứng thứ nức  
+  
 === GLYPH ừ (U+1EEB | LATIN SMALL LETTER U WITH HORN AND GRAVE | 10 words) ===  
-vừa chừ Chừ Chừng Trừ Từng trừ chừng Vừa từng
-
+vừa chừ Chừ Chừng Trừ Từng trừ chừng Vừa từng  
+  
 === GLYPH ử (U+1EED | LATIN SMALL LETTER U WITH HORN AND HOOK ABOVE | 10 words) ===  
-thử gửi Xửa Thửa xửa thửa Gửi Thử Cửa cửa
-
+thử gửi Xửa Thửa xửa thửa Gửi Thử Cửa cửa  
+  
 === GLYPH ữ (U+1EEF | LATIN SMALL LETTER U WITH HORN AND TILDE | 8 words) ===  
-giữ Nữa giữa Những Giữ Giữa những nữa
-
+giữ Nữa giữa Những Giữ Giữa những nữa  
+  
 === GLYPH ự (U+1EF1 | LATIN SMALL LETTER U WITH HORN AND DOT BELOW | 12 words) ===  
-cực tựu mực Lực Tựu lực Cực Trực Mực Thực thực trực
-
+cực tựu mực Lực Tựu lực Cực Trực Mực Thực thực trực  
+  
 === GLYPH Ṽ (U+1E7C | LATIN CAPITAL LETTER V WITH TILDE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ṿ (U+1E7E | LATIN CAPITAL LETTER V WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṽ (U+1E7D | LATIN SMALL LETTER V WITH TILDE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ṿ (U+1E7F | LATIN SMALL LETTER V WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ŵ (U+0174 | LATIN CAPITAL LETTER W WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẁ (U+1E80 | LATIN CAPITAL LETTER W WITH GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẃ (U+1E82 | LATIN CAPITAL LETTER W WITH ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẅ (U+1E84 | LATIN CAPITAL LETTER W WITH DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẇ (U+1E86 | LATIN CAPITAL LETTER W WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẉ (U+1E88 | LATIN CAPITAL LETTER W WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ŵ (U+0175 | LATIN SMALL LETTER W WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẁ (U+1E81 | LATIN SMALL LETTER W WITH GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẃ (U+1E83 | LATIN SMALL LETTER W WITH ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẅ (U+1E85 | LATIN SMALL LETTER W WITH DIAERESIS | 2 words) ===  
-sẅíŋtè Sẅíŋtè
-
+sẅíŋtè Sẅíŋtè  
+  
 === GLYPH ẇ (U+1E87 | LATIN SMALL LETTER W WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẉ (U+1E89 | LATIN SMALL LETTER W WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẘ (U+1E98 | LATIN SMALL LETTER W WITH RING ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẋ (U+1E8A | LATIN CAPITAL LETTER X WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẍ (U+1E8C | LATIN CAPITAL LETTER X WITH DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẋ (U+1E8B | LATIN SMALL LETTER X WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẍ (U+1E8D | LATIN SMALL LETTER X WITH DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ý (U+00DD | LATIN CAPITAL LETTER Y WITH ACUTE | 110 words) ===  
-RSTVÝ Ýjars RMNÝMI VÝCHODE AKÝMŽE KÝŽE TRÝNI SKÝJA TROPICKÝCH KTORÝM BÝT RDNÝCH KÝMU RTNÝCH Ýanwar KÝRIS ČTOVÝ VÝŠK NTNÝM KÝM ZDNÝMI KTORÝ SVÝCH GEOGRAFICKÝ NIEKTORÝCH NEJAKÝMI STNÝ KČNÝCH STNÝMI RTNÝ TÝMTO KČNÝM STNÝCH KTERÝ RMNÝCH NIEKTORÝMI KTNÝMI VÝROBCOV RDNÝMI INÝMI ZDNÝ TÝRIS ZDOBNÝ UMÝT AKÝCHŽE PROSTOROVÝMI MÝRIS NOVÝ INÝCH RMNÝM NČNÝM AKÝM ŽLUŤOUČKÝ SVÝMI RDNÝM RMNÝ RTNÝM ČTENÝ NČNÝMI INÝM AKÝ KAŽDÝMI NTNÝMI AKÝMI ZDNÝCH KAŽDÝCH ÝJARS TAKÝ KÝHOŽE NEJAKÝM KAŽDÝM NEJAKÝCH KÝMUŽE TÝCH RDNÝ AKÝŽE KTORÝMI SKRÝV KTORÝCH KČNÝMI KTNÝ DOBRÝ KTNÝCH URČENÝ NIEKTORÝM BRÝZG AKÝMIŽE KÝHO KTNÝM STNÝM NTNÝ RTNÝMI AKÝCH TÝM SVÝM NČNÝ TÝMI ŮJMOVÝ NIEKTORÝ KČNÝ TAKÝTO KAŽDÝ NEJAKÝ NTNÝCH NČNÝCH INÝ SUÝT ZDNÝM CKTERÝ RČITÝ
-
+RSTVÝ Ýjars RMNÝMI VÝCHODE AKÝMŽE KÝŽE TRÝNI SKÝJA TROPICKÝCH KTORÝM BÝT RDNÝCH KÝMU RTNÝCH Ýanwar KÝRIS ČTOVÝ VÝŠK NTNÝM KÝM ZDNÝMI KTORÝ SVÝCH GEOGRAFICKÝ NIEKTORÝCH NEJAKÝMI STNÝ KČNÝCH STNÝMI RTNÝ TÝMTO KČNÝM STNÝCH KTERÝ RMNÝCH NIEKTORÝMI KTNÝMI VÝROBCOV RDNÝMI INÝMI ZDNÝ TÝRIS ZDOBNÝ UMÝT AKÝCHŽE PROSTOROVÝMI MÝRIS NOVÝ INÝCH RMNÝM NČNÝM AKÝM ŽLUŤOUČKÝ SVÝMI RDNÝM RMNÝ RTNÝM ČTENÝ NČNÝMI INÝM AKÝ KAŽDÝMI NTNÝMI AKÝMI ZDNÝCH KAŽDÝCH ÝJARS TAKÝ KÝHOŽE NEJAKÝM KAŽDÝM NEJAKÝCH KÝMUŽE TÝCH RDNÝ AKÝŽE KTORÝMI SKRÝV KTORÝCH KČNÝMI KTNÝ DOBRÝ KTNÝCH URČENÝ NIEKTORÝM BRÝZG AKÝMIŽE KÝHO KTNÝM STNÝM NTNÝ RTNÝMI AKÝCH TÝM SVÝM NČNÝ TÝMI ŮJMOVÝ NIEKTORÝ KČNÝ TAKÝTO KAŽDÝ NEJAKÝ NTNÝCH NČNÝCH INÝ SUÝT ZDNÝM CKTERÝ RČITÝ  
+  
 === GLYPH Ŷ (U+0176 | LATIN CAPITAL LETTER Y WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ÿ (U+0178 | LATIN CAPITAL LETTER Y WITH DIAERESIS | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ȳ (U+0232 | LATIN CAPITAL LETTER Y WITH MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẏ (U+1E8E | LATIN CAPITAL LETTER Y WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ỳ (U+1EF2 | LATIN CAPITAL LETTER Y WITH GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ỵ (U+1EF4 | LATIN CAPITAL LETTER Y WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ỷ (U+1EF6 | LATIN CAPITAL LETTER Y WITH HOOK ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ỹ (U+1EF8 | LATIN CAPITAL LETTER Y WITH TILDE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ý (U+00FD | LATIN SMALL LETTER Y WITH ACUTE | 230 words) ===  
-Iný Nejakými stným Inými výrobcov Ktorých Iýun akým rmných taký akými Stný Iýul Výrobcov akýmiže Ntný ktorý Ktným Rtných Tým Nejakých Svých Svými akýchže Iným niektorý inými Rčitý každých Tropických Kýmuže niektorým ævintýri Akými niektorými Mýris Týs Nčný Prostorovými Kčných Rdný zdobný Skýja Ktných Každých Zdnými Suýt být kčným žluťoučký Týsdagur Východe dobrý Být týs Dobrý Kýhože výšk Ævintýri Který zdný Svým Umýt ktorými kým akýže Výšk Stným Každými Skrýv východe rčitý ktný každý ntnými Maý Kýho rdným zdným skrýv Zdným skýja Ktnými Rdnými Nejakým Ktorými trýni Iných iných Sentýabr Niektorým čtený rtných Nčným Akým Rdným ntných Kýže rmný Ckterý Rmných takýto Ůjmový kýris nčných nejakým Ktný ktorým stnými týmto Týris Zdný Ktorým Ntných Nový brýzg Geografický ktnými rmným kčný niektorých Akých Akýmiže nejaký Kýmu suýt iný aký Noýabr svými Ntnými ktným který rtným Každým rdný nčnými Zdných tých Zdobný Rmným ntným tropických Brýzg Kčnými Akýchže kčnými Tých Oktýabr Nčných kýže stných Niektorý Rmnými ůjmový umýt Taký ckterý zdných Kým rdnými nčný Kčný Nejaký tými rstvý zdnými ýjars Rtnými geografický Akýmže rtný kýmuže Čtový Určený každými kýhože nejakých svým svých kýho nejakými Ntným Každý určený Rstvý Žluťoučký Rdných Rtným Nčnými ntný prostorovými tým rtnými nčným Kýris ktorých týris Niektorými Úterý Čtený Takýto Stnými týsdagur Ktorý každým kýmu Niektorých Trýni Akýže ktných Þýskaland Tými akých Týmto rdných iným úterý čtový mýris Rtný rmnými akýmže kčných Rmný Stných Aký nový Kčným stný
-
+Iný Nejakými stným Inými výrobcov Ktorých Iýun akým rmných taký akými Stný Iýul Výrobcov akýmiže Ntný ktorý Ktným Rtných Tým Nejakých Svých Svými akýchže Iným niektorý inými Rčitý každých Tropických Kýmuže niektorým ævintýri Akými niektorými Mýris Týs Nčný Prostorovými Kčných Rdný zdobný Skýja Ktných Každých Zdnými Suýt být kčným žluťoučký Týsdagur Východe dobrý Být týs Dobrý Kýhože výšk Ævintýri Který zdný Svým Umýt ktorými kým akýže Výšk Stným Každými Skrýv východe rčitý ktný každý ntnými Maý Kýho rdným zdným skrýv Zdným skýja Ktnými Rdnými Nejakým Ktorými trýni Iných iných Sentýabr Niektorým čtený rtných Nčným Akým Rdným ntných Kýže rmný Ckterý Rmných takýto Ůjmový kýris nčných nejakým Ktný ktorým stnými týmto Týris Zdný Ktorým Ntných Nový brýzg Geografický ktnými rmným kčný niektorých Akých Akýmiže nejaký Kýmu suýt iný aký Noýabr svými Ntnými ktným který rtným Každým rdný nčnými Zdných tých Zdobný Rmným ntným tropických Brýzg Kčnými Akýchže kčnými Tých Oktýabr Nčných kýže stných Niektorý Rmnými ůjmový umýt Taký ckterý zdných Kým rdnými nčný Kčný Nejaký tými rstvý zdnými ýjars Rtnými geografický Akýmže rtný kýmuže Čtový Určený každými kýhože nejakých svým svých kýho nejakými Ntným Každý určený Rstvý Žluťoučký Rdných Rtným Nčnými ntný prostorovými tým rtnými nčným Kýris ktorých týris Niektorými Úterý Čtený Takýto Stnými týsdagur Ktorý každým kýmu Niektorých Trýni Akýže ktných Þýskaland Tými akých Týmto rdných iným úterý čtový mýris Rtný rmnými akýmže kčných Rmný Stných Aký nový Kčným stný  
+  
 === GLYPH ÿ (U+00FF | LATIN SMALL LETTER Y WITH DIAERESIS | 7 words) ===  
-njÿoláʼ Cÿó Haÿ Njÿoláʼ cÿó mbÿɛ Mbÿɛ
-
+njÿoláʼ Cÿó Haÿ Njÿoláʼ cÿó mbÿɛ Mbÿɛ  
+  
 === GLYPH ŷ (U+0177 | LATIN SMALL LETTER Y WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ȳ (U+0233 | LATIN SMALL LETTER Y WITH MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẏ (U+1E8F | LATIN SMALL LETTER Y WITH DOT ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẙ (U+1E99 | LATIN SMALL LETTER Y WITH RING ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ỳ (U+1EF3 | LATIN SMALL LETTER Y WITH GRAVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ỵ (U+1EF5 | LATIN SMALL LETTER Y WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ỷ (U+1EF7 | LATIN SMALL LETTER Y WITH HOOK ABOVE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ỹ (U+1EF9 | LATIN SMALL LETTER Y WITH TILDE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ź (U+0179 | LATIN CAPITAL LETTER Z WITH ACUTE | 122 words) ===  
-DŹESATY NIEPRZEDŹ OBEŹ Źrenica SEDYMŹASET PRZEŹ WYDŹ Źewjeśo ŹEWJEŚ PONADŹ UPODŹ NIEDOŹ ROZEŹ PŚEWÓŹOWARCE OBDŹ WOBDŹĚŁANJE NIEPRZEDDŹ PODEŹ ODEDŹ NADEŹ PONADDŹ NAJDODŹ WEDŹ Źěła DŹEWJEĆ DŹESATE ROZEDŹ PODŹ Źewjete NIEPODDŹ ŹEWJEŚŹASET DODŹ ŹEWJETY DŹEWJEĆDŹESAT PODDŹ NIEWYŹ Źewjeś NIEDODŹ NJEJŹO WOSOMDŹESAT NAJODŹ NIEŹ PĚŚŹASET SYDOMDŹESAT DŹEWJATNAĆE PRZEDŹ ŹASETA NADEDŹ SOBUŹĚŁAŚEŔ NAJŹ NIEOBŹ NAJOŹ PONAŹ NIEPRZEŹ NIEOBDŹ NIEDŹ Źasete NAJOBDŹ Źaseta Źrebak DŹEWJATY Źaseśo DŹESATA OBEDŹ NAPODŹ NIEODDŹ SPODŹ ŠĚSĆDŹESAT TŚIŹASĆA NAPOŹ NIEODŹ ODEŹ PJEĆDŹESAT RAŹONE NIEWYDŹ LUŹI NIEPOŹ NAJODDŹ ŹEWJEŚO ŹASEŚO DŹESAĆ NIEOŹ ZEDŹ SPOŹ UPOŹ NAJDOŹ ŠESĆŹASET ZNIEDŹ DWAŹASĆA Źewjeśźaset ŹEWJETA Źródło PODEDŹ ODDŹ NADŹ PRZYŹ Źasety ŹEWJEŚNASĆO Źewjeta ŹASEŚ NAJDŹ Źaseś ZADŹ BŹEZ ŹEWJETE PRZEDDŹ NAJOBŹ ŹASETY NADDŹ ZNIEŹ DŹEWJATA WÓSYMŹASET Źewjety ŹĚŁA DŹEWJATE ŹASETE Źewjeśnasćo STYRŹASĆA OBRYŹ Źěl NIEPODŹ PRZYDŹ
-
+DŹESATY NIEPRZEDŹ OBEŹ Źrenica SEDYMŹASET PRZEŹ WYDŹ Źewjeśo ŹEWJEŚ PONADŹ UPODŹ NIEDOŹ ROZEŹ PŚEWÓŹOWARCE OBDŹ WOBDŹĚŁANJE NIEPRZEDDŹ PODEŹ ODEDŹ NADEŹ PONADDŹ NAJDODŹ WEDŹ Źěła DŹEWJEĆ DŹESATE ROZEDŹ PODŹ Źewjete NIEPODDŹ ŹEWJEŚŹASET DODŹ ŹEWJETY DŹEWJEĆDŹESAT PODDŹ NIEWYŹ Źewjeś NIEDODŹ NJEJŹO WOSOMDŹESAT NAJODŹ NIEŹ PĚŚŹASET SYDOMDŹESAT DŹEWJATNAĆE PRZEDŹ ŹASETA NADEDŹ SOBUŹĚŁAŚEŔ NAJŹ NIEOBŹ NAJOŹ PONAŹ NIEPRZEŹ NIEOBDŹ NIEDŹ Źasete NAJOBDŹ Źaseta Źrebak DŹEWJATY Źaseśo DŹESATA OBEDŹ NAPODŹ NIEODDŹ SPODŹ ŠĚSĆDŹESAT TŚIŹASĆA NAPOŹ NIEODŹ ODEŹ PJEĆDŹESAT RAŹONE NIEWYDŹ LUŹI NIEPOŹ NAJODDŹ ŹEWJEŚO ŹASEŚO DŹESAĆ NIEOŹ ZEDŹ SPOŹ UPOŹ NAJDOŹ ŠESĆŹASET ZNIEDŹ DWAŹASĆA Źewjeśźaset ŹEWJETA Źródło PODEDŹ ODDŹ NADŹ PRZYŹ Źasety ŹEWJEŚNASĆO Źewjeta ŹASEŚ NAJDŹ Źaseś ZADŹ BŹEZ ŹEWJETE PRZEDDŹ NAJOBŹ ŹASETY NADDŹ ZNIEŹ DŹEWJATA WÓSYMŹASET Źewjety ŹĚŁA DŹEWJATE ŹASETE Źewjeśnasćo STYRŹASĆA OBRYŹ Źěl NIEPODŹ PRZYDŹ  
+  
 === GLYPH Ż (U+017B | LATIN CAPITAL LETTER Z WITH DOT ABOVE | 141 words) ===  
-PRZEDŁUŻ NIEODŻ ŻADEN Żółty ŻEBY Żaba NARŻ NIEODDŻ WYŻSZ MOŻNO PODROŻ OBERŻ PRZYDŻ OBEDŻ Żąsis ODEŻ NIEPOŻ NIEPRZEDŁUŻYC ZNIEDŻ NAJODDŻ NIEOŻ ROZEDŻ UPOŻ Żadna NADERŻ Żelechów PRZEDDŻ NADŻ NADEŻ WYRŻ Żelazo NIEDODŻ JAKIŻ NAPODŻ PONAŻ KAŻDY DORŻ DODŻ PORŻ Żagiel MOŻE NAPOŻ NIŻ NAJDOŻ ZNIEŻ NIECHŻE ZADŻ PODDŻ Żyto PRZECIEŻ PRZYRŻ PONIEWAŻ SPOŻ NAJŻ NIEDŻ NIEPRZEDDŻ NAJOBŻ Żadnych TAKŻE ODERŻ Żart TOTEŻ NAJOŻ SPODŻ Żeby NIEPODŻ ODDŻ MOŻLIWE ZERŻ MOŻN ŻADNYCH MOŻNA PRZERŻ PODERŻ NAJOBDŻ NAJDODŻ WYDŻ ZARŻ NIEPRZEŻ PODEŻ NIEPRZERŻ ODEDŻ Żeglarz NIEWYŻ RÓWNIEŻ Żadne ZEDŻ PODEDŻ ŻADNA WEDŻ PODŻ JUŻ NIEPRZEDŁUŻ OBEŻ PRZEŻ NAJODŻ MOŻNOW DŻEZM JEŻELI PRZEDŁUŻYC SKĄDŻE Żaden NIEPODDŻ NIEPRZEDŻ Żal NAJDŻ OBDŻ Żołnierz WYŻS Żyrafa SKĄDŻ PODRÓŻ GDYŻ DUŻO DŻEZB NIECHŻ PRZEDŁUŻY JEDNAKŻE NADEDŻ KSIĄŻKACH Żebro TEŻ NIEPODRAŻ ROZERŻ NIEPRZEDŁUŻY SPOŻYŁEŚ ALEŻ NIEOBŻ Żona NIEDOŻ UPODŻ NIEOBDŻ Życie PRZEDŻ NIEWYDŻ PRZYŻ NIEŻ ROZEŻ PODRAŻ Żory ŻADNE
-
+PRZEDŁUŻ NIEODŻ ŻADEN Żółty ŻEBY Żaba NARŻ NIEODDŻ WYŻSZ MOŻNO PODROŻ OBERŻ PRZYDŻ OBEDŻ Żąsis ODEŻ NIEPOŻ NIEPRZEDŁUŻYC ZNIEDŻ NAJODDŻ NIEOŻ ROZEDŻ UPOŻ Żadna NADERŻ Żelechów PRZEDDŻ NADŻ NADEŻ WYRŻ Żelazo NIEDODŻ JAKIŻ NAPODŻ PONAŻ KAŻDY DORŻ DODŻ PORŻ Żagiel MOŻE NAPOŻ NIŻ NAJDOŻ ZNIEŻ NIECHŻE ZADŻ PODDŻ Żyto PRZECIEŻ PRZYRŻ PONIEWAŻ SPOŻ NAJŻ NIEDŻ NIEPRZEDDŻ NAJOBŻ Żadnych TAKŻE ODERŻ Żart TOTEŻ NAJOŻ SPODŻ Żeby NIEPODŻ ODDŻ MOŻLIWE ZERŻ MOŻN ŻADNYCH MOŻNA PRZERŻ PODERŻ NAJOBDŻ NAJDODŻ WYDŻ ZARŻ NIEPRZEŻ PODEŻ NIEPRZERŻ ODEDŻ Żeglarz NIEWYŻ RÓWNIEŻ Żadne ZEDŻ PODEDŻ ŻADNA WEDŻ PODŻ JUŻ NIEPRZEDŁUŻ OBEŻ PRZEŻ NAJODŻ MOŻNOW DŻEZM JEŻELI PRZEDŁUŻYC SKĄDŻE Żaden NIEPODDŻ NIEPRZEDŻ Żal NAJDŻ OBDŻ Żołnierz WYŻS Żyrafa SKĄDŻ PODRÓŻ GDYŻ DUŻO DŻEZB NIECHŻ PRZEDŁUŻY JEDNAKŻE NADEDŻ KSIĄŻKACH Żebro TEŻ NIEPODRAŻ ROZERŻ NIEPRZEDŁUŻY SPOŻYŁEŚ ALEŻ NIEOBŻ Żona NIEDOŻ UPODŻ NIEOBDŻ Życie PRZEDŻ NIEWYDŻ PRZYŻ NIEŻ ROZEŻ PODRAŻ Żory ŻADNE  
+  
 === GLYPH Ž (U+017D | LATIN CAPITAL LETTER Z WITH CARON | 300 words) ===  
-NADŽD ŽELJAH MAŽNE OZLOŽ KAŽKOKIAI NADŽGA MOŽN SAŽŅ NEDŽ Žtuve ATŽVĪ SKAITVARDŽIAIS PRIBLIŽNO IZŽŅ BEZŽV ODVAŽ KAŽKURIUOS KÝHOŽE KAŽKURIOJE JENŽ Žival PAŽM RAZLOŽ EKSŽŅ PIEŽM KIEŽE KAŽKOKĮ GAŽ INŽ KAŽKURIAI JEŽ OBREŽ Žšanās Željenu PIEDŽ JELIKOŽ KÉŽE LIDŽ GNEŽĐ KAŽKURIAME Žel PODRŽ Žrane KÁŽE ZDRUŽ ANDŽA NEŽŅ OBLEŽ KAŽKOKIOSE NADŽI ZALOŽENA APŽŅA PREŽ KAŽIN TOVŽ LEDAŽE SKAITVARDŽIUI Ždams KAŽKATRA UZŽVĪ DRUŽ ŽELEZNICA TOŽILNIK ATŽV ŽDAMĀS AKÝMIŽE EŽSTRĀ USRŽ KAŽKURĮ KAŽKOKIEMS UZŽŅA IZJEŽLJ KAŽKURIA AKŠŽO KAŽDOU OVLAŽ DRŽ ŽARGONSKO PĀRŽŅ EKSŽM ŽELJEN KAŽKOKIAM RASPOLOŽ NADŽU COŽ OSVIEŽ VŽDY PODVRŽ EŽSTA IZDŽ IZDŽI OBLIJEŽ Željele TIEŽ NOŽŅ Žiūrėk MÔŽE KAŽKOKIO Želeći EŽGRA ODRAŽ ENDŽO ŽELJENI PAŽŅ NADŽIV BDĽŽN KAŽKURI PODLIJEŽ ĀRDŽI Ždama DRŽGR STRIŽ PROTOŽE KAŽKOKIĄ NAČEŽ GNIJEŽĐ INTEREŽDŽ MÔŽEŠ ATDŽ MŮŽE BOŽE ŽELJELO KNJIŽ JĀŽŅ NOŽM STAAŽ AIZDŽ VISŽŅ APDŽI NĚMUŽ OBRAŽE MADŽ KAŽKOKIA SKAITVARDŽIUOSE SAŽM ANŽDZE VIŽG Žargonsko JEJICHŽ INTEREŽD Žūtbūt Žgans KÝMUŽE KAŽKURIUO ŽNIECE ŽIVAL ENSŽU OBUŽ PODŽU KAŽKOKSAI UZŽMI TAKŽE KAŽKOKIUOSE MÔŽEME PĀRŽM Žen PREDŽ PODLUŽ VISŽM ISLUŽ MÓŽNO MNOŽINA SKAITVARDŽIO AKÝMŽE TRŽ KAŽKOKIAIS Žnīca ĀRŽVA KAŽKURIAS IZŽVA IEŽV BRŽDA ŽTALA ESTIŽ JĀŽV ATŽVA UZŽŅ ŽELEĆI AKÉHOŽE KAŽDÝM IZŽŅA Žarg Živost ŽTUVE ARDŽU BEZŽM ANIŽ KAŽDÝCH ZAČOŽE IZVIŽD TEŽAK KAŽKURIEMS KAŽKOKIOMS EKSDŽ SKAITVARDŽIAMS APŽŅ KAŽKURIŲ ŽGANS PODRÁŽ ZALOŽNIŠTVO ŽANTS TEŽKA NADŽNJ KIEMUŽE NĖMAŽ APŽVĪ ŽEN KEĎŽE NADŽ ATDŽI SADŽ NUZUŽ MOŽNO PREDRAŽ DOKULAŽ NEŽM TEŽKI Žuweŋ APDŽ IZŽV KAŽDÉMU ĀRŽVĪ AIZŽV NADŽA ŽELJENA BREŽE ŽRANE KAŽKOKIOJE KIEHOŽE ŽDAMA SKAITVARDŽIŲ Žuyye ŽELJELA UŽUOT KAŽDÉHO ŽARG BEZŽŅ IŽSKĀ ŽŪTBŪT PODŽA Ženski KAŽDÝ NAJEŽI ŽELJELE AŽSKĀ ŽEMIAU KAŽDÉ ODŽV AKÚŽE NADLEŽ UZŽVA JĀŽM SKRADŽIAI ŽDAMIES ISTRIŽ KOUŽE PREDRŽ JAKOŽ KAMŽE ČOŽE DOŽYWIŁA PREDŽE ŽNIEKS KAŽKOKIE TOŽ Željen PRETOŽE KAŽKOKIŲ Žniece Živ DAUGMAŽ BEMAŽ KAŽKURIAIS ROZOŽ RAJŽN KAŽKOKIOMIS SKAITVARDŽIU IZŽM KAŽKURIOSE UŽDRAUSTI APŽM DRUŽB DUŽ PŘIČEMŽ ĮSTRIŽAI STRUŽ DOKÁŽE UGŠŽO SKAITVARDŽIUS EŽSKRŪ UZŽV ANŽSA AKEJŽE NOŽV UNDŽA IŽKNĀ SAŽV ŽŠANA KAŽKURIUOSE KAŽKURIOMS
-
+NADŽD ŽELJAH MAŽNE OZLOŽ KAŽKOKIAI NADŽGA MOŽN SAŽŅ NEDŽ Žtuve ATŽVĪ SKAITVARDŽIAIS PRIBLIŽNO IZŽŅ BEZŽV ODVAŽ KAŽKURIUOS KÝHOŽE KAŽKURIOJE JENŽ Žival PAŽM RAZLOŽ EKSŽŅ PIEŽM KIEŽE KAŽKOKĮ GAŽ INŽ KAŽKURIAI JEŽ OBREŽ Žšanās Željenu PIEDŽ JELIKOŽ KÉŽE LIDŽ GNEŽĐ KAŽKURIAME Žel PODRŽ Žrane KÁŽE ZDRUŽ ANDŽA NEŽŅ OBLEŽ KAŽKOKIOSE NADŽI ZALOŽENA APŽŅA PREŽ KAŽIN TOVŽ LEDAŽE SKAITVARDŽIUI Ždams KAŽKATRA UZŽVĪ DRUŽ ŽELEZNICA TOŽILNIK ATŽV ŽDAMĀS AKÝMIŽE EŽSTRĀ USRŽ KAŽKURĮ KAŽKOKIEMS UZŽŅA IZJEŽLJ KAŽKURIA AKŠŽO KAŽDOU OVLAŽ DRŽ ŽARGONSKO PĀRŽŅ EKSŽM ŽELJEN KAŽKOKIAM RASPOLOŽ NADŽU COŽ OSVIEŽ VŽDY PODVRŽ EŽSTA IZDŽ IZDŽI OBLIJEŽ Željele TIEŽ NOŽŅ Žiūrėk MÔŽE KAŽKOKIO Želeći EŽGRA ODRAŽ ENDŽO ŽELJENI PAŽŅ NADŽIV BDĽŽN KAŽKURI PODLIJEŽ ĀRDŽI Ždama DRŽGR STRIŽ PROTOŽE KAŽKOKIĄ NAČEŽ GNIJEŽĐ INTEREŽDŽ MÔŽEŠ ATDŽ MŮŽE BOŽE ŽELJELO KNJIŽ JĀŽŅ NOŽM STAAŽ AIZDŽ VISŽŅ APDŽI NĚMUŽ OBRAŽE MADŽ KAŽKOKIA SKAITVARDŽIUOSE SAŽM ANŽDZE VIŽG Žargonsko JEJICHŽ INTEREŽD Žūtbūt Žgans KÝMUŽE KAŽKURIUO ŽNIECE ŽIVAL ENSŽU OBUŽ PODŽU KAŽKOKSAI UZŽMI TAKŽE KAŽKOKIUOSE MÔŽEME PĀRŽM Žen PREDŽ PODLUŽ VISŽM ISLUŽ MÓŽNO MNOŽINA SKAITVARDŽIO AKÝMŽE TRŽ KAŽKOKIAIS Žnīca ĀRŽVA KAŽKURIAS IZŽVA IEŽV BRŽDA ŽTALA ESTIŽ JĀŽV ATŽVA UZŽŅ ŽELEĆI AKÉHOŽE KAŽDÝM IZŽŅA Žarg Živost ŽTUVE ARDŽU BEZŽM ANIŽ KAŽDÝCH ZAČOŽE IZVIŽD TEŽAK KAŽKURIEMS KAŽKOKIOMS EKSDŽ SKAITVARDŽIAMS APŽŅ KAŽKURIŲ ŽGANS PODRÁŽ ZALOŽNIŠTVO ŽANTS TEŽKA NADŽNJ KIEMUŽE NĖMAŽ APŽVĪ ŽEN KEĎŽE NADŽ ATDŽI SADŽ NUZUŽ MOŽNO PREDRAŽ DOKULAŽ NEŽM TEŽKI Žuweŋ APDŽ IZŽV KAŽDÉMU ĀRŽVĪ AIZŽV NADŽA ŽELJENA BREŽE ŽRANE KAŽKOKIOJE KIEHOŽE ŽDAMA SKAITVARDŽIŲ Žuyye ŽELJELA UŽUOT KAŽDÉHO ŽARG BEZŽŅ IŽSKĀ ŽŪTBŪT PODŽA Ženski KAŽDÝ NAJEŽI ŽELJELE AŽSKĀ ŽEMIAU KAŽDÉ ODŽV AKÚŽE NADLEŽ UZŽVA JĀŽM SKRADŽIAI ŽDAMIES ISTRIŽ KOUŽE PREDRŽ JAKOŽ KAMŽE ČOŽE DOŽYWIŁA PREDŽE ŽNIEKS KAŽKOKIE TOŽ Željen PRETOŽE KAŽKOKIŲ Žniece Živ DAUGMAŽ BEMAŽ KAŽKURIAIS ROZOŽ RAJŽN KAŽKOKIOMIS SKAITVARDŽIU IZŽM KAŽKURIOSE UŽDRAUSTI APŽM DRUŽB DUŽ PŘIČEMŽ ĮSTRIŽAI STRUŽ DOKÁŽE UGŠŽO SKAITVARDŽIUS EŽSKRŪ UZŽV ANŽSA AKEJŽE NOŽV UNDŽA IŽKNĀ SAŽV ŽŠANA KAŽKURIUOSE KAŽKURIOMS  
+  
 === GLYPH Ẑ (U+1E90 | LATIN CAPITAL LETTER Z WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẓ (U+1E92 | LATIN CAPITAL LETTER Z WITH DOT BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ẕ (U+1E94 | LATIN CAPITAL LETTER Z WITH LINE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ź (U+017A | LATIN SMALL LETTER Z WITH ACUTE | 228 words) ===  
-źewjety Najobdź Najź niewyź spoź Šesćźaset dźesate najobź spodź Wedź wedź źasete Rozeź najdoź źěła dźewjećdźesat źasety šěsćdźesat znieź Njedźela nieoź hodź dźewjatnaće Rozedź Obeź Dźesate Źewjeśźaset Njejźo sedymźaset Przeddź Pěśźaset obdź Najdoź obeź źewjeśnasćo Bźez Niepodź tśiźasća Nieprzeddź niewydź groźny Sedymźaset nieoddź nieprzedź Przydź obryź źrenica dźewjeć obedź Najdodź Spoź Łódź Napoź nieź Dźewjaty zadź przeddź Njeźela Napodź wosomdźesat Najodź przydź Naddź października Oddź wyraźny Obryź źewjeśo niepoź źewjeś nieprzeź njeźela Przyjaźń Upoź łabędź źaseś rozedź Podedź źewjete niepoddź Póndźela zniedź Nieprzedź źródło nadedź nadeź ponaź dźesać Dźesaty Nieź Najoź najoź podź Niedź Styrźasća Spodź Łabędź najoddź nieodź dźewjata sydomdźesat podedź Dźewjate Wósymźaset wobdźěłanje Podź Przedź Nadź Zedź późno Pónjeźele dwaźasća šesćźaset Dodź Dźesać Luźi dźesaty Dźesata sobuźěłaśeŕ źaseta Groźny Nadeź Wyraźny niedoź raźone odedź Pśewóźowarce pjećdźesat Nieprzeź nieobź źrebak wydź Raźone Nieobdź Późno rozeź Sydomdźesat naddź Dźewjećdźesat nieprzeddź póndźela niedodź pśewóźowarce Najoddź odeź Zniedź Najdź zedź Odeź Ponaddź przyź Nadedź nieobdź dźewjaty Niewyź dźesata napodź niedź najobdź njejźo Dźewjatnaće Obedź upoź upodź Nieodź Šěsćdźesat luźi Dźewjata bźez Dwaźasća Hodź Niepoź najodź najź Wydź styrźasća Poddź przyjaźnie Niepoddź Podeź pěśźaset Tśiźasća wósymźaset Upodź Znieź Nieoź najdodź dodź niepodź Dźěl napoź łódź Odedź oddź Obdź Najobź Wobdźěłanje Przyź Nieoddź Ponadź źaseśo ponaddź przedź Sobuźěłaśeŕ nadź ponadź Nieobź njedźela najdź Pjećdźesat Dźewjeć źewjeśźaset Niedodź źewjeta Niedoź Przeź Października przeź Zadź przyjaźń Niewydź dźewjate Przyjaźnie Ponaź Wosomdźesat poddź podeź pónjeźele
-
+źewjety Najobdź Najź niewyź spoź Šesćźaset dźesate najobź spodź Wedź wedź źasete Rozeź najdoź źěła dźewjećdźesat źasety šěsćdźesat znieź Njedźela nieoź hodź dźewjatnaće Rozedź Obeź Dźesate Źewjeśźaset Njejźo sedymźaset Przeddź Pěśźaset obdź Najdoź obeź źewjeśnasćo Bźez Niepodź tśiźasća Nieprzeddź niewydź groźny Sedymźaset nieoddź nieprzedź Przydź obryź źrenica dźewjeć obedź Najdodź Spoź Łódź Napoź nieź Dźewjaty zadź przeddź Njeźela Napodź wosomdźesat Najodź przydź Naddź października Oddź wyraźny Obryź źewjeśo niepoź źewjeś nieprzeź njeźela Przyjaźń Upoź łabędź źaseś rozedź Podedź źewjete niepoddź Póndźela zniedź Nieprzedź źródło nadedź nadeź ponaź dźesać Dźesaty Nieź Najoź najoź podź Niedź Styrźasća Spodź Łabędź najoddź nieodź dźewjata sydomdźesat podedź Dźewjate Wósymźaset wobdźěłanje Podź Przedź Nadź Zedź późno Pónjeźele dwaźasća šesćźaset Dodź Dźesać Luźi dźesaty Dźesata sobuźěłaśeŕ źaseta Groźny Nadeź Wyraźny niedoź raźone odedź Pśewóźowarce pjećdźesat Nieprzeź nieobź źrebak wydź Raźone Nieobdź Późno rozeź Sydomdźesat naddź Dźewjećdźesat nieprzeddź póndźela niedodź pśewóźowarce Najoddź odeź Zniedź Najdź zedź Odeź Ponaddź przyź Nadedź nieobdź dźewjaty Niewyź dźesata napodź niedź najobdź njejźo Dźewjatnaće Obedź upoź upodź Nieodź Šěsćdźesat luźi Dźewjata bźez Dwaźasća Hodź Niepoź najodź najź Wydź styrźasća Poddź przyjaźnie Niepoddź Podeź pěśźaset Tśiźasća wósymźaset Upodź Znieź Nieoź najdodź dodź niepodź Dźěl napoź łódź Odedź oddź Obdź Najobź Wobdźěłanje Przyź Nieoddź Ponadź źaseśo ponaddź przedź Sobuźěłaśeŕ nadź ponadź Nieobź njedźela najdź Pjećdźesat Dźewjeć źewjeśźaset Niedodź źewjeta Niedoź Przeź Października przeź Zadź przyjaźń Niewydź dźewjate Przyjaźnie Ponaź Wosomdźesat poddź podeź pónjeźele  
+  
 === GLYPH ż (U+017C | LATIN SMALL LETTER Z WITH DOT ABOVE | 263 words) ===  
-żal żaden rozeż Książka obdż Niechże Nieoddż oberż wedż nieodż nieoddż Nieoż wyższ Przydż Przerż możnow nieprzedłuży Rozedż żagiel niepoddż niż Jakiż Poddż Porż Nieprzedłuż Nieprzedż Możliwe może też łóżko znież Wyżs nadeż Ponaż Nieobdż Dżezb poddż podraż toteż Najdoż Nieprzerż rozedż Oberż nieprzeż żyrafa zadż niewydż dorż nieprzedż możliwe wydż zarż Podż Najoż Podroż Wyrż nieoż nieobż porż odeż Niż żołnierz niepodż oddż Niepodraż Niedż nieprzedłuż możno najoddż przedż Duży napoż Nieprzedłużyc Świeży Najodż Przyrż łyżka Niedoż Niewyż spodż Książkach Podraż Ponieważ Przedłuż Łóżko Zarż Napoż najdodż skądże Poderż obedż Jednakże niewyż Najdodż spożyłeś Niepodż Najdż napodż Przedłuży świeży poderż dużo żaba przyrż również Podróż Podeż spoż Dorż najdż Przyż Odeż podedż Napodż nadedż najobdż Rozeż Przeddż Nieprzedłuży jednakże niepoż Najobdż żart Wyższ żąsis podeż życie niedodż obeż Każdy niedoż upodż najż nież także przerż naderż przedłuży Nież dżezb Niewydż Spodż niedż najobż Znież najoż Narż nieprzedłużyc Upodż Jeżeli Zerż Najż skądż przeż Nieodż najodż Nadeż Skądż ponieważ przedłuż Nieobż ależ Skądże przydż ważny każdy żelazo żyto zedż Ależ Niepoddż Obdż Podedż Toteż rozerż Dużo nadż nieprzerż żona Można Wedż podż Oderż Upoż niechże żeglarz żadna Nieprzeddż Nadedż przecież nieprzeddż przeddż duży zniedż ciężar Przecież Niedodż Obedż żółty Przedż Oddż Również podróż wyrż Możn Odedż Możno Spoż Łyżka żebro Możnow ponaż niepodraż dżezm Ważny Wydż Najoddż Dżezm najdoż jeżeli wyżs Też Także żadnych Rozerż Spożyłeś oderż Już możn odedż Może upoż Gdyż Dodż dodż książkach Naderż Obeż Przedłużyc Zadż Zniedż zerż Ciężar książka przyż można żadne przedłużyc Niechż Zedż już nieobdż żeby Przeż jakiż Niepoż Nieprzeż podroż niechż Nadż Najobż gdyż narż
-
+żal żaden rozeż Książka obdż Niechże Nieoddż oberż wedż nieodż nieoddż Nieoż wyższ Przydż Przerż możnow nieprzedłuży Rozedż żagiel niepoddż niż Jakiż Poddż Porż Nieprzedłuż Nieprzedż Możliwe może też łóżko znież Wyżs nadeż Ponaż Nieobdż Dżezb poddż podraż toteż Najdoż Nieprzerż rozedż Oberż nieprzeż żyrafa zadż niewydż dorż nieprzedż możliwe wydż zarż Podż Najoż Podroż Wyrż nieoż nieobż porż odeż Niż żołnierz niepodż oddż Niepodraż Niedż nieprzedłuż możno najoddż przedż Duży napoż Nieprzedłużyc Świeży Najodż Przyrż łyżka Niedoż Niewyż spodż Książkach Podraż Ponieważ Przedłuż Łóżko Zarż Napoż najdodż skądże Poderż obedż Jednakże niewyż Najdodż spożyłeś Niepodż Najdż napodż Przedłuży świeży poderż dużo żaba przyrż również Podróż Podeż spoż Dorż najdż Przyż Odeż podedż Napodż nadedż najobdż Rozeż Przeddż Nieprzedłuży jednakże niepoż Najobdż żart Wyższ żąsis podeż życie niedodż obeż Każdy niedoż upodż najż nież także przerż naderż przedłuży Nież dżezb Niewydż Spodż niedż najobż Znież najoż Narż nieprzedłużyc Upodż Jeżeli Zerż Najż skądż przeż Nieodż najodż Nadeż Skądż ponieważ przedłuż Nieobż ależ Skądże przydż ważny każdy żelazo żyto zedż Ależ Niepoddż Obdż Podedż Toteż rozerż Dużo nadż nieprzerż żona Można Wedż podż Oderż Upoż niechże żeglarz żadna Nieprzeddż Nadedż przecież nieprzeddż przeddż duży zniedż ciężar Przecież Niedodż Obedż żółty Przedż Oddż Również podróż wyrż Możn Odedż Możno Spoż Łyżka żebro Możnow ponaż niepodraż dżezm Ważny Wydż Najoddż Dżezm najdoż jeżeli wyżs Też Także żadnych Rozerż Spożyłeś oderż Już możn odedż Może upoż Gdyż Dodż dodż książkach Naderż Obeż Przedłużyc Zadż Zniedż zerż Ciężar książka przyż można żadne przedłużyc Niechż Zedż już nieobdż żeby Przeż jakiż Niepoż Nieprzeż podroż niechż Nadż Najobż gdyż narż  
+  
 === GLYPH ž (U+017E | LATIN SMALL LETTER Z WITH CARON | 300 words) ===  
 Apžņ Iežv Eksžm Isluž Pārdž Každými žants izježl želeći āržva držgr kažkokie každému Nėmaž Daugmaž podvož Uzduž kiehože podrž živ Akýchže nadžnj dokelž Kažkokiais uzžvī Diemžēl Kažkokioje ižknā igžņo Kažkuriam Akože přičemž Eksžņ kejže každé izježlj Sažņ Podvež žluťoučký akýmže Izžvī Uzžmi oružjem atžva ražđ Piedž igžņa Načež estiž uzdži vzťaž Dievaž staaž pāržv Ažskā kažkuriai odži Kiehože Gnežđ Lidž Ižskā každý Apžv težko kažkuriems trž Čože aniž Kažkurie nadžd održ Kažkokiose visžm sažv Kažkuriame odžal ovlaž Môžeš Kažkuriose skaitvardžiui Nadlež Skaitvardžio Kažkuriuose pāržņ Oblež Izžm Jādž željeni Endžo Āržņa pāržm Možno Izžņ Apdž Atdž Ārdži Sažm Akomže Podvož željen frndž káže bržda Inž Eksžv Razlož Dokulaž odže kažkokius skaitvardžiuose Knjižno raspolož Įstrižai kažkurių Pȟežítȟo Grąža Nuzuž Igžņa akšžo Izdži Staaž Sažv když Kažkokiame Akáže Bdľžn odvaž Protože Uzžva Když Predž Kažkurią Jehož Množina Sadržaj Predraž željele Mažne nadživ Množ Môžete uzviž Kažkurias Rajžn piežm uzduž akýmiže Bezžņ Alžir Užtat založništvo Môžeme Apžva nežņ uzžm ežstrā Rozož kažkoks obuž ardžu Iežņ každí Gegužės kažkurioms obraže žargonsko Kažkurį knjižno Raspolož kažkoksai apžm daniž ārdži oblijež odraž nadžn kamže načež Nadže Visžņ žgans eksžm Nadžup ežskrū atžņ apžvī každým ežsta obubož ždama každou môžu diemžēl nožņ edžli Odžal osviež začože sažm naježu Nodž pažm kiemuže kažkokioje Nožv družb kieže podluž apžņ Kažkuriomis Akejže podvež nadžga željeo Kažkurioms kažkuriose rozož kažkurį Bemaž ensžu kažkurio apžv atžņa užtat Kažkoks undža ažbrī Atžv Podrož Uždrausti rež Skaitvardžiais pažv Duž breže Takže Piežm gnežđ Bržda žen Istriž tožilnik nadži žival Obubož Kažkokią Nadžgá kažkuriais Uzžņ nadžu Akémuže Gruodžio Bohužel môžete odruž Každé Uzžv izvižd Ažbrī Bezžv naježi uzdž iežņ Kažkuriems kažkurią akáže Ardžu Jestliže Združenem kažkas žtala gegužės najaži Nadinž čože nožm sažņ nadlež kažkokiu Atžva možná Balandžio kažkurie kúže Ledaže Což akouže Kažkuris žemiau Kouže nadža kažkokia jejichž Podluž ąžuolas težki težak apdž kažkokiam Kýmuže
-
+  
 === GLYPH ẑ (U+1E91 | LATIN SMALL LETTER Z WITH CIRCUMFLEX | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ẓ (U+1E93 | LATIN SMALL LETTER Z WITH DOT BELOW | 2 words) ===  
-Kuẓass Kuẓ
-
+Kuẓass Kuẓ  
+  
 === GLYPH ẕ (U+1E95 | LATIN SMALL LETTER Z WITH LINE BELOW | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Æ (U+00C6 | LATIN CAPITAL LETTER AE | 300 words) ===  
-BALLÆ ÆRØYE ETÆRA Ætist LÆMMER Ærans SVÆRT ESKJÆ TÆKIS ÆRERN Ærins TÆRER ÆGISV BÆRERE ESNÆRE Æroms SLÆGJ RSMÆÐ Æska KSKRÆ ERVÆRE LÆNGERE BARNÆ ÆREST ÆRGEN LEBÆK SÆREN Ærern ANGRÆ Ækjer LÆKJAR YLÆRE Ærest Ævintýri ÆRSNO Æpast ÆKJE IPPLÆRE NÆTTI Ælsle TÆÐIS Æreld ÆRELD ÆRETA Ækjar SMÆL FJÆRE RÆÐISVI ÆRSIL ÆRESA ÆRBUE BÆRE GLÆRÐ BÆRER Ærarb Ærarte ÆMISLÍ Æruver ÆTTAR NÆRE Æriene Ætla ÆRENE STÆRÐ NÆLA ISKRÆ ÆREIE NITÆRE ÆKJER Æmunu FRÆNN Ærenes PRÆT SÆLIR Ærsno LÆRIS TILNÆ AFRÆN SÆRLE ERÆRE ÆRARBE ÆRIS RERNÆ FELLÆ BROLÆGN TÆRE TSMÆL RTÆRA ÆTTI KERINÆ QUÆ Ærøye HÆRFØ ÆRUVER Ætti JÆRAN URÆÐU DSTÆK ÆLISN Ærgen ÆPAST SÆLL Æðist DARÆT Ætisk CÆCALES Ærane GSKJÆ Æmast NÆRAST NDÆGRA Ægisve ETSNÆ LÆRER ISTÆR NARÆF STÆTO ARARÆ JÆRES ÆRARB ANDÆ ÆLENA LÆRAR ÆTTE SNÆLD ELÆRES RKLÆRE USÆLE UNGÆÐ OTSHUSVÆ SKJÆRL Ærsil Æreie PÆD ERFÆTL ARRIVÆ DFÆTL CÆCAUX BELÆRE ÅVÆRE ISTÆK Ærets ÆRESP ÆGIST NSKJÆ Æthereal UÆRLEGE Ægist Æði MÆLA TESVÆ ÞÆR Ætte JERINÆ Æretek ÆRINS Ækkel SÆREG OMVÆRE STRÆT ÆJARK ÆÐIST ÆMAST ÆRISK HÆFIS Ærand VÆRI ÆRENES NÆSTE KEVÆRA SLÆMU Ævara GNÆRE MÆLEN LSKLÆ NÆVNT BÆRAR Ærbue KJÆRL SÆDV CÆCALE BÆRIS RSTÆK Ægir LERNÆ HÆGT Æreskr KLÆRES Ættar Æfils ÆRSEL ÆRLEGE ÆTIST BLÆRE SLÆRARI TIÆRE TÆRENE TIÆR RGRÆN TNÆRE ÆTISK RÆREN Æmari GUÆEI GSTÆK LÆRE Ælena ULÆRA Ærene ÆLSLE Æresa LÆRARM Æsthetic TÆKNIS STÆTI STÆTE ISSÆR SNÆRE LÆRES ÆKKEL NÆSTEN Ælisn Ærarbe LDERKLÆ ÆVARA ERKLÆ LSTÆK ORÆRE VÆRE ÆGUA ÆRIENE ÆRESL Ærsel LÆKNIS Æreta URNÆRE Ægraf ELÆRV ÆRANE Æresl TÆRET SMÆLI ÆMARI BÆRES FRÆÐIN ÐSLÆG ÆRESAM ÆGRAF RÆÐUS ÆSISA ÆRAND RSKLÆ TJÆRES SÆFAR TÆRENH LÆRSV ÆFILS HØYSTÆ AFLÆK Ætt SNÆLA TIÆRT ÆRANS NÆRA FJÆRES ARSKÆ Æmislí ÆMUNU Ægua VÆTA ÆGISVE Ækje LÆREI ULÆRE RDÆRE Æjark VNÆRE RÆRIN ÆRETS VELÆ VÆRA Ærlege MÆLAN EGSTÆ JÆTE Ægisv RFRÆK PRÆF LÆRA TOPPLÆ NÆMIS Æresp TRÆK VÆRET ÆROMS Æresam Æsisa ÆRMÅLA ÆKJAR SISTÆ
-
+BALLÆ ÆRØYE ETÆRA Ætist LÆMMER Ærans SVÆRT ESKJÆ TÆKIS ÆRERN Ærins TÆRER ÆGISV BÆRERE ESNÆRE Æroms SLÆGJ RSMÆÐ Æska KSKRÆ ERVÆRE LÆNGERE BARNÆ ÆREST ÆRGEN LEBÆK SÆREN Ærern ANGRÆ Ækjer LÆKJAR YLÆRE Ærest Ævintýri ÆRSNO Æpast ÆKJE IPPLÆRE NÆTTI Ælsle TÆÐIS Æreld ÆRELD ÆRETA Ækjar SMÆL FJÆRE RÆÐISVI ÆRSIL ÆRESA ÆRBUE BÆRE GLÆRÐ BÆRER Ærarb Ærarte ÆMISLÍ Æruver ÆTTAR NÆRE Æriene Ætla ÆRENE STÆRÐ NÆLA ISKRÆ ÆREIE NITÆRE ÆKJER Æmunu FRÆNN Ærenes PRÆT SÆLIR Ærsno LÆRIS TILNÆ AFRÆN SÆRLE ERÆRE ÆRARBE ÆRIS RERNÆ FELLÆ BROLÆGN TÆRE TSMÆL RTÆRA ÆTTI KERINÆ QUÆ Ærøye HÆRFØ ÆRUVER Ætti JÆRAN URÆÐU DSTÆK ÆLISN Ærgen ÆPAST SÆLL Æðist DARÆT Ætisk CÆCALES Ærane GSKJÆ Æmast NÆRAST NDÆGRA Ægisve ETSNÆ LÆRER ISTÆR NARÆF STÆTO ARARÆ JÆRES ÆRARB ANDÆ ÆLENA LÆRAR ÆTTE SNÆLD ELÆRES RKLÆRE USÆLE UNGÆÐ OTSHUSVÆ SKJÆRL Ærsil Æreie PÆD ERFÆTL ARRIVÆ DFÆTL CÆCAUX BELÆRE ÅVÆRE ISTÆK Ærets ÆRESP ÆGIST NSKJÆ Æthereal UÆRLEGE Ægist Æði MÆLA TESVÆ ÞÆR Ætte JERINÆ Æretek ÆRINS Ækkel SÆREG OMVÆRE STRÆT ÆJARK ÆÐIST ÆMAST ÆRISK HÆFIS Ærand VÆRI ÆRENES NÆSTE KEVÆRA SLÆMU Ævara GNÆRE MÆLEN LSKLÆ NÆVNT BÆRAR Ærbue KJÆRL SÆDV CÆCALE BÆRIS RSTÆK Ægir LERNÆ HÆGT Æreskr KLÆRES Ættar Æfils ÆRSEL ÆRLEGE ÆTIST BLÆRE SLÆRARI TIÆRE TÆRENE TIÆR RGRÆN TNÆRE ÆTISK RÆREN Æmari GUÆEI GSTÆK LÆRE Ælena ULÆRA Ærene ÆLSLE Æresa LÆRARM Æsthetic TÆKNIS STÆTI STÆTE ISSÆR SNÆRE LÆRES ÆKKEL NÆSTEN Ælisn Ærarbe LDERKLÆ ÆVARA ERKLÆ LSTÆK ORÆRE VÆRE ÆGUA ÆRIENE ÆRESL Ærsel LÆKNIS Æreta URNÆRE Ægraf ELÆRV ÆRANE Æresl TÆRET SMÆLI ÆMARI BÆRES FRÆÐIN ÐSLÆG ÆRESAM ÆGRAF RÆÐUS ÆSISA ÆRAND RSKLÆ TJÆRES SÆFAR TÆRENH LÆRSV ÆFILS HØYSTÆ AFLÆK Ætt SNÆLA TIÆRT ÆRANS NÆRA FJÆRES ARSKÆ Æmislí ÆMUNU Ægua VÆTA ÆGISVE Ækje LÆREI ULÆRE RDÆRE Æjark VNÆRE RÆRIN ÆRETS VELÆ VÆRA Ærlege MÆLAN EGSTÆ JÆTE Ægisv RFRÆK PRÆF LÆRA TOPPLÆ NÆMIS Æresp TRÆK VÆRET ÆROMS Æresam Æsisa ÆRMÅLA ÆKJAR SISTÆ  
+  
 === GLYPH æ (U+00E6 | LATIN SMALL LETTER AE | 300 words) ===  
-æresa ærenes Þær sæti Tiær æroms Fær nitære rsmæð Þægilegur velæ Istær Bære bæren nætti Etsnæ Særle Bæren Mælen vær tilnæ stærð Bæres lderklæ høystæ anæmic Ipplære læmmer æris Smæl frægur særle Rtæra Jerinæ sælir Præf ærsno nærand keværa Lómsæ Velæ Dstæk Tæðis Stærð slagæ Klæði Lækjar hægur Omvære ðslæg ætti kskræ sistæ Rfræk ætist æsthetic stæto Stæta næra Nævnt istæk bæris rsklæ daræt ærets Keværa tjæres Lærsv bære Lebæk ærarb særeg æretek Plære tiær jerinæ Aræði slægj Naræf topplæ Bæret Rærin Ervære Glærð orære æfing Stræt pæd ervære ærene tæknis Esnære Fræðin Slægj ævintýri Usæle Læra lærei Daræt aflæk lletæ Quæ stæti Araræ esnære kjærl tesvæ gnære tæret Fjæres ægist tærene præt næsten Kskræ læknir læres vnære æmari Angræ andæ lsklæ ipplære belære Bærar væri snæld præf Tnære Gnære iskræ tnære jæra Tesvæ æriene tære pære Topplæ ærern Nære Tiært Lernæ derinæ Hærfø væta æreta mæla Bellæ Pære dstæk Egstæ Rgræn Jálfræ ælsle næste Kerinæ æthereal ærbue Væta ættar Cæcaux være Dæmi mælen stræt særen ærmåla ægraf Ulæra Uærlege Bæris arskæ Jæres åvære tækis quæ Frænn Sistæ Cæcal ærsil slærari etsnæ Rklære Være lernæ ægir hægt Særeg Belære Tsmæl ærsel tækni Næmis Erfætl Mælir Fjære frænn metræ Fellæ været æði Vnære ulære ærest Jæran mælir lærer æpast Særen Uræðu Barnæ erklæ urnære bærer Sæfar æjark æmunu rernæ Smæli ævara Næste omvære Læknis jæle læknis læris ætte æðist sæll æmislí æmast Elæres ærgen Høystæ rklære Tærer snæla Lstæk længere Gskjæ fjæres æruver Mælið dfætl Præd Tilnæ jæte ræða Sædv fæðis Tæknis Hægt ætisk nære Urnære þægilegur Ræðus Bær kerinæ svært Fæðis bærar Rernæ ælisn ærans uærlege Lære grænn Læmmer plære etæra Stæti Rdære fellæ Nær Eskjæ nær æsisa rstæk Erklæ rtæra stæta hærfø jálfræ rærin Lsklæ vært Gstæk nskjæ ættis Erære aræði Snæla Nitære fræðin mælan Vær tæðis Otshusvæ elæres
-
+æresa ærenes Þær sæti Tiær æroms Fær nitære rsmæð Þægilegur velæ Istær Bære bæren nætti Etsnæ Særle Bæren Mælen vær tilnæ stærð Bæres lderklæ høystæ anæmic Ipplære læmmer æris Smæl frægur særle Rtæra Jerinæ sælir Præf ærsno nærand keværa Lómsæ Velæ Dstæk Tæðis Stærð slagæ Klæði Lækjar hægur Omvære ðslæg ætti kskræ sistæ Rfræk ætist æsthetic stæto Stæta næra Nævnt istæk bæris rsklæ daræt ærets Keværa tjæres Lærsv bære Lebæk ærarb særeg æretek Plære tiær jerinæ Aræði slægj Naræf topplæ Bæret Rærin Ervære Glærð orære æfing Stræt pæd ervære ærene tæknis Esnære Fræðin Slægj ævintýri Usæle Læra lærei Daræt aflæk lletæ Quæ stæti Araræ esnære kjærl tesvæ gnære tæret Fjæres ægist tærene præt næsten Kskræ læknir læres vnære æmari Angræ andæ lsklæ ipplære belære Bærar væri snæld præf Tnære Gnære iskræ tnære jæra Tesvæ æriene tære pære Topplæ ærern Nære Tiært Lernæ derinæ Hærfø væta æreta mæla Bellæ Pære dstæk Egstæ Rgræn Jálfræ ælsle næste Kerinæ æthereal ærbue Væta ættar Cæcaux være Dæmi mælen stræt særen ærmåla ægraf Ulæra Uærlege Bæris arskæ Jæres åvære tækis quæ Frænn Sistæ Cæcal ærsil slærari etsnæ Rklære Være lernæ ægir hægt Særeg Belære Tsmæl ærsel tækni Næmis Erfætl Mælir Fjære frænn metræ Fellæ været æði Vnære ulære ærest Jæran mælir lærer æpast Særen Uræðu Barnæ erklæ urnære bærer Sæfar æjark æmunu rernæ Smæli ævara Næste omvære Læknis jæle læknis læris ætte æðist sæll æmislí æmast Elæres ærgen Høystæ rklære Tærer snæla Lstæk længere Gskjæ fjæres æruver Mælið dfætl Præd Tilnæ jæte ræða Sædv fæðis Tæknis Hægt ætisk nære Urnære þægilegur Ræðus Bær kerinæ svært Fæðis bærar Rernæ ælisn ærans uærlege Lære grænn Læmmer plære etæra Stæti Rdære fellæ Nær Eskjæ nær æsisa rstæk Erklæ rtæra stæta hærfø jálfræ rærin Lsklæ vært Gstæk nskjæ ættis Erære aræði Snæla Nitære fræðin mælan Vær tæðis Otshusvæ elæres  
+  
 === GLYPH Ǣ (U+01E2 | LATIN CAPITAL LETTER AE WITH MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǣ (U+01E3 | LATIN SMALL LETTER AE WITH MACRON | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ǽ (U+01FC | LATIN CAPITAL LETTER AE WITH ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǽ (U+01FD | LATIN SMALL LETTER AE WITH ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Œ (U+0152 | LATIN CAPITAL LIGATURE OE | 25 words) ===  
-Œsophago Œsophagus DÉSŒ Œuvre ŒUVRE Œil ŒSOPHAGO Œils LŒMMER Œuvres SŒURS ŒIL ŒILS CŒUR NŒUDS SŒUR NŒUD ŒUF CŒURS Œuf ŒUFS Œufs BŒUFS Œdipus BŒUF
-
+Œsophago Œsophagus DÉSŒ Œuvre ŒUVRE Œil ŒSOPHAGO Œils LŒMMER Œuvres SŒURS ŒIL ŒILS CŒUR NŒUDS SŒUR NŒUD ŒUF CŒURS Œuf ŒUFS Œufs BŒUFS Œdipus BŒUF  
+  
 === GLYPH œ (U+0153 | LATIN SMALL LIGATURE OE | 59 words) ===  
-Bœurs Wœlfling bœuf Nœud Barœul cœurs lœmmer Vandœuvre Vœlfling Cœur phœnix Cœuvres bœufs vœu Quœux manœuvre nœud Kœur Gœgnies Bœuf Cœurin Désœ Plœuc Dœuil Bœufs Vœu œuf Coulibœuf fœtid œsophagus cœur désœ Briffœil Vœuil Nœuds nœuds Crèvecœur Désœuvre Tubœuf Mœurs œils Sœur Nœux œil œufs sœurs Sœurs Cœurois Fœtid Manœuvre Denœux Lœmmer sœur Phœnix œsophago Wœrth œuvre Lœuilly Cœurs
-
+Bœurs Wœlfling bœuf Nœud Barœul cœurs lœmmer Vandœuvre Vœlfling Cœur phœnix Cœuvres bœufs vœu Quœux manœuvre nœud Kœur Gœgnies Bœuf Cœurin Désœ Plœuc Dœuil Bœufs Vœu œuf Coulibœuf fœtid œsophagus cœur désœ Briffœil Vœuil Nœuds nœuds Crèvecœur Désœuvre Tubœuf Mœurs œils Sœur Nœux œil œufs sœurs Sœurs Cœurois Fœtid Manœuvre Denœux Lœmmer sœur Phœnix œsophago Wœrth œuvre Lœuilly Cœurs  
+  
 === GLYPH Ø (U+00D8 | LATIN CAPITAL LETTER O WITH STROKE | 300 words) ===  
-ØLERO GESLØ TESTØ TØRAS VHØRE ØNNSKRE MØKKA Øypel Øresi USSMØ ÅLØYE ØRSTO BØLE OLLØP Øttri ØDERI SKJØRES ØMINI ØYRA SSNØD ØVER KØEN RØNNSA ØKEST Ørkve FØDA SØRENDE INSLØ LØSAN ØRSTEI TRØYA NEXØH BØRSP Ønstra ØKAVE Ørrek Ørest LØRDAG BØKES Øyene Øtesn LISTRØ JØRSV ØSARAR MØRE Økta STRØM Ørklag NGSTØR SØRA ØKKET ØBELEV STRØS ØDEDE ØPETE FØLE MMEDØ ØNSKJ TSØKA FØREL SØKA ØRJE RØKE HØRER Ørkes ØREDU Øye JØNNE Ørost Økrar SPRØY GØR ØYANS UKTESLØSE ASØYE ØRRIS JØTTE FØRETE Øytere RUNØY JØRUT FØDES RØRET SØLE NORDØ ØKERADA LLØVE ØRSM Øvrigt GSTRØ Øst NNDØR SELLØP Økave EKKJØ ØRANS ØRREP ITTSØ ØYSUND Øpete Østas SHØVA TØYEM GSBØN Økelo ØVRE Ørstens ØGSTR HØYSTÆ Ølses NANFØ NTRØY LØYTER EHØVA RØYE Øyna MLØPE RØNNES KJØNN Økese NØRED Øpste NØYS SELØPA NØYAN LRØRE DRØRE HØSTA Ølvel ØDELA PSØKE SØKKJ Økket TTSTØY Øver IVETØ Øffela Øpslaga PØNS Ømmed MØYS Øvete STRØB Øpenu ERØKN JØEND ØGLOVE SØKTA UTRØ EGØYENE AFØRI ØDDE NEXØV GSØKI Ødrep SLØYE Øytida NØLE SFØRI ØTESN Øteru TANFØ KSLØVE SLØVA ØRTIEN IGERØ ØYTEL NESLØ SØYE ØYVEI HØGRI ØNSE INESØ Økeru NALLØP Ønskj ØYTERE Øteta YSKØS Ørstar ÅKØYRAR TØTA ØLLEV ØTTUR SFORLØ SANDØ SØRET ØNNSKJE MTIØR HØYRAR ØRSKR NELØPA Østov VEGLØD STRØY TØVELE SØTES ØPETI Øsame Ødde SØKE ØKELO Ønes ØTELA TERØT Øvre KRØKE Ørans ØPENU ØLSES ØFLA ØDSMU RØRENDE MASSØ Økur EFØLE BØYAR TERØV ØTER FØREN ATØRS ØLED DTØRS SØKSM INSKØ ØYKE RØYED ØNESE KØNSKJER IPSFØ LLØY NESTØ Øpeda Ødsmu ØRST Øystr ARKØY BØYET MJØST SLØYD KJØTR ØPSLAGA RATRØ PSØYENE MSØKE ØRTEK PØRRET ØSERIE ØNNSID PSLØVA GSTØR Øyele RØBE LLSØK Økete Økerel ULØSE GEHØVE ØYLEG ØSTAS MØENS Øter Ødero Ørskr RØPE ØRSAME TRØYE Øledi JØTET IELØPA LORØD GERØV ØTTSÅRE ØREKL Ørtar Øyriv Ønser Ørta Øre KERØYA TLØY ØKSES GLØYM DFØRARAR HØRAR Ølsere RØYET LLØPA VRØVE ØRKLAG ØREDD Østerse ØMPEL SØLET TAKTØ Ørelet Øvest ØNSAM VESTØ DADØR
-
+ØLERO GESLØ TESTØ TØRAS VHØRE ØNNSKRE MØKKA Øypel Øresi USSMØ ÅLØYE ØRSTO BØLE OLLØP Øttri ØDERI SKJØRES ØMINI ØYRA SSNØD ØVER KØEN RØNNSA ØKEST Ørkve FØDA SØRENDE INSLØ LØSAN ØRSTEI TRØYA NEXØH BØRSP Ønstra ØKAVE Ørrek Ørest LØRDAG BØKES Øyene Øtesn LISTRØ JØRSV ØSARAR MØRE Økta STRØM Ørklag NGSTØR SØRA ØKKET ØBELEV STRØS ØDEDE ØPETE FØLE MMEDØ ØNSKJ TSØKA FØREL SØKA ØRJE RØKE HØRER Ørkes ØREDU Øye JØNNE Ørost Økrar SPRØY GØR ØYANS UKTESLØSE ASØYE ØRRIS JØTTE FØRETE Øytere RUNØY JØRUT FØDES RØRET SØLE NORDØ ØKERADA LLØVE ØRSM Øvrigt GSTRØ Øst NNDØR SELLØP Økave EKKJØ ØRANS ØRREP ITTSØ ØYSUND Øpete Østas SHØVA TØYEM GSBØN Økelo ØVRE Ørstens ØGSTR HØYSTÆ Ølses NANFØ NTRØY LØYTER EHØVA RØYE Øyna MLØPE RØNNES KJØNN Økese NØRED Øpste NØYS SELØPA NØYAN LRØRE DRØRE HØSTA Ølvel ØDELA PSØKE SØKKJ Økket TTSTØY Øver IVETØ Øffela Øpslaga PØNS Ømmed MØYS Øvete STRØB Øpenu ERØKN JØEND ØGLOVE SØKTA UTRØ EGØYENE AFØRI ØDDE NEXØV GSØKI Ødrep SLØYE Øytida NØLE SFØRI ØTESN Øteru TANFØ KSLØVE SLØVA ØRTIEN IGERØ ØYTEL NESLØ SØYE ØYVEI HØGRI ØNSE INESØ Økeru NALLØP Ønskj ØYTERE Øteta YSKØS Ørstar ÅKØYRAR TØTA ØLLEV ØTTUR SFORLØ SANDØ SØRET ØNNSKJE MTIØR HØYRAR ØRSKR NELØPA Østov VEGLØD STRØY TØVELE SØTES ØPETI Øsame Ødde SØKE ØKELO Ønes ØTELA TERØT Øvre KRØKE Ørans ØPENU ØLSES ØFLA ØDSMU RØRENDE MASSØ Økur EFØLE BØYAR TERØV ØTER FØREN ATØRS ØLED DTØRS SØKSM INSKØ ØYKE RØYED ØNESE KØNSKJER IPSFØ LLØY NESTØ Øpeda Ødsmu ØRST Øystr ARKØY BØYET MJØST SLØYD KJØTR ØPSLAGA RATRØ PSØYENE MSØKE ØRTEK PØRRET ØSERIE ØNNSID PSLØVA GSTØR Øyele RØBE LLSØK Økete Økerel ULØSE GEHØVE ØYLEG ØSTAS MØENS Øter Ødero Ørskr RØPE ØRSAME TRØYE Øledi JØTET IELØPA LORØD GERØV ØTTSÅRE ØREKL Ørtar Øyriv Ønser Ørta Øre KERØYA TLØY ØKSES GLØYM DFØRARAR HØRAR Ølsere RØYET LLØPA VRØVE ØRKLAG ØREDD Østerse ØMPEL SØLET TAKTØ Ørelet Øvest ØNSAM VESTØ DADØR  
+  
 === GLYPH ø (U+00F8 | LATIN SMALL LETTER O WITH STROKE | 300 words) ===  
-nestø Føres Høne eøyen Rkerø ønnse østeg Sløva Snødr øyke ratrøy Tøvet brøde erøya Mørke Pøsa Søka Møyar kordsø sføri Krøke Verføre øreks øvr Anslø Kerøye Røle Nestø Strøy ittsø øyriv Attføre Alløst Døpen ørans Isterø tsøka røpe gjøde sfører Løpet Vføre Seløpa Nøyan øystein ørost øgnsp vsøke Ovanfø ølsel Lestø Løver rsøye økse strøy endør tørsta nøle høstø indrø Tøket uløye Pørret Ktefø Bøla Unøyg Ntrøy vørna Røntg søye askøy Søkkj mjøst Ravløpa terøt Ftstø Søye ønnsal aløse Ilføre Strøs Leddø sølet Nøkkel Bøens Nødsto mødes tandø erøysk jøvel eørna øseri Handø Nødsk ørta dførarar økrar pøsa Rørsp Vrøve Mmedø pøns øttav støva Kjøtr ratrø trøyet Høsta ølkes Inskjøt ødund Stetø løvi hører øystr drøm Stemø ttøyr røke Terør Ikkjøp Strør Røysenes ttstøy tersjøo Tøve drøve Søke ønnit tandøre øyra rød ørges Vøyene ørski søle Strøb Apøls Langø østre Endeløse Mødes Søksm ørrek enøyd nødsk Tøvele nødun ødsko Tersjøo ørkes tørst Nløpa Føda tomløpa ketøys ølvek esløk møtas nexøért søla bøner Høst ederø Yterø røyet Fødek røre nketø pføre veløpa børsk økete elsøk sandø assøk Frøko Nexøv vestø Sløsa Derør Døvel hørar issøk nexør Tøvd shøva Nøred isterø røva Ksløve trøye nløpa lløyn tløpa snømengder strøst Olløy ftstø utrød Pløse Utløse søre tenøks gehøve mbedø Orøkt forløse før kerøre Skjøres ifølge Rørende Vhøre nøys søyen Gerøre rløpa ksøke øyans Døre Gstrø øpste Lgrøy tersøke ønnsid rstrø øytes røye ørest Tnerø ørsame Mestrø Støvar eløyd Ussmø Unøyd vørke Børe Jørtel røsla Åkøyrar ønnst ravløpa nøkkel Nexø Løys Kjøri gndør Lørdag Tøver Nesøy Høres Tandø seløpa møtere søret Verøs lmøya Tterø melø ørasi møre msøke Dskjøt frøko nøyan søtes Forløpa ekkjø øttur høystæ Sølv Runøy sløye Ederø jøend Nordø lestø Søras Sjørø Rønnsk ssnøk Gøre Tønnes Snøk mmedø nøre nanfø Ifølge anskø nalløp leddø andø Tørk døla Børst Assøk ksløva stetø
-
+nestø Føres Høne eøyen Rkerø ønnse østeg Sløva Snødr øyke ratrøy Tøvet brøde erøya Mørke Pøsa Søka Møyar kordsø sføri Krøke Verføre øreks øvr Anslø Kerøye Røle Nestø Strøy ittsø øyriv Attføre Alløst Døpen ørans Isterø tsøka røpe gjøde sfører Løpet Vføre Seløpa Nøyan øystein ørost øgnsp vsøke Ovanfø ølsel Lestø Løver rsøye økse strøy endør tørsta nøle høstø indrø Tøket uløye Pørret Ktefø Bøla Unøyg Ntrøy vørna Røntg søye askøy Søkkj mjøst Ravløpa terøt Ftstø Søye ønnsal aløse Ilføre Strøs Leddø sølet Nøkkel Bøens Nødsto mødes tandø erøysk jøvel eørna øseri Handø Nødsk ørta dførarar økrar pøsa Rørsp Vrøve Mmedø pøns øttav støva Kjøtr ratrø trøyet Høsta ølkes Inskjøt ødund Stetø løvi hører øystr drøm Stemø ttøyr røke Terør Ikkjøp Strør Røysenes ttstøy tersjøo Tøve drøve Søke ønnit tandøre øyra rød ørges Vøyene ørski søle Strøb Apøls Langø østre Endeløse Mødes Søksm ørrek enøyd nødsk Tøvele nødun ødsko Tersjøo ørkes tørst Nløpa Føda tomløpa ketøys ølvek esløk møtas nexøért søla bøner Høst ederø Yterø røyet Fødek røre nketø pføre veløpa børsk økete elsøk sandø assøk Frøko Nexøv vestø Sløsa Derør Døvel hørar issøk nexør Tøvd shøva Nøred isterø røva Ksløve trøye nløpa lløyn tløpa snømengder strøst Olløy ftstø utrød Pløse Utløse søre tenøks gehøve mbedø Orøkt forløse før kerøre Skjøres ifølge Rørende Vhøre nøys søyen Gerøre rløpa ksøke øyans Døre Gstrø øpste Lgrøy tersøke ønnsid rstrø øytes røye ørest Tnerø ørsame Mestrø Støvar eløyd Ussmø Unøyd vørke Børe Jørtel røsla Åkøyrar ønnst ravløpa nøkkel Nexø Løys Kjøri gndør Lørdag Tøver Nesøy Høres Tandø seløpa møtere søret Verøs lmøya Tterø melø ørasi møre msøke Dskjøt frøko nøyan søtes Forløpa ekkjø øttur høystæ Sølv Runøy sløye Ederø jøend Nordø lestø Søras Sjørø Rønnsk ssnøk Gøre Tønnes Snøk mmedø nøre nanfø Ifølge anskø nalløp leddø andø Tørk døla Børst Assøk ksløva stetø  
+  
 === GLYPH Ǿ (U+01FE | LATIN CAPITAL LETTER O WITH STROKE AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ǿ (U+01FF | LATIN SMALL LETTER O WITH STROKE AND ACUTE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ı (U+0131 | LATIN SMALL LETTER DOTLESS I | 300 words) ===  
-Ajansı şunların Aralık ıspanak Itibarıyla vasıtasıyla Dolayısıyla Siyahısı halihazırda Mayıs Çalışma İsbatı bazısını bunların yalnızca Onculayın Yardımcı Artık Kaçının Salı aslında gayrı Velhasılıkelam Birkaçı şuncacık burasından onları Etraflıca yıl dağılandan Şurası kaçına Başkasında Yüzyıl birkaçında Planını çalı Sonraları Esnasında Birkaçını Onbaşı Bazısında Yaxınlıqda birkaçının Dış yardımcı yapıyor Yaxşı tarafından Yaptığını Dolayı ağır bakınız burasında açıkladı Kaldırımda Bazısının şuracıkta vardı Burasına kaçında partladı Açıkladı kısacası Kağıt yakından milyardıncı arasında Ağrı ncı başkasında Baxımından Nasılsa Axşamı Kaçı Şuncacık ağız Açıkçası Altmışıncı Çokları karşın Sırasındadır Olması Bankası filancanın Kırmızı kağıt Adamakıllı Bakınız bunları yakınlarda bulvarı Ağır bazısında Onların itibarıyla başkasını başkanlığı qarşı kış apartmanı Altı doxsanıncı Yakında robotları Başkasına yaptığını açıkçası Başkanlığı doksanıncı Yalnızca Çarşı ayrıca etraflıca Sığır Açıkça yalnız Yapıyor buracıkta bazı sığır Başkasının Başkasını kırkıncı planını kaydırıyor adamakıllı Atılan ışık yakında Ncı Oracıkta Dahası Burasında Qarşı Çoklarınca Alıcılar Kaçında olması Ayrıca baxımından Sınaq Kız Kanıt Xanım başkasına Doxsanıncı Çalı Burasından Lığı başkasının Qırxıncı Burasının artık ıncı sonraları altmış kaçını Sarı çayır onbaşı Birkaçında Kaçına Filancanın Şuracık Alıcı Birkaçından Çayır şunları Bakıdan bazısına Olmadı kırık ırmak Haqqında Yıl tamamıyla Kaçını altıncı yaptıkları yaxşı Robotları onculayın olduklarını Ağız Milyardıncı burası haqqında burasının Partladı Altıncı Karşın Şunların Yakınlarda Yaptığı zarfında yakın etraflı Baxın şurası birkaçından Sayın yaxınlıqda Aslında lığı Onları birkaçını Çınar Kanımca Burası kaçı burasını kaldırımda altı Bulvarı Vardı onların ajansı Sıcak burasına başkasından ısı Başkasından sayın qırxıncı Bunları Incı çoklarınca olmadı yüzyıl sıcak Doksanıncı kaçından Bazısı açıkça Bunların Bazısına dış yapılan başkası çarşı ıslak Kırk yapılması ıobhadh artıq dolayı axşamı Kaçından Kısacası Şuracıkta xanım Olduklarını sarı Kısım qırx kanımca esnasında Burasını Çıkar binbaşı bazısının sırasındadır Altmış Artıq Velhasıl Şunları Bazı Dağılandan kız kaçının Çatı kısaca bazısından şuracık siyahısı gırla Etraflı Hasılı çokları nasıl Buracıkta birkaçı oracıkta sınaq Yakından Oracık Kırkıncı velhasıl Kış Kısaca Zarfında nasılsa Kaydırıyor Bazısından Vasıtasıyla velhasılıkelam Yapılan hasılı Binbaşı
-
+Ajansı şunların Aralık ıspanak Itibarıyla vasıtasıyla Dolayısıyla Siyahısı halihazırda Mayıs Çalışma İsbatı bazısını bunların yalnızca Onculayın Yardımcı Artık Kaçının Salı aslında gayrı Velhasılıkelam Birkaçı şuncacık burasından onları Etraflıca yıl dağılandan Şurası kaçına Başkasında Yüzyıl birkaçında Planını çalı Sonraları Esnasında Birkaçını Onbaşı Bazısında Yaxınlıqda birkaçının Dış yardımcı yapıyor Yaxşı tarafından Yaptığını Dolayı ağır bakınız burasında açıkladı Kaldırımda Bazısının şuracıkta vardı Burasına kaçında partladı Açıkladı kısacası Kağıt yakından milyardıncı arasında Ağrı ncı başkasında Baxımından Nasılsa Axşamı Kaçı Şuncacık ağız Açıkçası Altmışıncı Çokları karşın Sırasındadır Olması Bankası filancanın Kırmızı kağıt Adamakıllı Bakınız bunları yakınlarda bulvarı Ağır bazısında Onların itibarıyla başkasını başkanlığı qarşı kış apartmanı Altı doxsanıncı Yakında robotları Başkasına yaptığını açıkçası Başkanlığı doksanıncı Yalnızca Çarşı ayrıca etraflıca Sığır Açıkça yalnız Yapıyor buracıkta bazı sığır Başkasının Başkasını kırkıncı planını kaydırıyor adamakıllı Atılan ışık yakında Ncı Oracıkta Dahası Burasında Qarşı Çoklarınca Alıcılar Kaçında olması Ayrıca baxımından Sınaq Kız Kanıt Xanım başkasına Doxsanıncı Çalı Burasından Lığı başkasının Qırxıncı Burasının artık ıncı sonraları altmış kaçını Sarı çayır onbaşı Birkaçında Kaçına Filancanın Şuracık Alıcı Birkaçından Çayır şunları Bakıdan bazısına Olmadı kırık ırmak Haqqında Yıl tamamıyla Kaçını altıncı yaptıkları yaxşı Robotları onculayın olduklarını Ağız Milyardıncı burası haqqında burasının Partladı Altıncı Karşın Şunların Yakınlarda Yaptığı zarfında yakın etraflı Baxın şurası birkaçından Sayın yaxınlıqda Aslında lığı Onları birkaçını Çınar Kanımca Burası kaçı burasını kaldırımda altı Bulvarı Vardı onların ajansı Sıcak burasına başkasından ısı Başkasından sayın qırxıncı Bunları Incı çoklarınca olmadı yüzyıl sıcak Doksanıncı kaçından Bazısı açıkça Bunların Bazısına dış yapılan başkası çarşı ıslak Kırk yapılması ıobhadh artıq dolayı axşamı Kaçından Kısacası Şuracıkta xanım Olduklarını sarı Kısım qırx kanımca esnasında Burasını Çıkar binbaşı bazısının sırasındadır Altmış Artıq Velhasıl Şunları Bazı Dağılandan kız kaçının Çatı kısaca bazısından şuracık siyahısı gırla Etraflı Hasılı çokları nasıl Buracıkta birkaçı oracıkta sınaq Yakından Oracık Kırkıncı velhasıl Kış Kısaca Zarfında nasılsa Kaydırıyor Bazısından Vasıtasıyla velhasılıkelam Yapılan hasılı Binbaşı  
+  
 === GLYPH ß (U+00DF | LATIN SMALL LETTER SHARP S | 300 words) ===  
-herausreißt außenhandelssituation schweißdrüsen hauptverkehrsstraße nachließest brühheiße Zerließest Zusammenschweißend Fernverkehrsstraße definitionsgemäß Hostiengefäß Kontoschließung silberweißer verschießest hinabgestoßen Gebrauchsanmaßung Heiß magnetschichtbegießung herumreiße kreiße Vierunddreißigjährige Großes gefäßverstopfungs durchstieß Weihrauchgefäße nutznießerisch Fußbälle Klebereiweiß schablonenmäßigere Zweckgemäßem schweißdrüsenabszess Großforschung Wunschgemäßem Staatsstraße großtuerischer Großhandels kranzgefäße Großstadtindianer Bußgeld großtuerisch fleiß Daumengroßer Herausschmeiße eisstöße Hervorstießen Erließest außeretatmäßige Fabrikstraße Definitionsgemäß Gefäßerweiternder schweiße Herausstoßender beließen Plattfußindianer bittersüß fernverkehrsstraße Definitionsgemäßer Verdiensteinbuße Straßenglätte erließest Landesstraßen Ließest nachließ Heerstraße aufließe textgemäßem Kupfergefäße Fußrücken herunterreißest disziplinarmaßnahme fußballer geißen Herunterreißt Aufschließe unsachgemäß Auseinanderreiße spaß Großinvestoren allergrößte Einschließe Großstadt Hühnereigroß Elektrogroßvertrieb Verfassungsgemäßem schaschlikspieße brandheiße Selbstentäußerungs brandheißem fußgängerbrücke geißbart Schweißkontrolle entließet Hereinstoßen Nutznießungs Entließt Welterschließung klöße Zinkweißem koronargefäße Fußballauswahl hinausschießende hspaß schweißdrüse Süßwassermatrose Herausreißende großaktionärin bratspieß Geißele Wallfahrtsstraße gesamteiweiß Hinaufschießen Schneeweißem abstoße nachließe Großenkel hinauszustoßen fußrücken Herausließt schnaß Entblößt Blutgefäß Zurückstieß fußrückenreflex Fieberheiß straßenumbenennung Anstieße ißers mittelgroßer Größtintegrations gruß Gefäßimplantation kunstgemäße ururgroßvater stoßtruppunternehmen Außenabmessung gardemaß großjährig herumstößt aufließ Großtuerischer Eßleben zuließe Heruntergießen Gefäßimplantations Aßlar zusammenschließe trinkgefäße zusammensaß Hspaß bußsakrament Porzellangroßhandlungs eiweiß ordnungsgemäßem schlohweißer süßwassermatrose kirschgroß aufäßest ururgroßmutter Spießest fieberheißer absprachegemäße Aufäßest erschießest Defaultmäßiger wallfahrtsstraße Außenanwendung Fußballkarriere rückstoß Messgefäße Vorschießest Erfindungsgemäße Gleichgroße erbsengroß schablonenmäßigste Talergroß Herausreißender Alabasterweiß Stilgemäßem einließest fußballnationalelf vierunddreißigste Hinausschmeißend gesetzesgemäßer Trinkgefäß Fließkommaarithmetik Riesengroße Aufspieße großunternehmungs Darmlymphgefäß Bluteiweiß Schließest Durchstieß Industriegröße Geschäftsstraße Gefäßchirurg Oßelt großindustriell Gemäßer Fließbandproduktion Familienermäßigungs Umgießest Herumzureißen Scheiße Willkommensgruß Kontenschließung preiseinbuße Vernunftgemäßem plattfußindianer Vierunddreißigste Entwicklungsgemäße lilienweißem Ururgroßmütter Immobilienerschließung Straße Haselnussgroße gewohnheitsgemäß hineingießen Floßbrücke zusammenschweißender umschließest bundesstraße Preisermäßigung Riesengroßer Außenhandelspartner Sinngemäßer pestalozzistraße außen lebensgroße Vergießung Weißes Schießest Sußwassergewinnung todesstoß Zusammensaßen Schreckeinflößend Mordsspäße Gefäßverengungs einschließlich Herausreißen Straßenecke ineinanderfließen Erbsengroß Aufäße Hinunterstoßen Kurzschließest zerstieße satzungsgemäß außenschichtinfarkt außenhandel Bluteiweißstoff Stießest Gießereierzeugnisse Mörikestraße scheißhausfliege Softwaregrößen bloße budgetkontrollmaßnahme vorschießest fabrikmäßiger großregion Herrenstraßenstiefel kurzschließest haselnussgroß Übersüße Mutmaßlichen Verließest stilgemäßem Verstieße Fließ Schellingstraße herzkranzgefäß Fußgängerampel saumäßiger flößte Schablonenmäßig Zuließe schweißdrüsenkarzinom Rechtsaußen Scheißhausfliege Verstießest Weißenburg Brahmsstraße außer staubgefäße straßendemonstrations Großtreben Beließet befehlsgemäßem gefäßerweiternder pfundsspaß Großregion Großeltern extragroße Fachgemäß süßwasser wahrheitsgemäßem hinunterließ Großfeld ururgroßmütter Elektrogroßhandel
-
+herausreißt außenhandelssituation schweißdrüsen hauptverkehrsstraße nachließest brühheiße Zerließest Zusammenschweißend Fernverkehrsstraße definitionsgemäß Hostiengefäß Kontoschließung silberweißer verschießest hinabgestoßen Gebrauchsanmaßung Heiß magnetschichtbegießung herumreiße kreiße Vierunddreißigjährige Großes gefäßverstopfungs durchstieß Weihrauchgefäße nutznießerisch Fußbälle Klebereiweiß schablonenmäßigere Zweckgemäßem schweißdrüsenabszess Großforschung Wunschgemäßem Staatsstraße großtuerischer Großhandels kranzgefäße Großstadtindianer Bußgeld großtuerisch fleiß Daumengroßer Herausschmeiße eisstöße Hervorstießen Erließest außeretatmäßige Fabrikstraße Definitionsgemäß Gefäßerweiternder schweiße Herausstoßender beließen Plattfußindianer bittersüß fernverkehrsstraße Definitionsgemäßer Verdiensteinbuße Straßenglätte erließest Landesstraßen Ließest nachließ Heerstraße aufließe textgemäßem Kupfergefäße Fußrücken herunterreißest disziplinarmaßnahme fußballer geißen Herunterreißt Aufschließe unsachgemäß Auseinanderreiße spaß Großinvestoren allergrößte Einschließe Großstadt Hühnereigroß Elektrogroßvertrieb Verfassungsgemäßem schaschlikspieße brandheiße Selbstentäußerungs brandheißem fußgängerbrücke geißbart Schweißkontrolle entließet Hereinstoßen Nutznießungs Entließt Welterschließung klöße Zinkweißem koronargefäße Fußballauswahl hinausschießende hspaß schweißdrüse Süßwassermatrose Herausreißende großaktionärin bratspieß Geißele Wallfahrtsstraße gesamteiweiß Hinaufschießen Schneeweißem abstoße nachließe Großenkel hinauszustoßen fußrücken Herausließt schnaß Entblößt Blutgefäß Zurückstieß fußrückenreflex Fieberheiß straßenumbenennung Anstieße ißers mittelgroßer Größtintegrations gruß Gefäßimplantation kunstgemäße ururgroßvater stoßtruppunternehmen Außenabmessung gardemaß großjährig herumstößt aufließ Großtuerischer Eßleben zuließe Heruntergießen Gefäßimplantations Aßlar zusammenschließe trinkgefäße zusammensaß Hspaß bußsakrament Porzellangroßhandlungs eiweiß ordnungsgemäßem schlohweißer süßwassermatrose kirschgroß aufäßest ururgroßmutter Spießest fieberheißer absprachegemäße Aufäßest erschießest Defaultmäßiger wallfahrtsstraße Außenanwendung Fußballkarriere rückstoß Messgefäße Vorschießest Erfindungsgemäße Gleichgroße erbsengroß schablonenmäßigste Talergroß Herausreißender Alabasterweiß Stilgemäßem einließest fußballnationalelf vierunddreißigste Hinausschmeißend gesetzesgemäßer Trinkgefäß Fließkommaarithmetik Riesengroße Aufspieße großunternehmungs Darmlymphgefäß Bluteiweiß Schließest Durchstieß Industriegröße Geschäftsstraße Gefäßchirurg Oßelt großindustriell Gemäßer Fließbandproduktion Familienermäßigungs Umgießest Herumzureißen Scheiße Willkommensgruß Kontenschließung preiseinbuße Vernunftgemäßem plattfußindianer Vierunddreißigste Entwicklungsgemäße lilienweißem Ururgroßmütter Immobilienerschließung Straße Haselnussgroße gewohnheitsgemäß hineingießen Floßbrücke zusammenschweißender umschließest bundesstraße Preisermäßigung Riesengroßer Außenhandelspartner Sinngemäßer pestalozzistraße außen lebensgroße Vergießung Weißes Schießest Sußwassergewinnung todesstoß Zusammensaßen Schreckeinflößend Mordsspäße Gefäßverengungs einschließlich Herausreißen Straßenecke ineinanderfließen Erbsengroß Aufäße Hinunterstoßen Kurzschließest zerstieße satzungsgemäß außenschichtinfarkt außenhandel Bluteiweißstoff Stießest Gießereierzeugnisse Mörikestraße scheißhausfliege Softwaregrößen bloße budgetkontrollmaßnahme vorschießest fabrikmäßiger großregion Herrenstraßenstiefel kurzschließest haselnussgroß Übersüße Mutmaßlichen Verließest stilgemäßem Verstieße Fließ Schellingstraße herzkranzgefäß Fußgängerampel saumäßiger flößte Schablonenmäßig Zuließe schweißdrüsenkarzinom Rechtsaußen Scheißhausfliege Verstießest Weißenburg Brahmsstraße außer staubgefäße straßendemonstrations Großtreben Beließet befehlsgemäßem gefäßerweiternder pfundsspaß Großregion Großeltern extragroße Fachgemäß süßwasser wahrheitsgemäßem hinunterließ Großfeld ururgroßmütter Elektrogroßhandel  
+  
 === GLYPH ẞ (U+1E9E | LATIN CAPITAL LETTER SHARP S | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Đ (U+0110 | LATIN CAPITAL LETTER D WITH STROKE | 88 words) ===  
-ĐẶT PORĐ RAZIĐ Đâu Đồng OBRĐ ĐẶC ĐÙNG Đánh ODREĐ ĐẠT Địa PREDUBJEĐ ĐANG Đặc ĐÚNG ĐỐI ĐƠN Điều ĐẤY Đất OBREĐ PREDUBIJEĐ Đáo GNIJEŽĐ GNEŽĐ Đạch PREDUBEĐ ĐÁNH Đảm ĐÁNG Đến Điển ISLJEĐ Đầy Đại ĐẠCH Đạt USRĐ ĐƯỢC Đây Đầu IZIĐ Đành ĐẦY Đang Đơn Đùng ĐƯA Đấy Đặt Đối ISLEĐ Đổi PODVOĐ ĐẦU Được Đán ĐẠI Đúng RASRĐ ĐẢM Đều ĐÁO ĐẾN USKLAĐ ĐIỀU ĐỀU RAZGAĐ Điện MEĐER ISLIJEĐ Đưa Điểm ĐIỂM ĐÂU ĐỒNG ĐỊA Đáng ĐẤT ĐÀNH ĐỊNH Định ĐÂY ĐÁN ĐỔI USTVRĐ RAŽĐ
-
+ĐẶT PORĐ RAZIĐ Đâu Đồng OBRĐ ĐẶC ĐÙNG Đánh ODREĐ ĐẠT Địa PREDUBJEĐ ĐANG Đặc ĐÚNG ĐỐI ĐƠN Điều ĐẤY Đất OBREĐ PREDUBIJEĐ Đáo GNIJEŽĐ GNEŽĐ Đạch PREDUBEĐ ĐÁNH Đảm ĐÁNG Đến Điển ISLJEĐ Đầy Đại ĐẠCH Đạt USRĐ ĐƯỢC Đây Đầu IZIĐ Đành ĐẦY Đang Đơn Đùng ĐƯA Đấy Đặt Đối ISLEĐ Đổi PODVOĐ ĐẦU Được Đán ĐẠI Đúng RASRĐ ĐẢM Đều ĐÁO ĐẾN USKLAĐ ĐIỀU ĐỀU RAZGAĐ Điện MEĐER ISLIJEĐ Đưa Điểm ĐIỂM ĐÂU ĐỒNG ĐỊA Đáng ĐẤT ĐÀNH ĐỊNH Định ĐÂY ĐÁN ĐỔI USTVRĐ RAŽĐ  
+  
 === GLYPH đ (U+0111 | LATIN SMALL LETTER D WITH STROKE | 87 words) ===  
-gniježđ đáo ustvrđ Iziđ isleđ razgađ međer đạt đánh đầy đang đổi Podvođ Određ đâu điều đùng đến Usrđ Obrđ đành raziđ ođđajagemánnu obređ Također đặt Islijeđ podvođ Takođe Isleđ Ustvrđ porđ Razgađ Porđ đối predubijeđ đồng định Predubijeđ đây đầu Gniježđ usrđ usklađ Predubjeđ đảm iđitbeaivet uđđâivemáánu Ražđ Isljeđ iziđ Gnežđ rasrđ Ođđajagemánnu predubeđ đáng đều isljeđ địa ražđ Međer obrđ được Iđitbeaivet điển đưa đán islijeđ određ Uđđâivemáánu đạch Usklađ đặc đại đất Predubeđ predubjeđ gnežđ đơn Raziđ đấy Obređ Rasrđ Duođaštus takođe điểm đúng
-
+gniježđ đáo ustvrđ Iziđ isleđ razgađ međer đạt đánh đầy đang đổi Podvođ Određ đâu điều đùng đến Usrđ Obrđ đành raziđ ođđajagemánnu obređ Također đặt Islijeđ podvođ Takođe Isleđ Ustvrđ porđ Razgađ Porđ đối predubijeđ đồng định Predubijeđ đây đầu Gniježđ usrđ usklađ Predubjeđ đảm iđitbeaivet uđđâivemáánu Ražđ Isljeđ iziđ Gnežđ rasrđ Ođđajagemánnu predubeđ đáng đều isljeđ địa ražđ Međer obrđ được Iđitbeaivet điển đưa đán islijeđ određ Uđđâivemáánu đạch Usklađ đặc đại đất Predubeđ predubjeđ gnežđ đơn Raziđ đấy Obređ Rasrđ Duođaštus takođe điểm đúng  
+  
 === GLYPH Ł (U+0141 | LATIN CAPITAL LETTER L WITH STROKE | 154 words) ===  
-PÓŁK BYŁY OTCHŁ PÓŁEK BIAŁO Łza PŁOCIE PÓŁKR NIEWYŁ WŁAŚNIE TYSIĄCZŁ WEŁN Łóżko PÓŁĘ CAŁOK CAŁO KOŁO ŚWIATŁO CAŁA OBŁOC KNIGŁY CIEPŁO PÓŁĄ UPOŁ WSPÓŁI PONAŁ SZASZŁY PÓŁA PÓŁY PRZYŁ NIEŁ NIEOŁ PŁOSZĄC ARCYŁ NADOBŁ WSPÓŁOBW Łuk CAŁY NIEPRZEDŁ CIEPŁOKR PÓŁE NAŁKOWS NIEPODŁ PÓŁP WSPÓŁU PÓŁPRZYMK NIEPRZEDŁUŻ OBEŁ MAŁO WEDŁUG DŁUGOTR PÓŁM BYŁA PŁASKOW PRZEDŁUŻ ZŁOW SPÓŁ NIEPRZEDŁUŻY NIEODŁ Łódź BYŁ NAPOŁ Łobez OBŁĄ Łeb DOŁK OBŁĘ PODŁU PŚIMJEŁ PODEŁ WSPÓŁO DŁUGOW PÓŁO NAJOŁ WEZGŁ Łopata NIEPOŁ PÓŁACH JADŁOW PÓŁOBR Łosoś PRZEŁ PODZIELENIŁ POŁUDN PRZYJACIÓŁ NAJDOŁ PEŁNOKR SOBUŹĚŁAŚEŔ KOŁOW NAJOBŁ CAŁOŚ NAJŁ NADŁ WSPÓŁ PŚIWZEŁO Łyżka ZOSTAŁ PRZEDŁU DOŽYWIŁA WOBDŹĚŁANJE POŁUDNI NIEPRZEŁ NIEDOŁ Łabędź Łańcuch PEŁNO Łukasz NADŁU NIEPRZEDŁU ODEŁ MIAŁ PEŁN PÓŁOMD NADŁUB ROZEŁ NIEPODŁU Łupina OKOŁO GRONIŁEJ ODDZIAŁYWANIA MIERZŁ PRZEDŁUŻYC PÓŁPRZY SPOŻYŁEŚ ŹĚŁA NIEPRZEDŁUŻYC PÓŁECZ ZAKŁAD SPOŁ JADŁO Łokieć ZNIEŁ NIEPRZEŁK PRZEDŁUŻY Łutselk UKŁAD PÓŁPRZ ŚWIATŁOW PÓŁAMI PRZEDŁ WSPÓŁW NAŁKO Ławka PRZEŁK DŁUGO NADEŁ MARZŁ OBŁO OBŁOCZ Łąka BYŁO POŁK PODŁ PŁASKO
-
+PÓŁK BYŁY OTCHŁ PÓŁEK BIAŁO Łza PŁOCIE PÓŁKR NIEWYŁ WŁAŚNIE TYSIĄCZŁ WEŁN Łóżko PÓŁĘ CAŁOK CAŁO KOŁO ŚWIATŁO CAŁA OBŁOC KNIGŁY CIEPŁO PÓŁĄ UPOŁ WSPÓŁI PONAŁ SZASZŁY PÓŁA PÓŁY PRZYŁ NIEŁ NIEOŁ PŁOSZĄC ARCYŁ NADOBŁ WSPÓŁOBW Łuk CAŁY NIEPRZEDŁ CIEPŁOKR PÓŁE NAŁKOWS NIEPODŁ PÓŁP WSPÓŁU PÓŁPRZYMK NIEPRZEDŁUŻ OBEŁ MAŁO WEDŁUG DŁUGOTR PÓŁM BYŁA PŁASKOW PRZEDŁUŻ ZŁOW SPÓŁ NIEPRZEDŁUŻY NIEODŁ Łódź BYŁ NAPOŁ Łobez OBŁĄ Łeb DOŁK OBŁĘ PODŁU PŚIMJEŁ PODEŁ WSPÓŁO DŁUGOW PÓŁO NAJOŁ WEZGŁ Łopata NIEPOŁ PÓŁACH JADŁOW PÓŁOBR Łosoś PRZEŁ PODZIELENIŁ POŁUDN PRZYJACIÓŁ NAJDOŁ PEŁNOKR SOBUŹĚŁAŚEŔ KOŁOW NAJOBŁ CAŁOŚ NAJŁ NADŁ WSPÓŁ PŚIWZEŁO Łyżka ZOSTAŁ PRZEDŁU DOŽYWIŁA WOBDŹĚŁANJE POŁUDNI NIEPRZEŁ NIEDOŁ Łabędź Łańcuch PEŁNO Łukasz NADŁU NIEPRZEDŁU ODEŁ MIAŁ PEŁN PÓŁOMD NADŁUB ROZEŁ NIEPODŁU Łupina OKOŁO GRONIŁEJ ODDZIAŁYWANIA MIERZŁ PRZEDŁUŻYC PÓŁPRZY SPOŻYŁEŚ ŹĚŁA NIEPRZEDŁUŻYC PÓŁECZ ZAKŁAD SPOŁ JADŁO Łokieć ZNIEŁ NIEPRZEŁK PRZEDŁUŻY Łutselk UKŁAD PÓŁPRZ ŚWIATŁOW PÓŁAMI PRZEDŁ WSPÓŁW NAŁKO Ławka PRZEŁK DŁUGO NADEŁ MARZŁ OBŁO OBŁOCZ Łąka BYŁO POŁK PODŁ PŁASKO  
+  
 === GLYPH ł (U+0142 | LATIN SMALL LETTER L WITH STROKE | 300 words) ===  
-wełn łąka Nieprzedłużyc Współw Ponał Dołk Południ Współ niepodłu Knigły przył żołnierz nieprzedłużyc Półprzymk nałko Cała wał półach źródło nadł ciepło napoł Było Nadeł Półecz Półk około współu Najł Połk półkr Podeł nieł południ łza Żołnierz Dožywiła głowa Biało wezgł przeł płocie znieł pełn Całoś marzł Pśimjeł Obłę Został Półe łosoś Mało Światło cała Rozdział Długo otchł Cały jadłow łeb biały nieprzełk Arcył ponał podeł półecz przedłuży głośny Sobuźěłaśeŕ Przedłuży jadło nieoł łańcuch dopołdnja Przedłu Społ Był było Około wobdźěłanje nadłu Płocie płaskow Miał Wełn zły światło Pełnokr Przedłuż Płomień Obłoc mały póły nieodł słowo półek półe Źródło według Groniłej nieprzedłuży Przeł Głębia łyżka Jadło półprzy Podłu koło Półkr współo Niepoł półprzymk niedoł układ przełk zakład nieprzedłu spożyłeś Żółty słoń Była knigły Właśnie łóżko Nadł Półach Półą płosząc Znieł Połudn dožywiła Nadłu nieprzedłuż półobr Złow Wobdźěłanje Współobw przyjaciół Przyjaciół niepodł miły Słowo Nieł złow mierzł współi Głowa Póły Młody połudn płomień biało Pśiwzeło Zakład nałkows Stół właśnie nadeł obeł Nieprzedłu Wesoły Najoł Podzielenił łupina Długotr Mały Jadłow rozeł dołk Obeł półomd Załacznik źěła Obłą długotr Biały Rozeł wesoły Współu Otchł Cało Nieprzeł Nieprzedłuż Nadobł całoś Półobr najł łuk Pśiłoga Nieprzedł Półek współobw Nieprzełk półami Półami Wał póło Płasko Wezgł współw współ Układ młody Głośny całok Miły Powitał Pełno niepoł szaszły Póła Napoł Niepodłu nieprzedł Słoń półą arcył łokieć Odeł płasko odeł żółty groniłej miał społ Półm Płosząc Mierzł Szaszły oddziaływania Ciepłokr Nieoł Półprz Szkoła przedł Koło podzielenił obłą Wałtora nadobł półę długo Przył Wótpołdnja Oddziaływania Najdoł najobł podłu obłocz pełno łopata Dopołdnja łódź ławka Spożyłeś Światłow Najobł Przedłużyc najoł Ciepło Przełk Nałko nadłub Przedł obłoc Podł Niewył Nadłub Obło wótpołdnja pełnokr Według cało upoł ciepłokr Płaskow Kołow obło Poczuł była były Nieodł najdoł półk Nałkows Półomd poniedziałek popołdnju Ćwikła łabędź Długow półp przedłużyc Popołdnju Pełn półprz Poniedziałek nieprzeł Półprzy połk
-
+wełn łąka Nieprzedłużyc Współw Ponał Dołk Południ Współ niepodłu Knigły przył żołnierz nieprzedłużyc Półprzymk nałko Cała wał półach źródło nadł ciepło napoł Było Nadeł Półecz Półk około współu Najł Połk półkr Podeł nieł południ łza Żołnierz Dožywiła głowa Biało wezgł przeł płocie znieł pełn Całoś marzł Pśimjeł Obłę Został Półe łosoś Mało Światło cała Rozdział Długo otchł Cały jadłow łeb biały nieprzełk Arcył ponał podeł półecz przedłuży głośny Sobuźěłaśeŕ Przedłuży jadło nieoł łańcuch dopołdnja Przedłu Społ Był było Około wobdźěłanje nadłu Płocie płaskow Miał Wełn zły światło Pełnokr Przedłuż Płomień Obłoc mały póły nieodł słowo półek półe Źródło według Groniłej nieprzedłuży Przeł Głębia łyżka Jadło półprzy Podłu koło Półkr współo Niepoł półprzymk niedoł układ przełk zakład nieprzedłu spożyłeś Żółty słoń Była knigły Właśnie łóżko Nadł Półach Półą płosząc Znieł Połudn dožywiła Nadłu nieprzedłuż półobr Złow Wobdźěłanje Współobw przyjaciół Przyjaciół niepodł miły Słowo Nieł złow mierzł współi Głowa Póły Młody połudn płomień biało Pśiwzeło Zakład nałkows Stół właśnie nadeł obeł Nieprzedłu Wesoły Najoł Podzielenił łupina Długotr Mały Jadłow rozeł dołk Obeł półomd Załacznik źěła Obłą długotr Biały Rozeł wesoły Współu Otchł Cało Nieprzeł Nieprzedłuż Nadobł całoś Półobr najł łuk Pśiłoga Nieprzedł Półek współobw Nieprzełk półami Półami Wał póło Płasko Wezgł współw współ Układ młody Głośny całok Miły Powitał Pełno niepoł szaszły Póła Napoł Niepodłu nieprzedł Słoń półą arcył łokieć Odeł płasko odeł żółty groniłej miał społ Półm Płosząc Mierzł Szaszły oddziaływania Ciepłokr Nieoł Półprz Szkoła przedł Koło podzielenił obłą Wałtora nadobł półę długo Przył Wótpołdnja Oddziaływania Najdoł najobł podłu obłocz pełno łopata Dopołdnja łódź ławka Spożyłeś Światłow Najobł Przedłużyc najoł Ciepło Przełk Nałko nadłub Przedł obłoc Podł Niewył Nadłub Obło wótpołdnja pełnokr Według cało upoł ciepłokr Płaskow Kołow obło Poczuł była były Nieodł najdoł półk Nałkows Półomd poniedziałek popołdnju Ćwikła łabędź Długow półp przedłużyc Popołdnju Pełn półprz Poniedziałek nieprzeł Półprzy połk  
+  
 === GLYPH Ħ (U+0126 | LATIN CAPITAL LETTER H WITH STROKE | 4 words) ===  
-Ħam Ħad Ħadd Ħamis
-
+Ħam Ħad Ħadd Ħamis  
+  
 === GLYPH ħ (U+0127 | LATIN SMALL LETTER H WITH STROKE | 2 words) ===  
-Ġimgħa Erbgħa
-
+Ġimgħa Erbgħa  
+  
 === GLYPH Ŧ (U+0166 | LATIN CAPITAL LETTER T WITH STROKE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH ŧ (U+0167 | LATIN SMALL LETTER T WITH STROKE | 0 words) ===  
 [No attested dictionary words in offline lexicon for this rare/phonetic glyph]  
-
+  
 === GLYPH Ð (U+00D0 | LATIN CAPITAL LETTER ETH | 300 words) ===  
-ISTÖÐ ÐBAND TRAÐI ÐSIN ÐURUN EYÐUB DARAÐA IRÐU VERÐUR SVIÐ ANAÐR ÐASTUR ASKAÐ IGLAÐ JARÐS LDAUÐ DALIÐ MBIÐ IÐSVAR IGRÍÐ MÁNAÐA Ðurspe GULIÐ SKARÐ Ðasta KLEIÐ VIÐRIS FLAÐI MIKIÐ STIRÐ ERFIÐ FÆÐIS ÚÐUGL BLAÐSTJ UÐARE ÁFORMAÐ ORMIÐ YÐISA JAÐUR UMBOÐ SMIÐJAN IREIÐ UMIÐ ÐILSV ÐURSPE LUNDAÐU SLÓÐI ARAÐA DAGAÐ GUÐSA SUMAÐ TUÐU GLIÐ GÓÐK ÐSTEG NDRIÐ IÐURÁ HERMAÐ ÐSLIT RAÐSL AREIÐUR NGLAÐI ASLEÐ AFSEÐ SUÐUR MÆLIÐ ÓRIÐJ GLEÐI RNAÐR KUÐU LDEYÐ Ðsvei RÆÐUS Ðuram SVIÐI VIÐV ÐRIÐI EÐLIS MÐR SVEÐU ÐILAG VIÐ Ðastur KVEÐJ EISTAÐ RÍÐAR VEIÐI ITRAÐ ÍÐUGL FAÐI SLJÓÐ AÐMAR ARAÐH URÐARÁ Ðkamb BIÐLAG ÐLANG EÐARE FLIÐA BLAÐM NGRAÐ Ðjarð SEYRÐ IÐSLÁ ÐJARÐ DAUÐU UNGÆÐ AÐSÓL Ðnisv ÞIÐ ATRÖÐ SKRÚÐ GALIÐ TARÐU Ðaland ÐSKAK Ðaris MFERÐAR ATAÐU AFURÐ Ðareið ARIÐA YFJAÐ Ðriði ÐSKÖN ARÓÐA Ðskak LIMAÐ PBOÐS SMIÐU Ðust IÐNAÐ SNAUÐU ASLÓÐ TYRÐI VEIÐIS NISMIÐ RSLÓÐ ARAÐAN Ðilsv ÐURSÁ URRIÐ Ðsteg IÐSINN KRAUÐ TAFLIÐ ÐKAMB RAÐIR TALAÐ Ðuríður RFIÐA MIÐIL TREIÐ LLIÐA SEYÐI VÖÐVA ÐMÁLS FRÆÐIN RFAÐIR NAUÐSY ARAGÐ SUÐUG ÓSKUÐ Ðaste LATAÐ ANNAÐ AFIÐU ÐASTR ÞRÁÐ Ðanga Ðsin LEÐIS ÐANÁT ÐASTE ÐALAND VIÐUM SAUÐU TILIÐ JARÐR ERÐARJ ÐAREIÐ NÁÐUN UÐSKR ÐARIS Ðarof MÁNUÐ LAÐAR VERIÐ GLÆRÐ MAÐUR SALIÐ Ðskön KAÐAL ÐSVER UMFERÐ LAUÐUG VIÐM RADDAÐ ÆÐIST ÚÐGUM NANAÐ UMMAÐ TUÐUM ARÐARMA Ðmáls Ðlund RSARÐ Ðursá NDRAÐ ÐARAU Ðlang IÐUGA ALIÐU KILÚÐ ÓÐSPE TARÐS SNIÐ INAÐR OSTAÐ Ðastr VIÐAR FERLIÐ ÐNISV SJÓÐSTI VALIÐ IÐUGR EFJAÐ URÆÐU EYGÐUR HVAÐ ÓLIÐS Ðurun SJARÐ ÐAROF AÐAL LAÐAL EÐA RUÐU UÐARO ÞAÐ MEÐ TRAÐ SMORÐ NORÐAN ITARAÐ GAREIÐ EITTHVAÐ EGLAÐ KVAÐU SKEIÐ ÐARFL LDRAÐ AFNAUÐ IÐISV ÐSVEI NAÐAR IFJAÐ Ðanát FRIÐ Ðrisv ARGUÐ ARÆÐI ÐURAM TÆÐIS ARAÐIR JÓSTAÐ RÓMAÐ RALIÐ REYRÐ RÆÐISVI ÖRVAÐ NEÐRI ÐANGA ÓÐSIN STAÐAR GUÐSÓ ASIÐ GLEIÐUR URIÐ VOÐARE ÓSKAÐL ARRAÐ FLAÐ RFURÐ BLAÐKV NIÐUR KAÐST SKURÐ KVIÐR ARÐSEN SKAÐAL Ðslit AUÐN KSVIÐ Ðslæg RÐARÁS ISVIÐ ÐASTA Ðilag STÆRÐ
-
+ISTÖÐ ÐBAND TRAÐI ÐSIN ÐURUN EYÐUB DARAÐA IRÐU VERÐUR SVIÐ ANAÐR ÐASTUR ASKAÐ IGLAÐ JARÐS LDAUÐ DALIÐ MBIÐ IÐSVAR IGRÍÐ MÁNAÐA Ðurspe GULIÐ SKARÐ Ðasta KLEIÐ VIÐRIS FLAÐI MIKIÐ STIRÐ ERFIÐ FÆÐIS ÚÐUGL BLAÐSTJ UÐARE ÁFORMAÐ ORMIÐ YÐISA JAÐUR UMBOÐ SMIÐJAN IREIÐ UMIÐ ÐILSV ÐURSPE LUNDAÐU SLÓÐI ARAÐA DAGAÐ GUÐSA SUMAÐ TUÐU GLIÐ GÓÐK ÐSTEG NDRIÐ IÐURÁ HERMAÐ ÐSLIT RAÐSL AREIÐUR NGLAÐI ASLEÐ AFSEÐ SUÐUR MÆLIÐ ÓRIÐJ GLEÐI RNAÐR KUÐU LDEYÐ Ðsvei RÆÐUS Ðuram SVIÐI VIÐV ÐRIÐI EÐLIS MÐR SVEÐU ÐILAG VIÐ Ðastur KVEÐJ EISTAÐ RÍÐAR VEIÐI ITRAÐ ÍÐUGL FAÐI SLJÓÐ AÐMAR ARAÐH URÐARÁ Ðkamb BIÐLAG ÐLANG EÐARE FLIÐA BLAÐM NGRAÐ Ðjarð SEYRÐ IÐSLÁ ÐJARÐ DAUÐU UNGÆÐ AÐSÓL Ðnisv ÞIÐ ATRÖÐ SKRÚÐ GALIÐ TARÐU Ðaland ÐSKAK Ðaris MFERÐAR ATAÐU AFURÐ Ðareið ARIÐA YFJAÐ Ðriði ÐSKÖN ARÓÐA Ðskak LIMAÐ PBOÐS SMIÐU Ðust IÐNAÐ SNAUÐU ASLÓÐ TYRÐI VEIÐIS NISMIÐ RSLÓÐ ARAÐAN Ðilsv ÐURSÁ URRIÐ Ðsteg IÐSINN KRAUÐ TAFLIÐ ÐKAMB RAÐIR TALAÐ Ðuríður RFIÐA MIÐIL TREIÐ LLIÐA SEYÐI VÖÐVA ÐMÁLS FRÆÐIN RFAÐIR NAUÐSY ARAGÐ SUÐUG ÓSKUÐ Ðaste LATAÐ ANNAÐ AFIÐU ÐASTR ÞRÁÐ Ðanga Ðsin LEÐIS ÐANÁT ÐASTE ÐALAND VIÐUM SAUÐU TILIÐ JARÐR ERÐARJ ÐAREIÐ NÁÐUN UÐSKR ÐARIS Ðarof MÁNUÐ LAÐAR VERIÐ GLÆRÐ MAÐUR SALIÐ Ðskön KAÐAL ÐSVER UMFERÐ LAUÐUG VIÐM RADDAÐ ÆÐIST ÚÐGUM NANAÐ UMMAÐ TUÐUM ARÐARMA Ðmáls Ðlund RSARÐ Ðursá NDRAÐ ÐARAU Ðlang IÐUGA ALIÐU KILÚÐ ÓÐSPE TARÐS SNIÐ INAÐR OSTAÐ Ðastr VIÐAR FERLIÐ ÐNISV SJÓÐSTI VALIÐ IÐUGR EFJAÐ URÆÐU EYGÐUR HVAÐ ÓLIÐS Ðurun SJARÐ ÐAROF AÐAL LAÐAL EÐA RUÐU UÐARO ÞAÐ MEÐ TRAÐ SMORÐ NORÐAN ITARAÐ GAREIÐ EITTHVAÐ EGLAÐ KVAÐU SKEIÐ ÐARFL LDRAÐ AFNAUÐ IÐISV ÐSVEI NAÐAR IFJAÐ Ðanát FRIÐ Ðrisv ARGUÐ ARÆÐI ÐURAM TÆÐIS ARAÐIR JÓSTAÐ RÓMAÐ RALIÐ REYRÐ RÆÐISVI ÖRVAÐ NEÐRI ÐANGA ÓÐSIN STAÐAR GUÐSÓ ASIÐ GLEIÐUR URIÐ VOÐARE ÓSKAÐL ARRAÐ FLAÐ RFURÐ BLAÐKV NIÐUR KAÐST SKURÐ KVIÐR ARÐSEN SKAÐAL Ðslit AUÐN KSVIÐ Ðslæg RÐARÁS ISVIÐ ÐASTA Ðilag STÆRÐ  
+  
 === GLYPH ð (U+00F0 | LATIN SMALL LETTER ETH | 300 words) ===  
-Skurð eða Eða Iðnað Norðan Aðsól Mánuð aragð ðilag úðugl Nismið araða raðir mikið arðarma Miðil lið Þriðji nauðsy þriðjudagur góður sjarð Sagði verið smiðjan tilið ðjarð ðareið Höfuð annað viðar itarað Garður ruðu ðasta ðarof Þjóð jaður nauðsyn Traði Lsvíð Afurð Það Guðsa kaðst reyrð maður frið ferð Fréttablað Við neðan fræðin Staðar Þráður Reyrð Limað Snauðu Suðug daraða ksvið umið Æði Ireið Glið rfaðir Tarðs viðum latað síðan ðrisv Ferlið raddað eistað Hvað Iglað Aragð Rfurð iðslá asið skaðal urið Raðsl stóð Blaðsíða ðlang Kveðj Eðare Frið Viðv Leðis erfið Neðan Úðgum glærð Mferðar areiður smorð inaðr ungæð iðnað Verður veiðis ariði Dauðu limað rfiða traði gleiður Ifjað viðm Mðr iðrik þriðji raðsl rslóð aðal urrið Tulið Aróða norðan voðare gleði Nglaði Asleð Ldeyð tuðu Aumað ðarfl Araðan ðurspe ðskön igríð garður Ataðu snið Burðarás Salið rauður Landið Miðvikudagur arrað Seyrð Óskuð Ariða Iðnaður Erfið með nismið kaðal Hermað araðir Eyðub Sjóðsti rómað mbið aslóð úðgum Ldauð klæði veiði Ngrað eitthvað guðsó Pboðs ríðar Talað Þið ataðu tulið Raðir snauðu urðará dalið rsmæð Áformað Araðh Fliða lliða óliðs ráð ferlið Anaðr nanað Blað ummað kvað Aliðu galið við Taflið Tyrði Latið fliða Óliðs Ðriði Iðugr Orð Tuðu iðuga iðurá ðsteg ldeyð skrúð Niður glið Jaður Blaðstj Rðarás ndrið Nauðsyn Ferð Rómað Búð tarðs tyrði Iðslá Íðugl Stirð Irðu suður Treið umboð blaðm atröð Kaðal sumað sjóðsti Veiðis Fræðin Umboð Ðareið askað það Lliða Erðarj flað Svið Biðlag talað ðnisv ðsvei Kaðst laðal eðare naðar Uðaro Skrúð Skaðal Ormið Aðmar viðv ðslæg Lauðug burðarás Valið lauðug Vöðva itrað Guðsó Viðris aræði sveðu Reiður Fjörður þjóð seyði neðri flaði Daraða ðilsv fjörður Jarðr eðlis sagði Iðsinn óðspe ldrað seyrð Ndrið treið iðsvar Itarað uðare Areiður eglað aróða óðsin Kviðr rðarás dauði afiðu Tæðis Arðarma mælið Rsmæð Sjarð latið Ungæð góðk
-
+Skurð eða Eða Iðnað Norðan Aðsól Mánuð aragð ðilag úðugl Nismið araða raðir mikið arðarma Miðil lið Þriðji nauðsy þriðjudagur góður sjarð Sagði verið smiðjan tilið ðjarð ðareið Höfuð annað viðar itarað Garður ruðu ðasta ðarof Þjóð jaður nauðsyn Traði Lsvíð Afurð Það Guðsa kaðst reyrð maður frið ferð Fréttablað Við neðan fræðin Staðar Þráður Reyrð Limað Snauðu Suðug daraða ksvið umið Æði Ireið Glið rfaðir Tarðs viðum latað síðan ðrisv Ferlið raddað eistað Hvað Iglað Aragð Rfurð iðslá asið skaðal urið Raðsl stóð Blaðsíða ðlang Kveðj Eðare Frið Viðv Leðis erfið Neðan Úðgum glærð Mferðar areiður smorð inaðr ungæð iðnað Verður veiðis ariði Dauðu limað rfiða traði gleiður Ifjað viðm Mðr iðrik þriðji raðsl rslóð aðal urrið Tulið Aróða norðan voðare gleði Nglaði Asleð Ldeyð tuðu Aumað ðarfl Araðan ðurspe ðskön igríð garður Ataðu snið Burðarás Salið rauður Landið Miðvikudagur arrað Seyrð Óskuð Ariða Iðnaður Erfið með nismið kaðal Hermað araðir Eyðub Sjóðsti rómað mbið aslóð úðgum Ldauð klæði veiði Ngrað eitthvað guðsó Pboðs ríðar Talað Þið ataðu tulið Raðir snauðu urðará dalið rsmæð Áformað Araðh Fliða lliða óliðs ráð ferlið Anaðr nanað Blað ummað kvað Aliðu galið við Taflið Tyrði Latið fliða Óliðs Ðriði Iðugr Orð Tuðu iðuga iðurá ðsteg ldeyð skrúð Niður glið Jaður Blaðstj Rðarás ndrið Nauðsyn Ferð Rómað Búð tarðs tyrði Iðslá Íðugl Stirð Irðu suður Treið umboð blaðm atröð Kaðal sumað sjóðsti Veiðis Fræðin Umboð Ðareið askað það Lliða Erðarj flað Svið Biðlag talað ðnisv ðsvei Kaðst laðal eðare naðar Uðaro Skrúð Skaðal Ormið Aðmar viðv ðslæg Lauðug burðarás Valið lauðug Vöðva itrað Guðsó Viðris aræði sveðu Reiður Fjörður þjóð seyði neðri flaði Daraða ðilsv fjörður Jarðr eðlis sagði Iðsinn óðspe ldrað seyrð Ndrið treið iðsvar Itarað uðare Areiður eglað aróða óðsin Kviðr rðarás dauði afiðu Tæðis Arðarma mælið Rsmæð Sjarð latið Ungæð góðk  
+  
 === GLYPH Þ (U+00DE | LATIN CAPITAL LETTER THORN | 102 words) ===  
-Þór Þing ÞÆR Þvagr ÞINGR ÞVAGR AFÞVÍ Þegar Þarf ÞUMAL ÞÉR ÞINGSK Þarfar ÞEIRRA Þakka Þverk Þröngur Þeim ÞVÍ ÞUNGL Þjónusta Þverl ÞETTA ÞEGAR ÞESSU ÞAR Það Þyrni Þóra Þannig Þingsk Þær Þér Þráður Þreyttur Þýskaland Þingvellir Þríhyrningsvatn ÞINN ÞVERSN Þak ÞITT Þráð ÞÍN ÞESSA ÞARF ÞAU ÞAKKIR Þumal Þurre ÞARFAR ÞEIR Þar ÞURRE Þurr ÞESSI ÞESSUM ÞAÐ Þessum Þess Þetta Þeirra Þorp Þversn Þungl ÞVERF Þinn Þökk ÞÓFARA ÞIÐ Þörf Þessa ÞESS Þakkir Því Þingr Þórir Þau Þófara ÞVERK Þriðjudagur Þægilegur Þri ÞVERL Þið Þriðji ÞRÁÐUR ÞYRNI Þessi ÞANNIG Þungur ENNÞÁ ÞAKKA Þrír Þverf ÞEIM Þín Þeir ÞRÁÐ Þitt Þessu Þjóð
-
+Þór Þing ÞÆR Þvagr ÞINGR ÞVAGR AFÞVÍ Þegar Þarf ÞUMAL ÞÉR ÞINGSK Þarfar ÞEIRRA Þakka Þverk Þröngur Þeim ÞVÍ ÞUNGL Þjónusta Þverl ÞETTA ÞEGAR ÞESSU ÞAR Það Þyrni Þóra Þannig Þingsk Þær Þér Þráður Þreyttur Þýskaland Þingvellir Þríhyrningsvatn ÞINN ÞVERSN Þak ÞITT Þráð ÞÍN ÞESSA ÞARF ÞAU ÞAKKIR Þumal Þurre ÞARFAR ÞEIR Þar ÞURRE Þurr ÞESSI ÞESSUM ÞAÐ Þessum Þess Þetta Þeirra Þorp Þversn Þungl ÞVERF Þinn Þökk ÞÓFARA ÞIÐ Þörf Þessa ÞESS Þakkir Því Þingr Þórir Þau Þófara ÞVERK Þriðjudagur Þægilegur Þri ÞVERL Þið Þriðji ÞRÁÐUR ÞYRNI Þessi ÞANNIG Þungur ENNÞÁ ÞAKKA Þrír Þverf ÞEIM Þín Þeir ÞRÁÐ Þitt Þessu Þjóð  
+  
 === GLYPH þ (U+00FE | LATIN SMALL LETTER THORN | 59 words) ===  
-afþví þessum þungur þingr þessu þak þess þröngur þarfar þeir þorp þreyttur ennþá þægilegur þurr þín þér Afþví þakka þær það þetta þyrni þvagr þeim þar Ennþá þinn þessa þófara þverl þri þrír þakkir þarf þversn þannig þörf þráður því þverf þessi þjóð þriðjudagur þeirra þið þverk þumal þau þökk þurre þitt þriðji þingsk þegar þráð þjónusta þing þungl
-
+afþví þessum þungur þingr þessu þak þess þröngur þarfar þeir þorp þreyttur ennþá þægilegur þurr þín þér Afþví þakka þær það þetta þyrni þvagr þeim þar Ennþá þinn þessa þófara þverl þri þrír þakkir þarf þversn þannig þörf þráður því þverf þessi þjóð þriðjudagur þeirra þið þverk þumal þau þökk þurre þitt þriðji þingsk þegar þráð þjónusta þing þungl  
+  
 === GLYPH Ŋ (U+014A | LATIN CAPITAL LETTER ENG | 16 words) ===  
-Ŋka Ŋgbanja Ŋèsèe Ŋèfwòo Ŋge Ŋdi Ŋgê Ŋgwà Ŋgɔndɛ SOŊAY Ŋgi Ŋgb Ŋgisú Ŋgw Ŋwíí Ŋuaan
-
+Ŋka Ŋgbanja Ŋèsèe Ŋèfwòo Ŋge Ŋdi Ŋgê Ŋgwà Ŋgɔndɛ SOŊAY Ŋgi Ŋgb Ŋgisú Ŋgw Ŋwíí Ŋuaan  
+  
 === GLYPH ŋ (U+014B | LATIN SMALL LETTER ENG | 89 words) ===  
-ɔɨŋɔk imɛŋ maŋ Cäŋ muányáŋmóndie eláŋgɛ Ɔɨŋɔk Tàŋa ŋgb Čhaŋwápeǧi Cuoŋománnu Soŋay cuoŋománnu ŋge saŋ maŋŋebárga Cokcwaklaŋne mɛndoŋgɔ ŋgê ŋka Čhaŋwápetȟo Mesiŋ mesiŋ Diŋgindi Mɛndoŋgɔ ŋèsèe Aŋpétuyamni Muányáŋmóndie Čhaŋwápe Mamǝŋgwãafahbii Mamǝŋgwãalii Imɛŋ Wasútȟuŋ Aŋpétutopa Sueŋ Aŋpétuwaŋži Žuweŋ Pɛsaŋ ŋgɔndɛ Shwóŋò diŋgindi ŋwíí Maŋŋebárga Hìkaŋ sẅíŋtè Ngwóŋ ŋgwà tàŋa Tȟahékapšuŋ njaŋgumba Maŋ Nduŋmbi Nyɔlɔmbɔŋgɔ ngwóŋ Vaŋdɛrɛdi mejwoŋó Mundaŋ Aŋpétuwakȟaŋ soŋay ŋgw Nyaŋgwɛ Cuáŋuimáánu Aŋpétunuŋpa Kɔndɔŋ Čhaŋpȟásapa ŋèfwòo Eláŋgɛ Teneŋ Thiyóȟeyuŋka ŋgisú sɔŋɛ Saŋ ŋdi Mejwoŋó Kuŋgwɛ Sɔŋɛ Ištáwičhayazaŋ cuáŋuimáánu mbəŋchubi vaŋdɛrɛdi Aŋpétuzaptaŋ Madǝǝuutǝbijaŋ kuŋgwɛ Sẅíŋtè ŋgi Owáŋgyužažapi Mbəŋchubi ŋgbanja Njaŋgumba
+ɔɨŋɔk imɛŋ maŋ Cäŋ muányáŋmóndie eláŋgɛ Ɔɨŋɔk Tàŋa ŋgb Čhaŋwápeǧi Cuoŋománnu Soŋay cuoŋománnu ŋge saŋ maŋŋebárga Cokcwaklaŋne mɛndoŋgɔ ŋgê ŋka Čhaŋwápetȟo Mesiŋ mesiŋ Diŋgindi Mɛndoŋgɔ ŋèsèe Aŋpétuyamni Muányáŋmóndie Čhaŋwápe Mamǝŋgwãafahbii Mamǝŋgwãalii Imɛŋ Wasútȟuŋ Aŋpétutopa Sueŋ Aŋpétuwaŋži Žuweŋ Pɛsaŋ ŋgɔndɛ Shwóŋò diŋgindi ŋwíí Maŋŋebárga Hìkaŋ sẅíŋtè Ngwóŋ ŋgwà tàŋa Tȟahékapšuŋ njaŋgumba Maŋ Nduŋmbi Nyɔlɔmbɔŋgɔ ngwóŋ Vaŋdɛrɛdi mejwoŋó Mundaŋ Aŋpétuwakȟaŋ soŋay ŋgw Nyaŋgwɛ Cuáŋuimáánu Aŋpétunuŋpa Kɔndɔŋ Čhaŋpȟásapa ŋèfwòo Eláŋgɛ Teneŋ Thiyóȟeyuŋka ŋgisú sɔŋɛ Saŋ ŋdi Mejwoŋó Kuŋgwɛ Sɔŋɛ Ištáwičhayazaŋ cuáŋuimáánu mbəŋchubi vaŋdɛrɛdi Aŋpétuzaptaŋ Madǝǝuutǝbijaŋ kuŋgwɛ Sẅíŋtè ŋgi Owáŋgyužažapi Mbəŋchubi ŋgbanja Njaŋgumba  
