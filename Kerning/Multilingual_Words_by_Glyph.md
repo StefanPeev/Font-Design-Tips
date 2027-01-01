@@ -1,4 +1,4 @@
-=== Romance Languages ===  
+## === Romance Languages ===  
 Aragonese: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ  
 Asturian: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ  
 Catalan: À à Ç ç È è É é Í í Ï ï Ò ò Ó ó Ú ú Ü ü  
@@ -18,7 +18,7 @@ Sardinian: À à Ç ç È è É é Ì ì Ò ò Ó ó Ù ù
 Spanish: Á á É é Í í Ó ó Ú ú Ü ü Ñ ñ  
 Walloon: Å å Â â Ç ç É é È è Ê ê Ë ë Î î Ô ô Û û  
   
-=== Germanic Languages ===  
+## === Germanic Languages ===  
 Afrikaans: Á á É é È è Ê ê Ë ë Í í Î î Ï ï Ó ó Ô ô Ú ú Û û Ý ý  
 Danish: Å å Æ æ Ø ø É é  
 Dutch: É é Ë ë Ï ï Ó ó Ü ü  
@@ -31,7 +31,7 @@ Luxembourgish: Ä ä É é Ë ë
 Norwegian: Å å Æ æ Ø ø É é È è Ê ê Ó ó Ò ò Ô ô  
 Swedish: Å å Ä ä Ö ö É é  
   
-=== Slavic Languages ===  
+## === Slavic Languages ===  
 Bosnian: Č č Ć ć Đ đ Š š Ž ž  
 Croatian: Č č Ć ć Đ đ Š š Ž ž  
 Czech: Á á Č č Ď ď É é Ě ě Í í Ň ň Ó ó Ř ř Š š Ť ť Ú ú Ů ů Ý ý Ž ž  
@@ -45,19 +45,19 @@ Slovak: Á á Ä ä Č č Ď ď É é Í í Ĺ ĺ Ľ ľ Ň ň Ó ó Ô ô Ŕ ŕ 
 Slovenian: Č č Š š Ž ž  
 Upper Sorbian: Ć ć Č č Ě ě Ł ł Ń ń Ó ó Ř ř Š š Ž ž  
   
-=== Baltic Languages ===  
+## === Baltic Languages ===  
 Latgalian: Ā ā Č č Ē ē Ģ ģ Ī ī Ķ ķ Ļ ļ Ņ ņ Ō ō Ŗ ŗ Š š Ū ū Ž ž  
 Latvian: Ā ā Č č Ē ē Ģ ģ Ī ī Ķ ķ Ļ ļ Ņ ņ Š š Ū ū Ž ž  
 Lithuanian: Ą ą Č č Ę ę Ė ė Į į Š š Ų ų Ū ū Ž ž  
   
-=== Finno-Ugric & Uralic Languages ===  
+## === Finno-Ugric & Uralic Languages ===  
 Estonian: Ä ä Ö ö Õ õ Ü ü Š š Ž ž  
 Finnish: Ä ä Ö ö Å å Š š Ž ž  
 Hungarian: Á á É é Í í Ó ó Ö ö Ő ő Ú ú Ü ü Ű ű  
 Livonian: Ā ā Ä ä Ǟ ǟ Ḑ ḑ Ē ē Ī ī Ķ ķ Ļ ļ Ņ ņ Ō ō Ȯ ȯ Ȱ ȱ Õ õ Ȭ ȭ Ŗ ŗ Š š Ț ț Ū ū Ž ž  
 Northern Sami: Á á Č č Đ đ Ŋ ŋ Š š Ŧ ŧ Ž ž  
   
-=== Celtic Languages ===  
+## === Celtic Languages ===  
 Breton: Â â Ê ê Î î Ñ ñ Ô ô Ù ù Û û Ü ü  
 Cornish: Ë ë Ü ü  
 Irish: Á á É é Í í Ó ó Ú ú  
@@ -65,13 +65,13 @@ Manx: Ç ç
 Scottish Gaelic: À à È è Ì ì Ò ò Ù ù  
 Welsh: Â â Ê ê Î î Ô ô Û û Ŵ ŵ Ŷ ŷ Á á À à Ä ä É é È è Ë ë Í í Ì ì Ï ï Ó ó Ò ò Ö ö Ú ú Ù ù Ü ü Ẃ ẃ Ẁ ẁ Ẅ ẅ Ý ý Ỳ ỳ Ÿ ÿ  
     
-=== Other Indo-European & European Languages ===  
+## === Other Indo-European & European Languages ===  
 Albanian: Ç ç Ë ë  
 Basque: Ñ ñ Ü ü  
 Esperanto: Ĉ ĉ Ĝ ĝ Ĥ ĥ Ĵ ĵ Ŝ ŝ Ŭ ŭ  
 Maltese: Ċ ċ Ġ ġ Ħ ħ Ż ż  
   
-=== Turkic Languages ===  
+## === Turkic Languages ===  
 Azerbaijani: Ç ç Ğ ğ İ ı Ö ö Ş ş Ü ü  
 Crimean Tatar: Ç ç Ğ ğ İ ı Ñ ñ Ö ö Ş ş Ü ü Â â  
 Gagauz: Ä ä Ç ç Ê ê Ğ ğ İ ı Ö ö Ş ş Ţ ţ Ü ü  
@@ -80,7 +80,7 @@ Kazakh (Latin): Á á Ǵ ǵ İ ı Ń ń Ó ó Ş ş Ú ú Ý ý
 Turkish: Ç ç Ğ ğ İ ı Ö ö Ş ş Ü ü Â â Î î Û û  
 Turkmen: Ä ä Ç ç Ň ň Ö ö Ş ş Ü ü Ý ý Ž ž  
   
-=== Austronesian & Asian Languages ===  
+## === Austronesian & Asian Languages ===  
 Fijian: Ā ā Ē ē Ī ī Ō ō Ū ū  
 Hawaiian: Ā ā Ē ē Ī ī Ō ō Ū ū  
 Indonesian: É é  
@@ -93,7 +93,7 @@ Tahitian: Ā ā Ē ē Ī ī Ō ō Ū ū
 Tongan: Ā ā Ē ē Ī ī Ō ō Ū ū  
 Vietnamese: Ă ă Â â Đ đ Ê ê Ô ô Ơ ơ Ư ư À à Ả ả Ã ã Á á Ạ ạ Ằ ằ Ẳ ẳ Ẵ ẵ Ắ ắ Ặ ặ Ầ ầ Ẩ ẩ Ẫ ẫ Ấ ấ Ậ ậ È è Ẻ ẻ Ẽ ẽ É é Ẹ ẹ Ề ề Ể ể Ễ ễ Ế ế Ệ ệ Ì ì Ỉ ỉ Ĩ ĩ Í í Ị ị Ò ò Ỏ ỏ Õ õ Ó ó Ọ ọ Ồ ồ Ổ ổ Ỗ ỗ Ố ố Ộ ộ Ờ ờ Ở ở Ỡ ỡ Ớ ớ Ợ ợ Ù ù Ủ ủ Ũ ũ Ú ú Ụ ụ Ừ ừ Ử ử Ữ ữ Ứ ứ Ự ự Ỳ ỳ Ỷ ỷ Ỹ ỹ Ý ý Ỵ ỵ  
   
-=== African Languages ===  
+## === African Languages ===  
 Hausa: R̃ r̃  
 Igbo: Ị ị Ṅ ṅ Ọ ọ Ụ ụ  
 Swahili: (uses standard Latin letters; no mandatory diacritics)  
@@ -101,7 +101,7 @@ Xhosa: (uses standard Latin letters; no mandatory diacritics)
 Yoruba: Ẹ ẹ Ọ ọ Ṣ ṣ Á á À à Ā ā É é È è Ē ē Ẹ́ ẹ́ Ẹ̀ ẹ̀ Ẹ̄ ẹ̄ Í í Ì ì Ī ī Ó ó Ò ò Ō ō Ọ́ ọ́ Ọ̀ ọ̀ Ọ̄ ọ̄ Ú ú Ù ù Ū ū Ń ń Ǹ ǹ  
 Zulu: (uses standard Latin letters; no mandatory diacritics)  
   
-=== Indigenous Americas & Arctic Languages ===  
+## === Indigenous Americas & Arctic Languages ===  
 Aymara: Ä ä Ï ï Ü ü Ñ ñ  
 Greenlandic: Å å Æ æ Ø ø  
 Guarani: Ã ã Ẽ ẽ Ĩ ĩ Ñ ñ Õ õ Ũ ũ Ỹ ỹ G̃ g̃  
@@ -111,7 +111,7 @@ Quechua: Ñ ñ Á á Í í Ú ú
   
 À Á Â Ã Ä Å Ā Ă Ą Ǎ Ǟ Ǡ Ǻ Ȁ Ȃ Ȧ Ḁ Ạ Ả Ấ Ầ Ẩ Ẫ Ậ Ắ Ằ Ẳ Ẵ Ặ à á â ã ä å ā ă ą ǎ ǟ ǡ ǻ ȁ ȃ ȧ ḁ ạ ả ấ ầ ẩ ẫ ậ ắ ằ ẳ ẵ ặ Ḃ Ḅ Ḇ ḃ ḅ ḇ Ç Ć Ĉ Ċ Č Ḉ ç ć ĉ ċ č ḉ Ď Ḋ Ḍ Ḏ Ḑ Ḓ ď ḋ ḍ ḏ ḑ ḓ È É Ê Ë Ē Ĕ Ė Ę Ě Ȅ Ȇ Ȩ Ḕ Ḗ Ḙ Ḛ Ḝ Ẹ Ẻ Ẽ Ế Ề Ể Ễ Ệ è é ê ë ē ĕ ė ę ě ȅ ȇ ȩ ḕ ḗ ḙ ḛ ḝ ẹ ẻ ẽ ế ề ể ễ ệ Ḟ ḟ Ĝ Ğ Ġ Ģ Ǧ Ǵ Ḡ ĝ ğ ġ ģ ǧ ǵ ḡ Ĥ Ȟ Ḣ Ḥ Ḧ Ḩ Ḫ ĥ ȟ ḣ ḥ ḧ ḩ ḫ ẖ Ì Í Î Ï Ĩ Ī Ĭ Į İ Ǐ Ȉ Ȋ Ḭ Ḯ Ỉ Ị ì í î ï ĩ ī ĭ į ǐ ȉ ȋ ḭ ḯ ỉ ị Ĵ ĵ ǰ Ķ Ǩ Ḱ Ḳ Ḵ ķ ǩ ḱ ḳ ḵ Ĺ Ļ Ľ Ḷ Ḹ Ḻ Ḽ ĺ ļ ľ ḷ ḹ ḻ ḽ Ḿ Ṁ Ṃ ḿ ṁ ṃ Ñ Ń Ņ Ň Ǹ Ṅ Ṇ Ṉ Ṋ ñ ń ņ ň ǹ ṅ ṇ ṉ ṋ Ò Ó Ô Õ Ö Ō Ŏ Ő Ơ Ǒ Ǫ Ǭ Ȍ Ȏ Ȫ Ȭ Ȯ Ȱ Ṍ Ṏ Ṑ Ṓ Ọ Ỏ Ố Ồ Ổ Ỗ Ộ Ớ Ờ Ở Ỡ Ợ ò ó ô õ ö ō ŏ ő ơ ǒ ǫ ǭ ȍ ȏ ȫ ȭ ȯ ȱ ṍ ṏ ṑ ṓ ọ ỏ ố ồ ổ ỗ ộ ớ ờ ở ỡ ợ Ṕ Ṗ ṕ ṗ Ŕ Ŗ Ř Ȑ Ȓ Ṙ Ṛ Ṝ Ṟ ŕ ŗ ř ȑ ȓ ṙ ṛ ṝ ṟ Ś Ŝ Ş Š Ș Ṡ Ṣ Ṥ Ṧ Ṩ ś ŝ ş š ș ṡ ṣ ṥ ṧ ṩ Ţ Ť Ț Ṫ Ṭ Ṯ Ṱ ţ ť ț ṫ ṭ ṯ ṱ ẗ Ù Ú Û Ü Ũ Ū Ŭ Ů Ű Ų Ư Ǔ Ǖ Ǘ Ǚ Ǜ Ȕ Ȗ Ṳ Ṵ Ṷ Ṹ Ṻ Ụ Ủ Ứ Ừ Ử Ữ Ự ù ú û ü ũ ū ŭ ů ű ų ư ǔ ǖ ǘ ǚ ǜ ȕ ȗ ṳ ṵ ṷ ṹ ṻ ụ ủ ứ ừ ử ữ ự Ṽ Ṿ ṽ ṿ Ŵ Ẁ Ẃ Ẅ Ẇ Ẉ ŵ ẁ ẃ ẅ ẇ ẉ ẘ Ẋ Ẍ ẋ ẍ Ý Ŷ Ÿ Ȳ Ẏ Ỳ Ỵ Ỷ Ỹ ý ÿ ŷ ȳ ẏ ẙ ỳ ỵ ỷ ỹ Ź Ż Ž Ẑ Ẓ Ẕ ź ż ž ẑ ẓ ẕ Æ æ Ǣ ǣ Ǽ ǽ Œ œ Ø ø Ǿ ǿ ı ß ẞ Đ đ Ł ł Ħ ħ Ŧ ŧ Ð ð Þ þ Ŋ ŋ  
   
-=== GLYPH À (U+00C0 | LATIN CAPITAL LETTER A WITH GRAVE | 209 words) ===  
+## === GLYPH À (U+00C0 | LATIN CAPITAL LETTER A WITH GRAVE | 209 words) ===  
 DÀNH ẸGBÀÁRIN PÀIRT PHÀIPEIR Àádọ Àmsterdam LÀN ẸGBÀAWǍ Àncora NÁÀ BHÀIRD REVOILÀ ESTÀVEU CHÀCH LÀITHEAN NGÀY BHÀRDACHD CÀIT ꞬBÀÁRÙN DÀN SNÀTH ÀTHA Àgil CHÀNAIN FARÀ Àtha BHRÀITHREAN Àustria DOVRÀ Àngel EÀRR FHÀS VOILÀ Àrea MÀIREACH Àrda Àádóje Àlex PIETÀB TÀN LÀIMH Àmplia BÀT CHÀ DÀO ÀRÚN GHÀIDHEALTACHD NÀDARRACH PÀRLAMAID NÀO ÀIT NÀY SHÀR ÀITE CHÀNANAN ẸGBÀÁ Àrid PADÀ ALLÀ SÀN BÀTA PÀP PIETÀÉRT MHÀIN ÀBHAISTEACH Àite NÀISEANTA Àrbitre DRÀSDA Àlbum ÀTÌMỌ VÀN Àbùbì RÀY THÀNA Àtom CLÀRAN CHÀINEADH Àtìmọ Àbhaisteach THRÀTH LÀRNA Àit THÀNH FHEÀRR Àná TOÀN GNÀTH ÀWỌN ÀNÁ ÀIRDE TOÀ Àirde Àcid DRÀST ÀIRD Àbac OÓKÀN Àti LÀMH OÓKÀNDÍLÓGÚN STARÀ SHLÀINTE Àlies NGÀN DEÇÀ ÀÁDỌ VÀI GHNÀTHAS ĐÀNH RESPONSABILITÀ BHÀN RÀDH DHÀSAN ÀÁDÓJE PÀIPEARAN PÀIPEAR Àsia WÀÁ Ànima ỌGỌSÀN Àsan Àlgebra NÍGBÀ VÀO DRÀSTA FÀILT THÀMH ÀRD ẸGBÀÁJỌ ETÀDÍLÓGÚN CITTÀ MHÀTHAIR GIÀ PIETÀH PIETÀV ESTÀVEM PIETÀR THÀ Àngelus Àmfora DELÀ ẸGBÀAJÌ Àguila NHÀ HOÀN Àlaba CHÀNH FÀS Àbámẹ PIETÀJ NÀDARRA ÀTI CÀIL PÀG DRÀSD ÀRDA THÀBHACHDACH CHLÀR MHÀIREACH Àtẹ PIETÀ PIETÀIG DEJÀ PÀGINA Àwọn ẸGBOÓKÀNLÁ PHÀM Àìkú DÉJÀ Àrd PHÀP Ààrẹ ESTÀ AVRÀ NGOÀI Àdùmbə SÀR GÀIRE SARÀ Àárọ Àrún Àmpliament GEÀRR ÀTẸ ẸGBÀÁTA Àird XOÀNH LÀIDIR GÀIR CÀNG BÀI BÀN SHLÀINT Àfrica CÀITE ÀSAN ẸGBÀÁRÙN Àpex DELÀS Àvia DÀI GÀRRADH LÀM MÀY Àvila BHÀTA DHÀ Àmbit  
   
 === GLYPH Á (U+00C1 | LATIN CAPITAL LETTER A WITH ACUTE | 300 words) ===  
